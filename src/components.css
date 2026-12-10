@@ -1,0 +1,110 @@
+/* Estilos de Header, Hero y botones. Solo usan tokens de tokens.css. */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--weight-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: var(--target-min); padding: 0 var(--space-6);
+  border-radius: var(--radius-pill);
+  font-weight: var(--weight-medium); font-size: var(--text-base);
+  text-decoration: none; transition: background .2s, transform .2s, box-shadow .2s;
+}
+.btn:focus-visible, .header a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.btn--primary { background: var(--btn-primary-bg); color: var(--btn-primary-text); box-shadow: var(--shadow-sm); }
+.btn--primary:hover { background: var(--btn-primary-bg-hover); transform: translateY(-1px); }
+.btn--secondary { background: var(--btn-secondary-bg); color: var(--btn-secondary-text); }
+.btn--secondary:hover { background: var(--btn-secondary-bg-hover); transform: translateY(-1px); }
+
+/* Header (vidrio) */
+.header { position: sticky; top: 0; z-index: 10; background: var(--glass);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid rgb(0 48 73 / 0.06); }
+.header__inner { max-width: var(--container); margin: 0 auto; padding: var(--space-3) var(--gutter);
+  display: flex; align-items: center; gap: var(--space-5); }
+.header__brand { font-family: var(--font-display); font-size: var(--text-2xl);
+  color: var(--color-blue); text-decoration: none; letter-spacing: var(--tracking-display); }
+.header__nav { display: flex; gap: var(--space-5); margin-inline: auto; }
+.header__nav a { color: var(--color-text); text-decoration: none; font-weight: var(--weight-medium); }
+.header__nav a:hover { color: var(--color-blue); }
+/* Login discreto: enlace, sin relleno, objetivo táctil de 44 px */
+.header__login { min-height: var(--target-min); display: inline-flex; align-items: center;
+  padding: 0 var(--space-4); color: var(--color-text-muted); text-decoration: none;
+  font-weight: var(--weight-medium); border-radius: var(--radius-pill); }
+.header__login:hover { color: var(--color-blue); background: var(--color-surface); }
+@media (max-width: 640px) { .header__nav { display: none; } .header__login { margin-left: auto; } }
+
+/* Hero */
+.hero { background: var(--gradient-hero); padding: var(--section-y) var(--gutter) 0; overflow: hidden; }
+.hero__copy { max-width: var(--container-narrow); margin: 0 auto; text-align: center; }
+.hero__title { font-family: var(--font-display); font-weight: 400; font-size: var(--text-4xl);
+  line-height: var(--leading-tight); letter-spacing: var(--tracking-display); margin: 0 0 var(--space-4); }
+.hero__support { font-size: var(--text-lg); color: var(--color-text-muted); margin: 0 auto var(--space-6); max-width: 36rem; }
+.hero__paths { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-6); }
+.hero__path { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.hero__note { font-size: var(--text-sm); color: var(--color-text-muted); }
+
+.hero__stage { position: relative; max-width: var(--container); margin: var(--space-8) auto 0; }
+.shot { width: min(100%, 56rem); margin: 0 auto; aspect-ratio: 16 / 9; background: var(--color-bg);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0; box-shadow: var(--shadow-float);
+  border: 1px solid var(--color-border); border-bottom: 0; display: flex; flex-direction: column; }
+.shot__bar { display: flex; gap: var(--space-2); padding: var(--space-4); }
+.shot__bar i { width: .65rem; height: .65rem; border-radius: 50%; background: var(--color-border); }
+.shot__label { margin: auto; padding: var(--space-5); text-align: center; color: var(--color-text-muted);
+  border: 2px dashed var(--color-border); border-radius: var(--radius-md); }
+
+/* Chips flotantes de módulos (solo escritorio) */
+.hero__chips { list-style: none; margin: 0; padding: 0; }
+.chip { position: absolute; padding: var(--space-2) var(--space-4); background: var(--color-bg);
+  border-radius: var(--radius-pill); box-shadow: var(--shadow-float); font-weight: var(--weight-medium);
+  font-size: var(--text-sm); white-space: nowrap; animation: float 6s ease-in-out infinite; }
+.chip--1 { top: 2%;  left: 2%; }
+.chip--2 { top: 22%; left: 0; animation-delay: -1s; }
+.chip--3 { top: 42%; left: 4%; animation-delay: -2s; }
+.chip--4 { top: 62%; left: 1%; animation-delay: -3s; }
+.chip--5 { top: 2%;  right: 2%; animation-delay: -4s; }
+.chip--6 { top: 22%; right: 0; animation-delay: -5s; }
+.chip--7 { top: 42%; right: 4%; animation-delay: -1.5s; }
+.chip--8 { top: 62%; right: 1%; animation-delay: -2.5s; }
+@keyframes float { 50% { transform: translateY(-6px); } }
+@media (max-width: 1000px) {
+  .hero__chips { position: static; display: flex; flex-wrap: wrap; justify-content: center;
+    gap: var(--space-2); margin-bottom: var(--space-5); }
+  .chip { position: static; animation: none; }
+}
+@media (prefers-reduced-motion: reduce) { .chip { animation: none; } .btn { transition: none; } }
+
+/* Precios: selector de segmento (principal) */
+.yk-segment { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1);
+  padding: var(--space-1); background: var(--glass); border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill); box-shadow: var(--shadow-sm); }
+.yk-segment__opt { min-height: 3rem; padding: 0 var(--space-6); border: 0; border-radius: var(--radius-pill);
+  background: transparent; color: var(--color-text); font: inherit; font-weight: var(--weight-medium);
+  cursor: pointer; transition: background .2s, color .2s; }
+.yk-segment__opt:hover { background: var(--color-surface); }
+.yk-segment__opt[aria-pressed="true"] { background: var(--color-blue); color: #fff; }
+.yk-segment__opt:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+/* Precios: frecuencia de pago (secundaria, interruptor pequeño) */
+.yk-billing { display: inline-flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); }
+.yk-billing__lbl { color: var(--color-text-muted); }
+.yk-billing__lbl.is-on { color: var(--color-text); font-weight: var(--weight-medium); }
+.yk-billing__switch { position: relative; width: 3rem; height: 1.75rem; padding: 0; border: 0; cursor: pointer;
+  border-radius: var(--radius-pill); background: var(--color-border); transition: background .2s; }
+.yk-billing__switch::after { content: ""; position: absolute; top: .25rem; left: .25rem; width: 1.25rem; height: 1.25rem;
+  border-radius: 50%; background: #fff; box-shadow: var(--shadow-sm); transition: transform .2s; }
+.yk-billing__switch[aria-checked="true"] { background: var(--color-blue); }
+.yk-billing__switch[aria-checked="true"]::after { transform: translateX(1.25rem); }
+.yk-billing__switch:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.yk-billing__badge { margin-left: var(--space-1); padding: 2px var(--space-2); border-radius: var(--radius-pill);
+  background: var(--color-orange); color: var(--color-navy); font-weight: var(--weight-medium); }
+@media (max-width: 560px) { .yk-segment { border-radius: var(--radius-lg); width: 100%; flex-direction: column; }
+  .yk-segment__opt { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .yk-segment__opt, .yk-billing__switch, .yk-billing__switch::after { transition: none; } }

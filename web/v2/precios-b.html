@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precios (versión B) · Bisnes</title>
+  <meta name="description" content="Versión B de Precios. Prueba gratis 30 días."><meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="brand" href="index.html" aria-label="Bisnes, inicio"><img class="brand__logo" src="../assets/logo.svg" alt="" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html" aria-current="page">Precios</a></nav>
+      <div class="hd__act">
+        <!-- Acceso de clientes: separado de la captación -->
+        <a class="login" href="#login" data-event="iniciar_sesion" data-location="header"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-event="probar_gratis" data-location="header">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a><a href="index.html">Inicio</a></nav>
+  </header>
+  <main id="contenido">
+
+    <section class="hero hero--center hero--plans on-blue" aria-labelledby="h1" style="padding-bottom:clamp(11rem,16vw,13rem)">
+      
+      <div class="wrap hero__in"><div class="hero__copy">
+        <h1 id="h1" data-split>Elige cómo quieres <em>usar Bisnes</em></h1>
+        <p class="rv" style="--i:4">Empieza con lo que necesitas y crece cuando lo necesites. 30 días de prueba con capacitación.</p>
+      </div></div>
+    </section>
+    <section class="wrap" style="padding-bottom:var(--section-y)" aria-label="Planes">
+      <div class="plans-bar" style="position:relative;z-index:3;margin-top:-12rem;margin-bottom:0;flex-direction:column;align-items:center">
+        <p id="seg-q" style="font-weight:500;margin:0">¿Qué tipo de negocio tienes?</p>
+        <div class="seg" id="seg-negocio" role="group" aria-labelledby="seg-q"></div>
+        <div id="bill-b"></div>
+      </div>
+      <div id="panel-b" tabindex="-1" style="position:relative;z-index:3;margin-top:1.75rem"><p class="ph">Activa JavaScript para ver los precios.</p></div>
+    </section>
+
+  </main>
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="index.html" style="min-height:0"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de Yarkan SAC, desde 2004.</p></div>
+        <div><h3>Para tu negocio</h3><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></div>
+        <div><h3>Empezar</h3><a href="registro.html">Probar gratis 30 días</a><a href="cotizar.html">Solicitar cotización</a><a href="#login">Iniciar sesión</a></div>
+        <div><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© Bisnes · Yarkan SAC</small>
+        <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+        <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>
+  <!-- Solo para comparar las dos versiones de Precios en el diseño; no va en el sitio publicado -->
+  <div class="seg" role="navigation" aria-label="Comparar versiones de Precios" style="position:fixed;right:1rem;bottom:1rem;z-index:50;padding:.2rem;box-shadow:var(--shadow-float)">
+    <a href="precios.html"  style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#2c4f6b;background:transparent">Versión A</a>
+    <a href="precios-b.html" aria-current="page" style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#fff;background:linear-gradient(180deg,#1a8fd6,#0050b8)">Versión B</a>
+  </div>
+  <script src="../content/precios.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/precios-b.js"></script>
+</body>
+</html>

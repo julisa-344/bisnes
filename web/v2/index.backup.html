@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bisnes · Todo tu negocio, en un solo sistema</title>
+  <meta name="description" content="Factura a SUNAT, controla inventario, caja y contabilidad en un solo sistema. Prueba gratis 30 días.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="brand" href="index.html" aria-label="Bisnes, inicio"><img class="brand__logo" src="../assets/logo.svg" alt="" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></nav>
+      <div class="hd__act">
+        <!-- Acceso de clientes: separado de la captación -->
+        <a class="login" href="#login" data-event="iniciar_sesion" data-location="header"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-event="probar_gratis" data-location="header">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a><a href="index.html">Inicio</a></nav>
+  </header>
+  <main id="contenido">
+
+    <section class="hero hero--home on-blue" aria-labelledby="h1">
+      <div class="hero__bg" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <span class="tag rv" style="color:var(--text)">ERP en la nube · Hecho en Perú</span>
+          <h1 id="h1" data-split>Todo tu negocio, en un <em>solo sistema</em></h1>
+          <p class="rv" style="--i:8">Factura a SUNAT, controla inventario, caja y contabilidad. Para comercios, agencias de viaje y hoteles.</p>
+          <div class="hero__cta rv" style="--i:9"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="hero">Probar gratis 30 días</a></div>
+          <div class="hero__alt rv" style="--i:10"><span>¿Agencia de viajes u hotel?</span><a class="btn btn--glass" href="cotizar.html" data-event="solicitud_cotizacion" data-location="hero">Solicitar cotización</a></div>
+        </div>
+        <div class="hero__vis rv" style="--i:7">
+          <div class="shot"><img src="../assets/tablero-1600.webp" srcset="../assets/tablero-1600.webp 1600w, ../assets/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 640px, 100vw" width="1600" height="778" fetchpriority="high" alt="Tablero de Bisnes: ingresos, gastos, facturas por cobrar y por pagar, y flujo de efectivo"></div>
+          <span class="glass glass--a"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Facturación SUNAT</span>
+          <span class="glass glass--b"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventario</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="after-hero"><section class="sec trust wrap" aria-labelledby="h-trust">
+      <h2 id="h-trust" class="rv">Respaldo en el que puedes confiar</h2>
+      <ul class="trust__row rv" style="--i:1"><li class="logo"><img src="../assets/logos/sunat.webp" width="525" height="140" loading="lazy" alt="Logo de SUNAT"></li><li class="ph logo">[Logo AWS · pendiente]</li><li class="logo"><img src="../assets/logos/ccl.webp" width="463" height="140" loading="lazy" alt="Logo de Cámara de Comercio de Lima"></li><li class="logo"><img src="../assets/logos/bizlinks.webp" width="575" height="140" loading="lazy" alt="Logo de Bizlinks"></li><li class="logo"><img src="../assets/logos/iso.webp" width="282" height="140" loading="lazy" alt="Logo de ISO 27001"></li></ul>
+      <p class="trust__note rv" style="--i:2">Vigencia y permiso de uso de cada logo, por confirmar.</p>
+      <h3 class="rv" style="margin:3rem 0 1.5rem">Lo que dicen quienes ya usan Bisnes <small style="font-family:var(--font-body);font-size:1rem;color:var(--text-soft)">· marcadores</small></h3>
+      <ul class="testis"><li class="testi rv" style="--i:0">
+          <p class="testi__q">[Frase del cliente: qué problema tenía y qué cambió con Bisnes. TESTIMONIO PENDIENTE]</p>
+          <div class="testi__who"><span class="testi__av" aria-hidden="true"></span><div><strong>[Nombre y cargo]</strong><br><span>[Negocio] · Comercio</span></div></div></li><li class="testi rv" style="--i:1">
+          <p class="testi__q">[Frase del cliente: qué problema tenía y qué cambió con Bisnes. TESTIMONIO PENDIENTE]</p>
+          <div class="testi__who"><span class="testi__av" aria-hidden="true"></span><div><strong>[Nombre y cargo]</strong><br><span>[Negocio] · Hotel</span></div></div></li><li class="testi rv" style="--i:2">
+          <p class="testi__q">[Frase del cliente: qué problema tenía y qué cambió con Bisnes. TESTIMONIO PENDIENTE]</p>
+          <div class="testi__who"><span class="testi__av" aria-hidden="true"></span><div><strong>[Nombre y cargo]</strong><br><span>[Negocio] · Agencia de viajes</span></div></div></li></ul>
+    </section></div>
+
+    <section class="sec wrap" aria-labelledby="h-vs">
+      <div class="head"><span class="tag rv">Antes y después</span><h2 id="h-vs" class="rv" style="--i:1">Tu negocio <em>sin Bisnes</em> y con Bisnes</h2><p class="rv" style="--i:2">Mira cómo se ordena todo cuando vive en un solo sistema.</p></div>
+      <div class="vs__switch rv"><div class="seg" role="group" aria-label="Comparar"><button type="button" data-vs="sin" data-state="sin" aria-pressed="true">Sin Bisnes</button><button type="button" data-vs="con" data-state="con" aria-pressed="false">Con Bisnes</button></div></div>
+      <div class="vs__stage rv" id="vs" data-state="sin" style="--i:1">
+        <ul aria-label="Problemas de trabajar con herramientas sueltas"><li class="bub" style="--x:8%;--y:10%;--r:-4deg;--k:0">El inventario vive en un Excel</li><li class="bub" style="--x:58%;--y:6%;--r:3deg;--k:1">La caja, en un cuaderno</li><li class="bub" style="--x:4%;--y:40%;--r:2deg;--k:2">Facturo en un programa y vendo en otro</li><li class="bub" style="--x:52%;--y:38%;--r:-3deg;--k:3">El contador pide todo a fin de mes</li><li class="bub" style="--x:10%;--y:70%;--r:-2deg;--k:4">Las reservas, en WhatsApp</li><li class="bub" style="--x:50%;--y:68%;--r:4deg;--k:5">Nadie sabe cuánto ganó hoy el negocio</li></ul>
+        <div class="vs__after">
+          <div class="vs__chips" aria-hidden="true"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Facturas a SUNAT</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventario al instante</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3M16 14h3"/></svg>Caja y bancos</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Contabilidad incluida</span></div>
+          <div class="shot"><img src="../assets/tablero-1600.webp" srcset="../assets/tablero-1600.webp 1600w, ../assets/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 640px, 100vw" width="1600" height="778" loading="lazy" alt="Tablero de Bisnes: ingresos, gastos, facturas por cobrar y por pagar, y flujo de efectivo"></div>
+        </div>
+      </div>
+      <p class="vs__cap" id="vs-cap" aria-live="polite">Seis herramientas sueltas y ningún lugar donde ver todo.</p>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-mod">
+      <div class="head"><h2 id="h-mod" class="rv">Cada área de tu negocio, <em>conectada</em></h2><p class="rv" style="--i:1">Un solo sistema para vender, cobrar, controlar y declarar.</p></div>
+      <ul class="bento">
+        <li class="card c3 rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h3>Facturación electrónica</h3><p>Emite facturas, boletas y notas con SUNAT.</p></li>
+        <li class="card c3 rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><h3>Inventario</h3><p>Stock por almacén, con lotes y series.</p></li>
+        <li class="card c2 rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3M16 14h3"/></svg></span><h3>Tesorería</h3><p>Cajas, bancos, cobros y pagos.</p></li>
+        <li class="card c2 rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg></span><h3>Contabilidad</h3><p>Plan de cuentas, asientos y PLE.</p></li>
+        <li class="card c2 rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1-5h14l1 5M4 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0M5 11v9h14v-9M10 20v-5h4v5"/></svg></span><h3>Punto de venta</h3><p>Vende en mostrador desde el mismo sistema.</p></li>
+        <li class="card card--accent c2 rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l18-9-6 17-3-7z"/><path d="M12 14l9-10"/></svg></span><h3>Agencia de viajes</h3><p>Cotizaciones, paquetes y reservas.</p></li>
+        <li class="card card--accent c2 rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.5"/></svg></span><h3>Hoteles</h3><p>Reservas, check-in, calendario y tarifas.</p></li>
+        <li class="card card--accent c2 rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span><h3>Transportes</h3><p>Guías de remisión y liquidación de conductores.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-steps">
+      <div class="steps">
+        <div class="steps__vis rv" aria-hidden="true"><div class="slab"><b>1</b></div><div class="slab"><b>2</b></div><div class="slab"><b>3</b></div>
+          <span class="glass glass--a"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Prueba de 30 días</span><span class="glass glass--b"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Asistente SUNAT en 3 pasos</span></div>
+        <div>
+          <span class="tag rv">Cómo empezar</span>
+          <h2 id="h-steps" class="rv" style="--i:1">Empieza en <em>tres pasos</em></h2>
+          <ol class="steps__list">
+            <li class="rv"><span class="steps__n">01</span><div><h3>Crea tu cuenta</h3><p>Tu prueba de 30 días empieza al registrarte.</p></div></li>
+            <li class="rv" style="--i:1"><span class="steps__n">02</span><div><h3>Configura tu empresa</h3><p>Un asistente te guía por SUNAT en 3 pasos.</p></div></li>
+            <li class="rv" style="--i:2"><span class="steps__n">03</span><div><h3>Emite y controla</h3><p>Factura, vende y mira todo en tu tablero.</p></div></li>
+          </ol>
+          <div class="rv" style="--i:3;margin-top:1.5rem"><a class="btn btn--primary" href="registro.html" data-event="probar_gratis" data-location="pasos">Probar gratis 30 días</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-rub">
+      <div class="head"><h2 id="h-rub" class="rv">¿Qué tipo de <em>negocio</em> tienes?</h2><p class="rv" style="--i:1">Elige tu camino y ve lo que Bisnes hace por ti.</p></div>
+      <div class="rubros">
+        <article class="rubro rv"><span class="pill">Comercio y servicios</span><h3>Bodegas, boticas, ferreterías y más</h3>
+          <ul><li>Facturación electrónica con SUNAT</li><li>Inventario con lotes y series, y punto de venta</li><li>Caja, bancos y contabilidad en el mismo lugar</li></ul>
+          <div class="rubro__act"><a class="btn btn--primary" href="registro.html" data-event="probar_gratis" data-location="rubro_comercio">Probar gratis 30 días</a><a class="link" href="comercio.html">Ver más <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+        <article class="rubro rv" style="--i:2"><span class="pill pill--alt">Agencias de viaje y hoteles</span><h3>Reservas y cuentas en un solo lugar</h3>
+          <ul><li>Hoteles: reservas, check-in y check-out, calendario y tarifas</li><li>Agencias: cotizaciones, paquetes y reservas</li><li>Facturación y contabilidad conectadas</li></ul>
+          <div class="rubro__act"><a class="btn btn--blue" href="cotizar.html" data-event="solicitud_cotizacion" data-location="rubro_viajes">Solicitar cotización</a><a class="link" href="viajes-hoteles.html">Ver más <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      </div>
+    </section>
+
+    <section class="sec wrap" id="precios" aria-labelledby="h-pre">
+      <div class="head"><h2 id="h-pre" class="rv">Precios claros, <em>por mes</em></h2><p class="rv" style="--i:1">Elige según tus usuarios. Todos los planes se pueden probar 30 días.</p></div>
+      <div class="plans-bar rv"><div class="seg" id="planes-seg" role="group" aria-label="Tipo de plan"></div><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
+        <ul class="plans" id="planes" aria-live="polite"><li class="ph">Activa JavaScript para ver los precios.</li></ul>
+      <p class="note rv"><a class="link" href="precios.html">Ver todos los detalles de precios <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a> · Agencias y hoteles: <a href="cotizar.html">precio por cotización</a></p>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-faq">
+      <div class="head"><h2 id="h-faq" class="rv">Preguntas <em>frecuentes</em></h2></div>
+      <div class="faq"><details class="rv"><summary>¿Cuánto dura la prueba gratis?</summary><div class="ans">Son 30 días para probar Bisnes con tu propio negocio.</div></details><details class="rv"><summary>¿Sirve para facturar a SUNAT?</summary><div class="ans">Sí. Emites comprobantes electrónicos directo con SUNAT, y también con Bizlinks o Nubefact.</div></details><details class="rv"><summary>¿Puedo manejar más de una empresa?</summary><div class="ans">Sí. Un mismo usuario puede manejar varias empresas.</div></details><details class="rv"><summary>¿Puedo pagar al año?</summary><div class="ans">Sí, con descuento. Verás el monto exacto en cada plan.</div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Y si soy agencia de viajes u hotel?</summary><div class="ans">Te armamos una cotización a tu medida. <a href="cotizar.html">Solicítala aquí</a>.</div></details></div>
+    </section>
+
+    <section class="cta on-blue" aria-labelledby="h-cta">
+    <div class="hero__bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap"><h2 id="h-cta" class="rv">Ordena tu negocio <em>hoy</em></h2><p class="rv" style="--i:1">Empieza gratis 30 días, o pide una cotización si eres agencia u hotel.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="cta_final">Probar gratis 30 días</a><a class="btn btn--glass" href="cotizar.html" data-event="solicitud_cotizacion" data-location="cta_final">Solicitar cotización</a></div></div>
+  </section>
+
+  </main>
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="index.html" style="min-height:0"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de Yarkan SAC, desde 2004.</p></div>
+        <div><h3>Para tu negocio</h3><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></div>
+        <div><h3>Empezar</h3><a href="registro.html">Probar gratis 30 días</a><a href="cotizar.html">Solicitar cotización</a><a href="#login">Iniciar sesión</a></div>
+        <div><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© Bisnes · Yarkan SAC</small>
+        <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+        <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>
+  <script src="../content/precios.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/planes.js"></script>
+</body>
+</html>

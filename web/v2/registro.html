@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probar gratis 30 días · Bisnes</title>
+  <meta name="description" content="Crea tu cuenta de Bisnes y prueba 30 días.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="brand" href="index.html" aria-label="Bisnes, inicio"><img class="brand__logo" src="../assets/logo.svg" alt="" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></nav>
+      <div class="hd__act">
+        <!-- Acceso de clientes: separado de la captación -->
+        <a class="login" href="#login" data-event="iniciar_sesion" data-location="header"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-event="probar_gratis" data-location="header">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a><a href="index.html">Inicio</a></nav>
+  </header>
+  <main id="contenido">
+
+    <section class="sec wrap" aria-labelledby="h1" style="padding-top:clamp(2rem,5vw,4rem)">
+      <div class="formgrid">
+        <div class="formcard rv">
+          <span class="tag">Prueba gratis</span>
+          <h1 id="h1" style="font-size:var(--text-h2)">Crea tu cuenta y <em>prueba 30 días</em></h1>
+          <!-- Campos de ejemplo: el formulario real lo genera el CMS; aquí solo se diseña su apariencia -->
+          <form data-event="cuenta_creada" data-location="registro" novalidate>
+            <div class="field"><label for="n">Tu nombre</label><input id="n" name="nombre" autocomplete="name"></div>
+            <div class="field"><label for="c">Correo</label><input id="c" name="correo" type="email" autocomplete="email"></div>
+            <div class="field"><label for="t">Celular</label><input id="t" name="celular" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="r">RUC de tu empresa</label><input id="r" name="ruc" inputmode="numeric"></div>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Probar gratis 30 días</button>
+            <p class="sent" role="status">Prototipo: aquí se crearía la cuenta y se registraría el evento «cuenta_creada».</p>
+            <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a> [ENLACE PENDIENTE]. Campos por definir con el CMS.</p>
+          </form>
+        </div>
+        <ul class="side">
+          <li class="rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>30 días para probar</h3><p>Usa Bisnes con tu propio negocio antes de decidir.</p></div></li>
+          <li class="rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><div><h3>Asistente SUNAT</h3><p>Te guía en 3 pasos para empezar a facturar.</p></div></li>
+          <li class="rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div><h3>Te acompañamos</h3><p><strong>[ACOMPAÑAMIENTO DURANTE LA PRUEBA · POR CONFIRMAR]</strong></p></div></li>
+        </ul>
+      </div>
+      <p class="note rv">¿Agencia de viajes u hotel? <a href="cotizar.html">Solicita una cotización</a>.</p>
+    </section>
+
+  </main>
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="index.html" style="min-height:0"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de Yarkan SAC, desde 2004.</p></div>
+        <div><h3>Para tu negocio</h3><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></div>
+        <div><h3>Empezar</h3><a href="registro.html">Probar gratis 30 días</a><a href="cotizar.html">Solicitar cotización</a><a href="#login">Iniciar sesión</a></div>
+        <div><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© Bisnes · Yarkan SAC</small>
+        <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+        <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

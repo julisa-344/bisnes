@@ -1,0 +1,96 @@
+/* Tokens de diseño de Bisnes — fuente: Manual de Identidad Corporativa 2021
+   (ver CLAUDE.md, sección Marca). Solo CSS variables: portables al CMS.
+   Lo marcado como "extensión" no está en el manual y se puede revisar. */
+
+:root {
+  /* ── Color: marca ───────────────────────────── */
+  --color-blue: #0076b8;          /* primario */
+  --color-orange: #f1a000;        /* siempre presente en cada composición */
+  --color-blue-deep: #0050b8;     /* secundario */
+  --color-orange-deep: #ff7800;   /* secundario */
+
+  /* Complementarios: uno por composición, máx. ~20 % del área */
+  --color-navy: #003049;
+  --color-navy-soft: #17395c;
+  --color-red: #d62828;
+  --color-rust: #c24229;
+  --color-amber: #f77f00;
+  --color-sand-strong: #efb758;
+  --color-sand-warm: #fcbf49;
+  --color-sand: #eae2b7;
+  --color-sand-light: #e1dcc9;
+
+  /* ── Color: roles semánticos (extensión) ────── */
+  --color-bg: #ffffff;
+  --color-surface: #f5f8fa;       /* extensión: fondo de secciones alternas */
+  --color-text: #003049;          /* texto principal (navy) */
+  --color-text-muted: #17395c;    /* texto secundario */
+  --color-border: #d5dde3;        /* extensión */
+  --color-link: var(--color-blue);
+  --color-focus: var(--color-blue-deep);
+  --color-danger: var(--color-red);
+
+  /* Botones. Blanco sobre naranja ≈ 2,1:1 (no cumple) → texto oscuro ≈ 6:1 */
+  --btn-primary-bg: var(--color-orange);
+  --btn-primary-text: var(--color-navy);
+  --btn-primary-bg-hover: var(--color-sand-warm);
+  --btn-secondary-bg: var(--color-blue);
+  --btn-secondary-text: #ffffff;  /* blanco sobre #0076b8 ≈ 4,9:1 (AA) */
+  --btn-secondary-bg-hover: var(--color-blue-deep);
+
+  /* ── Tipografía ─────────────────────────────── */
+  --font-display: "Righteous", Calibri, Arial, sans-serif;     /* títulos, cortos */
+  --font-body: "Montserrat", Calibri, Arial, sans-serif;
+
+  --weight-light: 300;     /* cuerpo según manual */
+  --weight-regular: 400;   /* a probar como cuerpo por legibilidad */
+  --weight-medium: 500;    /* subtítulos */
+  --weight-body: var(--weight-regular);
+
+  /* Escala fluida; el cuerpo nunca baja de 16 px */
+  --text-sm: 1rem;                                    /* 16 px mínimo */
+  --text-base: 1rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.4rem + 1.9vw, 2.75rem);
+  --text-4xl: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);   /* hero */
+
+  --leading-tight: 1.15;   /* títulos */
+  --leading-snug: 1.35;
+  --leading-body: 1.6;
+  --tracking-display: 0.01em;
+
+  /* ── Espaciado: base 4 px ───────────────────── */
+  --space-1: 0.25rem;   /*  4 */
+  --space-2: 0.5rem;    /*  8 */
+  --space-3: 0.75rem;   /* 12 */
+  --space-4: 1rem;      /* 16 */
+  --space-5: 1.5rem;    /* 24 */
+  --space-6: 2rem;      /* 32 */
+  --space-7: 3rem;      /* 48 */
+  --space-8: 4rem;      /* 64 */
+  --space-9: 6rem;      /* 96 */
+
+  --section-y: clamp(var(--space-7), 6vw, var(--space-9)); /* aire vertical entre secciones */
+  --container: 72rem;                                      /* 1152 px */
+  --container-narrow: 44rem;                               /* texto/FAQ */
+  --gutter: clamp(var(--space-4), 4vw, var(--space-6));
+
+  /* ── Forma y elevación (extensión) ──────────── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgb(0 48 73 / 0.08);
+  --shadow-md: 0 6px 20px rgb(0 48 73 / 0.12);
+  --target-min: 2.75rem; /* 44 px, objetivo táctil mínimo */
+
+  /* ── Dirección Ágil / estilo limpio (extensión) ─ */
+  --radius-xl: 1.75rem;
+  --shadow-float: 0 18px 40px -12px rgb(0 48 73 / 0.18), 0 2px 6px rgb(0 48 73 / 0.06);
+  --glass: rgb(255 255 255 / 0.72);
+  --glass-blur: saturate(180%) blur(14px);
+  --gradient-hero: radial-gradient(70% 60% at 50% 0%, rgb(241 160 0 / 0.16), rgb(241 160 0 / 0) 70%),
+                   linear-gradient(180deg, #fffaf0 0%, #ffffff 100%);
+}

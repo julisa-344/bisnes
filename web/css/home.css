@@ -1,0 +1,112 @@
+/* Inicio v2 · inmersivo + vidrio. Mobile first. */
+
+/* Cabecera: píldora de vidrio flotante (legible sobre azul y sobre claro) */
+.yk-header { position: fixed; top: .75rem; left: 0; right: 0; z-index: 30; pointer-events: none; }
+.yk-header__in { pointer-events: auto; display: flex; align-items: center; gap: var(--space-4); min-height: 3.5rem;
+  padding: 0 .5rem 0 var(--space-4); border-radius: var(--radius-pill); }
+.yk-brand { display: inline-flex; align-items: center; gap: var(--space-2); text-decoration: none;
+  font-family: var(--font-title); font-weight: var(--weight-title); font-size: 1.5rem; color: var(--color-blue); }
+/* Marcador del imagotipo: reemplazar por el archivo oficial, sin alterarlo */
+.yk-brand__mark { display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: .6rem;
+  background: var(--color-blue); color: #fff; font-size: 1.15rem; outline: 2px dashed var(--color-orange); outline-offset: 2px; }
+.yk-nav { display: none; gap: var(--space-5); margin-inline: auto; }
+.yk-nav a { display: inline-flex; align-items: center; min-height: var(--target-min); color: var(--text);
+  font-weight: var(--weight-strong); text-decoration: none; }
+.yk-nav a:hover { color: var(--color-blue); }
+.yk-login { margin-left: auto; display: inline-flex; align-items: center; min-height: var(--target-min);
+  padding: 0 var(--space-5); border-radius: var(--radius-pill); color: var(--color-blue); font-weight: var(--weight-strong);
+  text-decoration: none; border: 1.5px solid var(--color-blue); }
+.yk-login:hover { background: var(--color-blue); color: #fff; }
+@media (min-width: 52rem) { .yk-nav { display: flex; } .yk-login { margin-left: 0; } }
+
+/* Hero inmersivo */
+.hero { position: relative; isolation: isolate; overflow: hidden; background: var(--hero-bg);
+  margin: 0 .5rem; border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding-top: calc(var(--section-y) + 3.5rem); }
+@media (min-width: 52rem) { .hero { margin: 0 1rem; border-radius: 0 0 2.5rem 2.5rem; } }
+/* Halos que derivan despacio */
+.hero__glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.hero__glow i { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; }
+.hero__glow i:nth-child(1) { width: 28rem; height: 28rem; right: -6rem; top: -8rem; background: #0076b8; animation: yk-drift 16s ease-in-out infinite alternate; }
+.hero__glow i:nth-child(2) { width: 20rem; height: 20rem; left: -5rem; bottom: 10%; background: var(--color-orange); opacity: .22; animation: yk-drift 20s ease-in-out infinite alternate-reverse; }
+@keyframes yk-drift { to { transform: translate3d(3rem, 2rem, 0) scale(1.1); } }
+
+.hero__copy { max-width: 50rem; margin-inline: auto; text-align: center; }
+.hero__copy h1 { font-size: clamp(2.5rem, 1.4rem + 4.4vw, 4.75rem); }
+.hero__copy p { margin: var(--space-5) auto var(--space-6); max-width: 36rem; font-size: var(--text-lead); color: rgb(255 255 255 / .88); }
+.hero__cta { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
+.hero__cta .yk-btn--primary { width: min(100%, 22rem); }
+.hero__alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-2) var(--space-4); color: rgb(255 255 255 / .85); }
+
+/* Captura real: sube desde abajo, inclinada, y se endereza al hacer scroll */
+.stage { position: relative; display: flex; flex-direction: column; margin-top: var(--space-8); }
+.stage__tilt { transform-origin: 50% 0; }
+.stage .yk-shot { width: min(100%, 64rem); margin-inline: auto; border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  border: 1px solid rgb(255 255 255 / .35); border-bottom: 0;
+  box-shadow: 0 -10px 80px -10px rgb(0 20 80 / .55), 0 0 0 8px rgb(255 255 255 / .08); background: #fff; }
+.stage .yk-shot__body { padding: 0; aspect-ratio: 4 / 3; }
+.stage .yk-shot__body img { object-position: left top; }
+@media (min-width: 40rem) { .stage .yk-shot__body { aspect-ratio: 3008 / 1462; } }
+@supports (animation-timeline: view()) {
+  .stage__tilt { animation: yk-tilt linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
+  @keyframes yk-tilt { from { transform: perspective(1400px) rotateX(16deg) scale(.9); } to { transform: perspective(1400px) rotateX(0) scale(1); } }
+}
+
+/* Tarjetas de vidrio sobre la captura */
+.stage__floats { order: -1; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3); margin-bottom: var(--space-5); }
+.stage__floats .yk-float { background: var(--glass-light); border: 1px solid var(--glass-light-line);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); animation: yk-float 6s ease-in-out infinite; }
+.stage__floats .yk-float:nth-child(2) { animation-delay: -2s; } .stage__floats .yk-float:nth-child(3) { animation-delay: -4s; }
+.stage__floats .yk-float { color: var(--text); }
+@keyframes yk-float { 50% { transform: translateY(-8px); } }
+@media (min-width: 64rem) {
+  .stage__floats { display: block; margin: 0; order: 0; }
+  .stage__floats .yk-float { position: absolute; z-index: 2; }
+  .stage__floats .yk-float:nth-child(1) { left: 1%; top: 22%; }
+  .stage__floats .yk-float:nth-child(2) { right: 1%; top: 10%; }
+  .stage__floats .yk-float:nth-child(3) { right: 4%; bottom: 22%; }
+}
+
+/* Franja de confianza */
+.trust { padding-block: var(--section-y) var(--space-7); text-align: center; }
+.trust h2 { font-size: var(--text-h3); }
+.trust__row { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-3); margin-top: var(--space-5); }
+.trust__slot { min-height: 4.5rem; padding: var(--space-3); font-size: 1rem; background: var(--glass-light);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); border-radius: var(--radius-md); }
+.trust__note { margin-top: var(--space-5); color: var(--text-soft); }
+.trust__since { margin-top: var(--space-4); font-weight: var(--weight-strong); }
+.proof { display: grid; margin-top: var(--space-6); }
+@media (min-width: 52rem) { .trust__row { grid-template-columns: repeat(5, 1fr); } }
+
+/* Rubros: panel azul con tarjetas de vidrio */
+.band { margin: 0 .5rem; padding-block: var(--section-y); background: var(--hero-bg); border-radius: var(--radius-lg); position: relative; isolation: isolate; overflow: hidden; }
+@media (min-width: 52rem) { .band { margin: 0 1rem; border-radius: 2.5rem; } }
+.band .section__head p { color: rgb(255 255 255 / .88); }
+.rubros { display: grid; gap: var(--space-5); }
+@media (min-width: 52rem) { .rubros { grid-template-columns: 1fr 1fr; } }
+.band .yk-rubro { border-radius: var(--radius-lg); transition: transform .5s var(--ease-out); }
+.band .yk-rubro:hover { transform: translateY(-6px); }
+.band .yk-rubro__tag { background: rgb(255 255 255 / .16); color: #fff; }
+.band .yk-rubro__tag--alt { background: rgb(241 160 0 / .3); color: #fff; }
+
+/* Precios: tarjetas de vidrio claro sobre la malla */
+.planes-bar { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); margin-bottom: var(--space-6); }
+.planes-bar .yk-seg { flex-wrap: wrap; justify-content: center; background: var(--glass-light); border-color: var(--glass-light-line);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); }
+.planes { display: grid; gap: var(--space-4); }
+.planes .yk-plan { background: var(--glass-light); border: 1px solid var(--glass-light-line); box-shadow: var(--shadow-glass);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); border-radius: var(--radius-lg);
+  transition: transform .5s var(--ease-out); }
+.planes .yk-plan:hover { transform: translateY(-6px); }
+@media (min-width: 40rem) { .planes { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .planes { grid-template-columns: repeat(4, 1fr); } }
+.pricing__foot { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-6); margin-top: var(--space-6); text-align: center; }
+@media (max-width: 39.99rem) {
+  .planes-bar .yk-seg { flex-direction: column; width: 100%; border-radius: var(--radius-md); }
+  .planes-bar .yk-seg button { width: 100%; }
+}
+
+/* Pie */
+.yk-footer { margin-top: var(--section-y); padding-block: var(--space-7); border-top: 1px solid rgb(0 48 73 / .1); color: var(--text-soft); }
+.yk-footer__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-5); align-items: center; }
+.devbar { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; font-size: 1rem; }

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precios · Bisnes</title>
+  <meta name="description" content="Planes de Bisnes por mes o por año. Prueba gratis 30 días.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="brand" href="index.html" aria-label="Bisnes, inicio"><img class="brand__logo" src="../assets/logo.svg" alt="" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html" aria-current="page">Precios</a></nav>
+      <div class="hd__act">
+        <!-- Acceso de clientes: separado de la captación -->
+        <a class="login" href="#login" data-event="iniciar_sesion" data-location="header"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-event="probar_gratis" data-location="header">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil"><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a><a href="index.html">Inicio</a></nav>
+  </header>
+  <main id="contenido">
+
+    <section class="hero hero--center hero--plans on-blue" aria-labelledby="h1">
+      
+      <div class="wrap hero__in"><div class="hero__copy">
+        <h1 id="h1" data-split>Arma tu plan <em>a tu medida</em></h1>
+        <p class="rv" style="--i:4">Empieza con un plan base y suma solo los módulos que necesitas. Todo se prueba 30 días.</p>
+      </div></div>
+    </section>
+    <section class="wrap" style="padding-bottom:var(--section-y)" aria-label="Planes">
+      <div class="plans-bar rv" style="position:relative;z-index:3;margin-top:-8rem;margin-bottom:1.5rem"><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
+        <div class="cfg" id="cfg"><p class="ph">Activa JavaScript para ver los precios.</p></div>
+      <p class="note rv">Si necesitas más usuarios, <a href="cotizar.html">escríbenos</a>.</p>
+    </section>
+    <section class="wrap sec" aria-labelledby="h-rub2" style="padding-top:0">
+      <div class="head"><h2 id="h-rub2" class="rv">¿Agencia de viajes u <em>hotel</em>?</h2><p class="rv" style="--i:1">Tu precio depende de tu operación. Te armamos una cotización.</p></div>
+      <div class="rv" style="display:flex;justify-content:center"><a class="btn btn--blue btn--lg" href="cotizar.html" data-event="solicitud_cotizacion" data-location="precios_agencias">Solicitar cotización</a></div>
+    </section>
+    <section class="sec wrap" aria-labelledby="h-faq">
+      <div class="head"><h2 id="h-faq" class="rv">Preguntas sobre <em>precios</em></h2></div>
+      <div class="faq"><details class="rv"><summary>¿Qué incluye cada plan?</summary><div class="ans">Cada plan define cuántos usuarios y almacenes tienes. El de solo Gestión Comercial tiene un tope de comprobantes al mes y ventas ilimitadas.</div></details><details class="rv"><summary>¿Cuál es la diferencia entre los dos tipos de plan?</summary><div class="ans">El plan de Gestión Comercial y Contable suma la contabilidad al sistema.</div></details><details class="rv"><summary>¿Puedo cambiar de plan después?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Cómo funciona el pago anual?</summary><div class="ans">Pagas el año completo y recibes un descuento. Lo ves al elegir «Anual» arriba.</div></details></div>
+    </section>
+    <section class="cta on-blue" aria-labelledby="h-cta">
+    
+    <div class="wrap"><h2 id="h-cta" class="rv">Prueba Bisnes <em>30 días</em></h2><p class="rv" style="--i:1">Carga tu negocio y míralo funcionar antes de decidir.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="cta_precios">Probar gratis 30 días</a><a class="btn btn--glass" href="cotizar.html" data-event="solicitud_cotizacion" data-location="cta_precios">Solicitar cotización</a></div></div>
+  </section>
+
+  </main>
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="index.html" style="min-height:0"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de Yarkan SAC, desde 2004.</p></div>
+        <div><h3>Para tu negocio</h3><a href="comercio.html">Comercio y servicios</a><a href="viajes-hoteles.html">Agencias y hoteles</a><a href="precios.html">Precios</a></div>
+        <div><h3>Empezar</h3><a href="registro.html">Probar gratis 30 días</a><a href="cotizar.html">Solicitar cotización</a><a href="#login">Iniciar sesión</a></div>
+        <div><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© Bisnes · Yarkan SAC</small>
+        <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+        <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>
+  <!-- Solo para comparar las dos versiones de Precios en el diseño; no va en el sitio publicado -->
+  <div class="seg" role="navigation" aria-label="Comparar versiones de Precios" style="position:fixed;right:1rem;bottom:1rem;z-index:50;padding:.2rem;box-shadow:var(--shadow-float)">
+    <a href="precios.html" aria-current="page" style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#fff;background:linear-gradient(180deg,#1a8fd6,#0050b8)">Versión A</a>
+    <a href="precios-b.html"  style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#2c4f6b;background:transparent">Versión B</a>
+  </div>
+  <script src="../content/precios.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/modular.js"></script>
+</body>
+</html>

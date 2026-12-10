@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bisnes · Todo tu negocio, en un solo sistema</title>
+  <meta name="description" content="Factura a SUNAT, controla inventario, caja y contabilidad en un solo sistema. Prueba gratis 30 días.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Montserrat:wght@400;500;600&family=Righteous&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- 0 · Acceso de clientes: separado de la captación -->
+  <header class="yk-header">
+    <div class="container yk-header__in yk-glass">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="yk-brand" href="/" aria-label="Bisnes, inicio"><span class="yk-brand__mark" aria-hidden="true">b</span>Bisnes</a>
+      <nav class="yk-nav" aria-label="Principal">
+        <a href="#rubros">Para tu negocio</a>
+        <a href="#precios">Precios</a>
+      </nav>
+      <a class="yk-login" href="#login" data-event="iniciar_sesion" data-location="header">Iniciar sesión</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 1 · Un mensaje, una acción principal -->
+    <section class="hero on-dark" aria-labelledby="h1">
+      <div class="hero__glow" aria-hidden="true"><i></i><i></i></div>
+      <div class="container">
+        <div class="hero__copy">
+          <h1 id="h1" data-reveal>Todo tu negocio, en un <em>solo sistema</em></h1>
+          <p data-reveal style="--i:2">Factura a SUNAT, controla inventario, caja y contabilidad. Para comercios, agencias de viaje y hoteles.</p>
+          <div class="hero__cta" data-reveal style="--i:4">
+            <a class="yk-btn yk-btn--primary yk-btn--lg" href="#registro" data-event="probar_gratis" data-location="hero">Probar gratis 30 días</a>
+            <div class="hero__alt">
+              <span>¿Agencia de viajes u hotel?</span>
+              <a class="yk-btn yk-btn--glass" href="#cotizar" data-event="solicitud_cotizacion" data-location="hero">Solicitar cotización</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 · Captura real del tablero (nombre y avatar de la cuenta de prueba están tapados) -->
+        <div class="stage" data-reveal style="--i:6">
+          <div class="stage__tilt">
+            <div class="yk-shot">
+              <div class="yk-shot__body">
+                <img src="assets/tablero-1600.webp"
+                     srcset="assets/tablero-1600.webp 1600w, assets/tablero-2400.webp 2400w"
+                     sizes="(min-width: 64rem) 1024px, 100vw"
+                     width="1600" height="778" fetchpriority="high"
+                     alt="Tablero de Bisnes: ingresos, gastos, facturas por cobrar y pagar, y flujo de efectivo">
+              </div>
+            </div>
+          </div>
+          <ul class="stage__floats" aria-label="Módulos de Bisnes">
+            <li class="yk-float"><span class="yk-float__title"><span class="yk-float__dot"></span>Facturación SUNAT</span><span class="yk-float__bars" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="yk-float"><span class="yk-float__title"><span class="yk-float__dot yk-float__dot--orange"></span>Inventario</span><span class="yk-float__bars" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="yk-float"><span class="yk-float__title"><span class="yk-float__dot"></span>Tesorería y contabilidad</span><span class="yk-float__bars" aria-hidden="true"><i></i><i></i></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · Prueba social y credenciales (logos y testimonios: marcadores) -->
+    <section class="trust container" aria-labelledby="h-trust">
+      <h2 id="h-trust" data-reveal>Respaldo en el que puedes confiar</h2>
+      <ul class="trust__row" data-reveal style="--i:1">
+        <li class="yk-placeholder trust__slot">[Logo SUNAT]</li>
+        <li class="yk-placeholder trust__slot">[Logo AWS]</li>
+        <li class="yk-placeholder trust__slot">[Logo CCL]</li>
+        <li class="yk-placeholder trust__slot">[Logo Bizlinks]</li>
+        <li class="yk-placeholder trust__slot">[Logo ISO 27001]</li>
+      </ul>
+      <p class="trust__note">Vigencia y permiso de uso de cada logo, por confirmar.</p>
+      <p class="trust__since">Sistema peruano de Yarkan, hecho en Perú desde 2004.</p>
+      <div class="proof" data-reveal style="--i:2"><div class="yk-placeholder" style="min-height:6rem">[TESTIMONIO POR RUBRO · PENDIENTE]</div></div>
+    </section>
+
+    <!-- 4 · Entradas por rubro: dos caminos -->
+    <section class="band on-dark" id="rubros" aria-labelledby="h-rubros">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <h2 id="h-rubros">¿Qué tipo de <em>negocio</em> tienes?</h2>
+          <p>Elige tu camino y ve lo que Bisnes hace por ti.</p>
+        </div>
+        <div class="rubros">
+          <article class="yk-glass-dark yk-rubro" data-reveal>
+            <span class="yk-rubro__tag">Comercio y servicios</span>
+            <h3>Bodegas, boticas, ferreterías y más</h3>
+            <ul>
+              <li>Facturación electrónica con SUNAT</li>
+              <li>Inventario con lotes y series, y punto de venta</li>
+              <li>Caja, bancos y contabilidad en el mismo lugar</li>
+            </ul>
+            <a class="yk-btn yk-btn--primary" href="#registro" data-event="probar_gratis" data-location="rubro_comercio">Probar gratis 30 días</a>
+          </article>
+          <article class="yk-glass-dark yk-rubro" data-reveal style="--i:2">
+            <span class="yk-rubro__tag yk-rubro__tag--alt">Agencias de viaje y hoteles</span>
+            <h3>Reservas y cuentas en un solo lugar</h3>
+            <ul>
+              <li>Hoteles: reservas, check-in y check-out, calendario y tarifas</li>
+              <li>Agencias: cotizaciones, paquetes y reservas</li>
+              <li>Facturación y contabilidad conectadas</li>
+            </ul>
+            <a class="yk-btn yk-btn--glass" href="#cotizar" data-event="solicitud_cotizacion" data-location="rubro_viajes">Solicitar cotización</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Precios claros (se pintan desde content/precios.js) -->
+    <section class="section" id="precios" aria-labelledby="h-precios">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <h2 id="h-precios">Precios claros, <em>por mes</em></h2>
+          <p>Elige según tus usuarios. Todos los planes se pueden probar 30 días.</p>
+        </div>
+        <div class="planes-bar" data-reveal>
+          <div class="yk-seg" id="planes-seg" role="group" aria-label="Tipo de plan"></div>
+        </div>
+        <ul class="planes" id="planes" aria-live="polite">
+          <li class="yk-placeholder">Activa JavaScript para ver los precios, o revisa la página Precios.</li>
+        </ul>
+        <div class="pricing__foot" data-reveal>
+          <a class="yk-link" href="#precios-pagina">Ver todos los detalles de precios →</a>
+          <a class="yk-link" href="#cotizar" data-event="solicitud_cotizacion" data-location="precios_foot">Agencias y hoteles: solicitar cotización →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="yk-footer">
+    <div class="container yk-footer__in">
+      <p>Bisnes · Yarkan SAC · [DATOS DE CONTACTO Y LEGALES PENDIENTES]</p>
+      <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+      <div class="devbar">
+        <span>Vista de diseño · tipografía:</span>
+        <div class="yk-seg">
+          <button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button>
+          <button type="button" data-set-type="producto" aria-pressed="false">Producto</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="content/precios.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/precios.js"></script>
+</body>
+</html>
