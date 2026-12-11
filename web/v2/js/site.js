@@ -40,6 +40,31 @@
     burger.setAttribute("aria-expanded", String(open));
   });
 
+  /* Menús desplegables del header: clic para abrir, Escape o clic fuera para cerrar */
+  var dds = Array.prototype.slice.call(document.querySelectorAll(".dd__btn"));
+  function closeDd(except) {
+    dds.forEach(function (b) {
+      if (b === except) return;
+      b.setAttribute("aria-expanded", "false");
+      document.getElementById(b.getAttribute("aria-controls")).hidden = true;
+    });
+  }
+  dds.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") !== "true";
+      closeDd(b);
+      b.setAttribute("aria-expanded", String(open));
+      document.getElementById(b.getAttribute("aria-controls")).hidden = !open;
+    });
+  });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".dd")) closeDd(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var openBtn = dds.filter(function (b) { return b.getAttribute("aria-expanded") === "true"; })[0];
+    closeDd();
+    if (openBtn) openBtn.focus();
+  });
+
   /* Sin Bisnes / Con Bisnes */
   var stage = document.getElementById("vs");
   if (stage) {
@@ -100,13 +125,21 @@
   function cl(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
   function p(t, a, b) { return cl((t - a) / (b - a)); }
   function eio(x) { return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  function top(el) { var y = 0; while (el && el !== stage) { y += el.offsetTop; el = el.offsetParent; } return y; }
   function render(s) {
     var sh = stage.offsetHeight;
     hcopy.style.opacity = (1 - eio(p(s, 0.02, 0.3))).toFixed(3);
     hcopy.style.transform = "translateY(" + (-110 * eio(p(s, 0, 0.4))).toFixed(1) + "px)";
     var climb = eio(p(s, 0.04, 0.8));
     if (htrust) { var tr = eio(p(s, 0.5, 0.9)); htrust.style.opacity = tr.toFixed(3); htrust.style.transform = "translateY(" + (16 * (1 - tr)).toFixed(1) + "px)"; }
-    hcard.style.transform = "translateY(" + (-0.3 * sh * climb).toFixed(1) + "px) scale(" + (1 + climb * (window.innerWidth < 700 ? 0.04 : 0.22)).toFixed(4) + ")";
+    var grow = window.innerWidth < 700 ? 0.04 : 0.22, lift = 0.3 * sh;
+    if (htrust) {
+      /* El ERP sube lo necesario y crece solo hasta donde no tape el título de los logos (deja 1,5 rem de aire) */
+      var trustTop = top(htrust.querySelector("h2")) - 24, cardH = hcard.offsetHeight, cardBottom = top(hcard) + cardH;
+      lift = Math.max(lift, cardBottom - trustTop);
+      grow = Math.max(0, Math.min(grow, (2 * (trustTop - (cardBottom - lift))) / cardH));
+    }
+    hcard.style.transform = "translateY(" + (-lift * climb).toFixed(1) + "px) scale(" + (1 + climb * grow).toFixed(4) + ")";
   }
   var cur = 0, target = 0, raf = 0;
   function measure() {
@@ -144,13 +177,17 @@
 (function () {
   var mx = document.getElementById("mx") || document.getElementById("hub");
   if (!mx) return;
-  var tabs = [].slice.call(mx.querySelectorAll('[role="tab"]')), panels = [].slice.call(mx.querySelectorAll('[role="tabpanel"]'));
+  var tabs = [].slice.call(mx.querySelectorAll('[role="tab"], .hnode')), panels = [].slice.call(mx.querySelectorAll('[role="tabpanel"]'));
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches, auto = !reduce, visible = false, cur = 0;
   function select(i, focus) {
     cur = (i + tabs.length) % tabs.length;
-    tabs.forEach(function (t, k) { var on = k === cur; t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1; panels[k].classList.toggle("is-on", on); });
+    tabs.forEach(function (t, k) {
+      var on = k === cur;
+      if (t.classList.contains("hnode")) { t.toggleAttribute("data-on", on); return; }
+      t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1; panels[k].classList.toggle("is-on", on);
+    });
     var ls = mx.querySelectorAll(".hline"); [].forEach.call(ls, function (l, k) { l.classList.toggle("is-on", k === cur); });
-    if (focus) tabs[cur].focus();
+    if (focus && tabs[cur].focus) tabs[cur].focus();
     /* reinicia la barra de progreso */
     mx.classList.remove("is-auto"); void mx.offsetWidth; if (auto && visible) mx.classList.add("is-auto");
   }

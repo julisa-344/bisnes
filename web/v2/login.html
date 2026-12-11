@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · Bisnes</title>
+  <meta name="description" content="Ingresa a tu sistema Bisnes.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/linea.css">
+  <link rel="stylesheet" href="css/login.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="lg-page">
+  <a class="skip" href="#login-form">Saltar al formulario</a>
+
+  <div class="sky lg__sky"></div>
+  <div class="lg">
+    <aside class="lg__show" id="lg-show" aria-label="Módulos de Bisnes">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE] -->
+      <a class="lg__brand" href="index.html" aria-label="Bisnes, inicio"><img src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+      <canvas class="lg__dots" id="lg-dots" aria-hidden="true"></canvas>
+
+      <!-- Escena decorativa: los módulos del sistema orbitan alrededor del isotipo -->
+      <div class="lg__stage" aria-hidden="true">
+        <div class="orb" id="orb">
+          <div class="orb__base"></div>
+          <div class="orb__ring orb__ring--1"><span class="orb__arc"></span></div>
+
+          <div class="orb__core"><div class="orb__core-in"><img src="../assets/bisnes-b.svg" alt="" width="42" height="60"></div></div>
+
+          <div class="orb__lane orb__lane--1">
+            <div class="orb__slot" style="--a: 0deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: 0s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><b>Ventas</b>
+            </div></div></div>
+            <div class="orb__slot" style="--a: 90deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -1.2s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5v9L12 21l9-4.5v-9"/><path d="M12 12v9"/></svg></span><b>Inventario</b>
+            </div></div></div>
+            <div class="orb__slot" style="--a: 180deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -2.4s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M15.5 15h2"/></svg></span><b>Caja y bancos</b>
+            </div></div></div>
+            <div class="orb__slot" style="--a: 270deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -3.1s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><b>Contabilidad</b>
+            </div></div></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="lg__copy">
+        <span class="tag">Bisnes ERP</span>
+        <p class="h-big"><span>Todo tu negocio,</span><span>en un solo sistema</span></p>
+        <p class="lg__lead">Factura, controla inventario, caja y contabilidad.</p>
+      </div>
+    </aside>
+
+    <main class="lg__main">
+      <div class="lg__card">
+        <a class="lg__back" href="index.html" aria-label="Volver al inicio" title="Volver al inicio"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <h1 class="lg__title">Inicia sesión</h1>
+        <p class="lg__sub">Ingresa a tu sistema Bisnes.</p>
+
+        <!-- Prototipo: el formulario no envía datos; el acceso real lo conecta el equipo del sistema -->
+        <form class="lg__form" id="login-form" novalidate>
+          <div class="lg-field">
+            <label for="lg-user">Correo o usuario</label>
+            <div class="lg-field__box">
+              <svg class="ico lg-field__ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+              <input id="lg-user" name="usuario" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="lg-user-err">
+            </div>
+            <p class="lg-field__err" id="lg-user-err" hidden></p>
+          </div>
+
+          <div class="lg-field">
+            <label for="lg-pass">Contraseña</label>
+            <div class="lg-field__box">
+              <svg class="ico lg-field__ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+              <input id="lg-pass" name="contrasena" type="password" autocomplete="current-password" required aria-describedby="lg-pass-err">
+              <button class="lg-field__eye" id="lg-eye" type="button" aria-label="Mostrar contraseña" aria-pressed="false">
+                <svg class="ico lg-eye--on" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="ico lg-eye--off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.6A9.8 9.8 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-2.9 3.6M6.6 6.6C3.9 8.3 2.5 12 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+              </button>
+            </div>
+            <p class="lg-field__err" id="lg-pass-err" hidden></p>
+          </div>
+
+          <div class="lg__row">
+            <label class="lg-check"><input type="checkbox" name="recordar"><span class="lg-check__box" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-6.5"/></svg></span>Recordarme</label>
+            <a class="lg__link" href="#" data-pending="enlace por definir">¿Olvidaste tu contraseña?</a>
+          </div>
+
+          <div class="lg__status" id="lg-status" role="status" aria-live="polite"></div>
+
+          <button class="btn btn--ink btn--lg btn--block" id="lg-submit" type="submit">Ingresar</button>
+        </form>
+
+        <p class="lg__alt">¿Aún no tienes cuenta? <a class="lg__link" href="registro.html" data-event="probar_gratis" data-location="login">Prueba gratis 30 días</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/site.js"></script>
+  <script src="js/util.js" defer></script>
+  <script src="js/login.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ventas y facturación electrónica · Bisnes</title>
+  <meta name="description" content="Cotiza, emite facturas, boletas y notas de crédito a SUNAT y genera guías de remisión en un solo sistema. Prueba gratis 30 días.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Outfit:wght@200..400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/linea.css">
+  <script>
+    document.documentElement.classList.add("js");
+    /* Bandera de desarrollo: añade ?dev a la URL para ver controles y marcadores internos. Sin ella, no se ven. */
+    if (/[?&]dev\b/.test(location.search)) { try { sessionStorage.setItem("bisnes-dev", "1"); } catch (e) {} }
+    if (/[?&]prod\b/.test(location.search)) { try { sessionStorage.removeItem("bisnes-dev"); } catch (e) {} }
+    try { if (sessionStorage.getItem("bisnes-dev")) document.documentElement.setAttribute("data-dev", ""); } catch (e) {}
+  </script>
+  <style>
+    .dev-only { display: none !important; }
+    [data-dev] .dev-only { display: revert !important; }
+    section[id] { scroll-margin-top: 5.5rem; }
+    .pending { background: color-mix(in srgb, var(--orange) 22%, transparent); border-radius: .35rem; padding: 0 .3rem; font-weight: 600; }
+  </style>
+</head>
+<body class="home">
+  <!-- Íconos reutilizables: <svg class="i"><use href="#i-…"/></svg> -->
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <!-- [IMAGOTIPO OFICIAL PENDIENTE]: con slogan en la primera aparición, sin cambios -->
+      <a class="brand" href="index.html" aria-label="Bisnes, inicio"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal"><div class="dd"><button class="dd__btn" type="button" aria-expanded="false" aria-controls="dd-producto">Producto<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd__panel" id="dd-producto" hidden><div class="dd__grid dd__grid--4"><div class="dd__col"><p class="dd__t">Vender</p><a class="dd__it" href="ventas.html" aria-current="page"><b>Ventas y facturación electrónica</b><span>Cotiza, factura y emite guías</span></a><a class="dd__it" href="index.html#modulos"><b>Punto de venta</b><span>Venta rápida en mostrador</span></a></div><div class="dd__col"><p class="dd__t">Comprar y almacenar</p><a class="dd__it" href="index.html#modulos"><b>Compras e importaciones</b><span>Ordena, recibe y registra</span></a><a class="dd__it" href="index.html#modulos"><b>Inventario y almacenes</b><span>Stock, kardex y valorización</span></a></div><div class="dd__col"><p class="dd__t">Finanzas</p><a class="dd__it" href="index.html#modulos"><b>Caja y bancos</b><span>Pagos, cobros y cajas</span></a><a class="dd__it" href="index.html#modulos"><b>Contabilidad y SUNAT</b><span>Asientos automáticos y libros</span></a><a class="dd__it" href="index.html#modulos"><b>Reportes del negocio</b><span>Ventas, rentabilidad y rankings</span></a></div><div class="dd__col"><p class="dd__t">Gestión y web</p><a class="dd__it" href="index.html#modulos"><b>Empresa, usuarios y permisos</b><span>Sucursales, roles y control</span></a><a class="dd__it" href="index.html#modulos"><b>Página web</b><span>Sitio, blog y formularios</span></a></div></div><a class="dd__foot" href="index.html#modulos">Ver todas las funcionalidades →</a></div></div><div class="dd"><button class="dd__btn" type="button" aria-expanded="false" aria-controls="dd-soluciones">Soluciones por rubro<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd__panel" id="dd-soluciones" hidden><div class="dd__grid dd__grid--4"><a class="dd__it" href="comercio.html"><b>Comercio y distribución</b><span>Sucursales, almacenes y listas de precios</span></a><a class="dd__it dd__it--rubro" href="viajes-hoteles.html"><b>Hoteles</b><span>Reservas, housekeeping y motor de reservas</span></a><a class="dd__it dd__it--rubro" href="viajes-hoteles.html"><b>Agencias de viajes</b><span>Contratos, paquetes y reservas</span></a><a class="dd__it dd__it--rubro" href="cotizar.html"><b>Transporte de carga</b><span>Guías transportista y liquidaciones</span></a></div></div></div><a href="precios.html">Precios</a><div class="dd"><button class="dd__btn" type="button" aria-expanded="false" aria-controls="dd-recursos">Recursos<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd__panel" id="dd-recursos" hidden><div class="dd__grid dd__grid--4"><a class="dd__it" href="#" data-pending="enlace por definir"><b>Blog</b><span>Novedades y guías</span></a><a class="dd__it" href="#" data-pending="enlace por definir"><b>Guía de facturación electrónica</b><span>Paso a paso con SUNAT y OSE</span></a><a class="dd__it" href="#" data-pending="enlace por definir"><b>Consulta de comprobantes</b><span>Para los clientes de tu negocio</span></a><a class="dd__it" href="#" data-pending="enlace por definir"><b>Contacto</b><span>Habla con el equipo</span></a></div></div></div></nav>
+      <div class="hd__act">
+        <!-- Acceso de clientes: separado de la captación -->
+        <a class="login" href="login.html" data-event="iniciar_sesion" data-location="header_ventas"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-event="probar_gratis" data-location="header_ventas">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil"><details class="menu__grp"><summary>Producto</summary><p class="menu__t">Vender</p><a href="ventas.html" aria-current="page">Ventas y facturación electrónica</a><a href="index.html#modulos">Punto de venta</a><p class="menu__t">Comprar y almacenar</p><a href="index.html#modulos">Compras e importaciones</a><a href="index.html#modulos">Inventario y almacenes</a><p class="menu__t">Finanzas</p><a href="index.html#modulos">Caja y bancos</a><a href="index.html#modulos">Contabilidad y SUNAT</a><a href="index.html#modulos">Reportes del negocio</a><p class="menu__t">Gestión y web</p><a href="index.html#modulos">Empresa, usuarios y permisos</a><a href="index.html#modulos">Página web</a><a class="menu__all" href="index.html#modulos">Ver todas las funcionalidades →</a></details><details class="menu__grp"><summary>Soluciones por rubro</summary><a href="comercio.html">Comercio y distribución</a><a href="viajes-hoteles.html">Hoteles</a><a href="viajes-hoteles.html">Agencias de viajes</a><a href="cotizar.html">Transporte de carga</a></details><a class="menu__top" href="precios.html">Precios</a><details class="menu__grp"><summary>Recursos</summary><a href="#" data-pending="enlace por definir">Blog</a><a href="#" data-pending="enlace por definir">Guía de facturación electrónica</a><a href="#" data-pending="enlace por definir">Consulta de comprobantes</a><a href="#" data-pending="enlace por definir">Contacto</a></details><a class="btn btn--primary btn--block menu__cta" href="registro.html" data-event="probar_gratis" data-location="menu_ventas">Probar gratis</a></nav>
+  </header>
+  <main id="contenido">
+
+    <section class="phero" aria-labelledby="h1">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap phero__grid">
+        <div class="phero__copy">
+          <nav class="crumbs" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="index.html#modulos">Producto</a><span aria-hidden="true">/</span><a href="ventas.html" aria-current="page">Ventas y facturación</a></nav>
+          <h1 id="h1" class="h-big"><span>Vende y factura</span> <span>en un solo lugar</span></h1>
+          <p class="phero__lead">Cotiza, emite facturas y boletas a SUNAT y genera tus guías de remisión desde el mismo sistema.</p>
+          <div class="phero__cta">
+            <a class="btn btn--ink" href="registro.html" data-event="probar_gratis" data-location="hero_ventas">Probar gratis 30 días</a>
+            <a class="btn btn--paper" href="precios.html" data-event="ver_precios" data-location="hero_ventas">Ver precios</a>
+          </div>
+        </div>
+        <!-- Ilustración del comprobante; se puede cambiar por una captura real del módulo de ventas cuando esté -->
+        <div class="phero__vis" aria-hidden="true">
+          <div class="phero__win"><div class="m inv">
+            <div class="inv__top"><b class="m__t">Factura electrónica</b><span class="inv__tag">Venta</span></div>
+            <span class="m__f"><em>Cliente</em></span>
+            <span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span>
+            <div class="inv__tot"><span>Total</span><i></i></div>
+            <span class="m__btn">Emitir comprobante</span>
+          </div></div>
+        </div>
+      </div>
+      <div class="ticker" role="group" aria-label="Comprobantes y proveedores de emisión"><ul class="ticker__list"><li>Facturas electrónicas</li><li>Boletas</li><li>Notas de crédito</li><li>Guías de remisión</li><li>Cotizaciones</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul><ul class="ticker__list" aria-hidden="true"><li>Facturas electrónicas</li><li>Boletas</li><li>Notas de crédito</li><li>Guías de remisión</li><li>Cotizaciones</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul></div>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-flujo">
+      <div class="head"><span class="tag rv">Cómo vendes con Bisnes</span><h2 id="h-flujo" class="rv" style="--i:1">De la cotización <em>al despacho</em></h2></div>
+      <ol class="flow3" id="flujo">
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--reg"><b class="m__t">Cotización</b>
+            <span class="m__f"><em>Cliente</em><i class="m__ty"></i></span><span class="m__f"><em>Productos</em><i class="m__ty m__ty--s"></i></span>
+            <span class="m__btn">Guardar cotización<span class="m__ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">1</span><h3>Cotiza</h3><p>Arma la cotización con tus productos y precios.</p></div>
+        </li>
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--sale"><b class="m__t">Factura electrónica</b>
+            <span class="m__f"><em>Cliente</em></span><span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">2</span><h3>Factura</h3><p>Emite la factura o boleta electrónica a SUNAT.</p></div>
+        </li>
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--fe"><b class="m__t">Guía de remisión</b>
+            <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Punto de partida</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Punto de llegada</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Transportista</span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">3</span><h3>Despacha</h3><p>Genera la guía de remisión para trasladar la mercadería.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-comp">
+      <div class="com2__head">
+        <div><span class="tag rv">Comprobantes electrónicos</span>
+          <h2 id="h-comp" class="h-big rv" style="--i:1"><span>Tus comprobantes,</span> <span>en un lugar</span></h2></div>
+        <p class="com2__lead rv" style="--i:2">Emite directo con <b>SUNAT</b>, o con <b>Bizlinks</b> o <b>Nubefact</b>.</p>
+      </div>
+      <ul class="bento bento--4">
+        <li class="card card--accent rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h3>Facturas y boletas</h3><p>Comprobantes electrónicos válidos ante SUNAT.</p></li>
+        <li class="card card--accent rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></span><h3>Notas de crédito</h3><p>Para anular o corregir una venta.</p></li>
+        <li class="card card--accent rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span><h3>Guías de remisión</h3><p>Para el traslado de tu mercadería.</p></li>
+        <li class="card card--accent rv" style="--i:3"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>Cotizaciones</h3><p>Para enviar tus precios antes de vender.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec wrap feat" aria-labelledby="h-desp">
+      <!-- Foto de Pexels (licencia libre); fuente y autor en web/assets/fotos/CREDITOS.md -->
+      <figure class="feat__media rv">
+        <img src="../assets/fotos/venta-despacho-pexels-1200.jpg" srcset="../assets/fotos/venta-despacho-pexels-600.jpg 600w, ../assets/fotos/venta-despacho-pexels-1200.jpg 1200w" sizes="(min-width: 64rem) 34rem, 92vw" width="1200" height="800" loading="lazy" alt="Repartidor cargando cajas en una furgoneta frente a un almacén">
+      </figure>
+      <div class="feat__copy">
+        <span class="tag rv">Guías de remisión</span>
+        <h2 id="h-desp" class="h-big rv" style="--i:1"><span>Del almacén</span> <span>a tu cliente</span></h2>
+        <p class="com2__lead rv" style="--i:2">Emite la guía de remisión electrónica cuando despachas tu mercadería, desde el mismo sistema en el que vendes.</p>
+        <a class="link rv" style="--i:3" href="registro.html" data-event="probar_gratis" data-location="guias_ventas">Pruébalo gratis 30 días <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </section>
+
+    <section class="sec wrap split2" aria-labelledby="h-conn">
+      <div class="faq2__side">
+        <span class="tag rv">Todo conectado</span>
+        <h2 id="h-conn" class="h-big rv" style="--i:1"><span>Cada venta,</span> <span>conectada</span></h2>
+        <!-- Foto de Pexels (licencia libre); fuente y autor en web/assets/fotos/CREDITOS.md -->
+        <figure class="split2__media rv" style="--i:2">
+          <img src="../assets/fotos/venta-mostrador-pexels-1200.jpg" srcset="../assets/fotos/venta-mostrador-pexels-600.jpg 600w, ../assets/fotos/venta-mostrador-pexels-1200.jpg 1200w" sizes="(min-width: 64rem) 26rem, 92vw" width="1200" height="801" loading="lazy" alt="Vendedor cobrando a una clienta en el mostrador de su tienda">
+        </figure>
+      </div>
+      <ol class="conn">
+        <li class="rv"><h3>Inventario</h3><p>El stock se actualiza con cada venta.</p></li>
+        <li class="rv" style="--i:1"><h3>Caja y bancos</h3><p>Registra los cobros de tus clientes.</p></li>
+        <li class="rv" style="--i:2"><h3>Contabilidad</h3><p>Asientos automáticos y libros para tu contador.</p></li>
+        <li class="rv" style="--i:3"><h3>Reportes</h3><p>Ventas, rentabilidad y rankings de tu negocio.</p></li>
+      </ol>
+    </section>
+
+    <section class="band-ah" aria-labelledby="h-act"><div class="wrap">
+      <div class="head"><span class="tag rv">Facturación electrónica</span><h2 id="h-act" class="rv" style="--i:1">Actívala en <em>tres pasos</em></h2><p class="rv" style="--i:2">Un asistente te guía dentro del sistema.</p></div>
+      <ul class="bento">
+        <li class="card card--accent c2 rv"><span class="card__ico card__n">1</span><h3>Contribuyente</h3><p>Registra los datos de tu empresa.</p></li>
+        <li class="card card--accent c2 rv" style="--i:1"><span class="card__ico card__n">2</span><h3>Alta PSE / OSE</h3><p>Elige con quién emitir: SUNAT, Bizlinks o Nubefact.</p></li>
+        <li class="card card--accent c2 rv" style="--i:2"><span class="card__ico card__n">3</span><h3>Numeración</h3><p>Define las series de tus comprobantes.</p></li>
+      </ul>
+      <div class="band-ah__cta rv" style="--i:3"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="activar_ventas">Probar gratis 30 días</a></div>
+    </div></section>
+
+    <section class="sec wrap faq2" aria-labelledby="h-faq">
+      <svg class="anillo" viewBox="0 0 24 26" aria-hidden="true" focusable="false"><path class="anillo__b" d="M12 0C18.6274 0 24 5.8203 24 13C24 20.1797 18.6274 26 12 26C5.37258 26 0 20.1797 0 13C0 5.8203 5.37258 0 12 0ZM12 7C8.68629 7 6 9.91015 6 13.5C6 17.0899 8.68629 20 12 20C15.3137 20 18 17.0899 18 13.5C18 9.91015 15.3137 7 12 7Z"/><path class="anillo__o" d="M12.377 14.0986L8.0293 18.3721C6.78539 17.1811 6 15.4408 6 13.501C6 11.8364 6.57747 10.3179 7.52734 9.16797L12.377 14.0986Z"/></svg>
+      <div class="faq2__side">
+        <span class="tag rv">Dudas comunes</span>
+        <h2 id="h-faq" class="h-big rv" style="--i:1"><span>Preguntas</span> <span>frecuentes</span></h2>
+      </div>
+      <div class="faq"><details class="rv"><summary>¿Con quién emito mis comprobantes?</summary><div class="ans">Directo con SUNAT, o con Bizlinks o Nubefact. Lo eliges al activar la facturación.</div></details><details class="rv"><summary>¿Cómo activo la facturación electrónica?</summary><div class="ans">Con un asistente de tres pasos: datos del contribuyente, alta PSE / OSE y numeración.</div></details><details class="rv"><summary>¿Puedo emitir guías de remisión?</summary><div class="ans">Sí, desde el mismo módulo de ventas.</div></details><details class="rv"><summary>¿Cómo anulo o corrijo una factura?</summary><div class="ans">Emitiendo una nota de crédito desde el sistema.</div></details><details class="rv"><summary>¿Cuántos comprobantes puedo emitir al mes?</summary><div class="ans">Depende del plan: desde 50 hasta 2.500 comprobantes al mes. <a href="precios.html">Ver precios</a>.</div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details></div>
+    </section>
+
+    <section class="cta on-blue" aria-labelledby="h-cta">
+    <div class="wrap"><h2 id="h-cta" class="rv">Empieza a facturar <em>hoy</em></h2><p class="rv" style="--i:1">Prueba Bisnes gratis 30 días con tu propio negocio.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="cta_final_ventas">Probar gratis 30 días</a><a class="btn btn--glass" href="precios.html" data-event="ver_precios" data-location="cta_final_ventas">Ver precios</a></div></div>
+  </section>
+
+  </main>
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="index.html" style="min-height:0"><img class="brand__logo" src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de Yarkan SAC, desde 2004.</p></div>
+        <div><h3>Para tu negocio</h3><a href="index.html#comercio">Comercio y servicios</a><a href="index.html#agencias-hoteles">Agencias y hoteles</a><a href="precios.html">Precios</a></div>
+        <div><h3>Empezar</h3><a href="registro.html">Probar gratis 30 días</a><a href="cotizar.html">Solicitar cotización</a><a href="login.html">Iniciar sesión</a></div>
+        <div class="dev-only"><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© Bisnes · Yarkan SAC</small>
+        <!-- Solo para revisar el diseño; no va en el sitio publicado -->
+        <div class="dev-only" style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <script src="js/util.js" defer></script>
+  <script src="js/animaciones.js" defer></script>
+  <script src="js/flujo.js" defer></script>
+</body>
+</html>
