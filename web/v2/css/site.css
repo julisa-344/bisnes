@@ -949,3 +949,13 @@ em { color: var(--blue-ui); }
 .home .hd__in { transition: background .3s, border-color .3s, box-shadow .3s, backdrop-filter .3s; }
 .home:not(.hd-solid) .hd__in { background: transparent; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 @media (prefers-reduced-motion: reduce) { .home .hd__in { transition: none; } }
+
+/* Inicio: hero a sangre (sin márgenes) y cabecera con fondo propio, dentro del hero */
+.home .story { --full: var(--stage); }
+.home .hero--home { left: 0; right: 0; top: 0; border-radius: 0 0 2rem 2rem; }
+.home .hd { padding: 0; }
+.home .hd__in { padding-inline: clamp(1rem, 4vw, 2rem); border: 0; border-radius: 0; background: rgb(255 255 255 / .62); box-shadow: none;
+  -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
+.home:not(.hd-solid) .hd__in { background: rgb(255 255 255 / .62); border-color: transparent; box-shadow: none;
+  -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
+.home.hd-solid .hd__in { background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px -22px rgb(0 48 73 / .5); }
