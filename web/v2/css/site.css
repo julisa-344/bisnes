@@ -965,3 +965,7 @@ em { color: var(--blue-ui); }
 .home .hd__in { padding-inline: 1rem; border: 1px solid rgb(255 255 255 / .85); border-radius: 1.25rem; box-shadow: 0 12px 30px -18px rgb(0 48 73 / .35); }
 .home.hd-solid .hd__in { box-shadow: 0 12px 30px -18px rgb(0 48 73 / .45); }
 .home .hero__scene { padding-top: calc(clamp(2.5rem, 6vw, 4.5rem) + 4rem); }
+
+/* Inicio: el hero (contenedor) sin esquinas redondeadas, también en su animación de apertura */
+.home .hero--home { border-radius: 0; animation-name: hOpenSq; }
+@keyframes hOpenSq { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
