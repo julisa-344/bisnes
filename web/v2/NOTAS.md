@@ -85,3 +85,5 @@ Producto ▾ · Soluciones por rubro ▾ · Precios · Recursos ▾, más «Inic
 - Ventas: el hero muestra una maqueta de la lista de Cotizaciones del sistema (Número, Estado, Fecha, Cliente, Importe; datos de ejemplo marcados) en la ventana de vidrio; el cintillo lista los cinco documentos de Ventas (Cotizaciones, Órdenes de requisición, Guías de salida y remitente, Facturas de venta, Notas de crédito) + SUNAT, Bizlinks, Nubefact.
 
 - Ventas (hero): la maqueta de Cotizaciones ahora es una animación en bucle de 14 s solo con CSS: pulso en «Agregar nueva» → vista «Nueva cotización» (se escribe el cliente, aparece el producto y el total, «Guardar») → vuelve la lista con la cotización nueva arriba, que pasa de «Vigente» a «Facturada». Con movimiento reducido se muestra la lista final, sin animación. Datos de ejemplo marcados.
+
+- Ventas (hero): se cambió la maqueta CSS por el GIF cotizacion-ventas-bisnes.gif (web/assets, 680×460, ~3,4 MB) dentro de la ventana de vidrio. Pendiente: reemplazarlo por una grabación real del sistema (más liviana, p. ej. WebM/MP4) y confirmar los datos de ejemplo.

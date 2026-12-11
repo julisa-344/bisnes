@@ -314,55 +314,8 @@ ul.hub__nodes { margin: 0; padding: 0; list-style: none; }
 .phero__vis { position: relative; width: min(30rem, 100%); justify-self: center; animation: hIn 1.1s var(--ease-out) .3s both; }
 .phero__win { padding: 10px; border: 1px solid rgb(255 255 255 / .85); border-radius: var(--r-card); background: rgb(255 255 255 / .62);
   backdrop-filter: var(--glass); -webkit-backdrop-filter: var(--glass); box-shadow: 0 24px 60px -24px rgb(0 48 73 / .35), inset 0 1px 0 rgb(255 255 255 / .7); }
-.cot { display: grid; gap: .9rem; padding: 1.25rem; border-radius: var(--r-piece); background: #fff; color: var(--ink); font-size: 1rem; }
-.cot__stage { display: grid; min-height: 20.5rem; animation: cotStage 14s linear infinite; }
-.cot__view { grid-area: 1 / 1; display: grid; align-content: start; gap: .9rem; }
-.cot__view--list { animation: cotList 14s linear infinite; }
-.cot__view--form { animation: cotForm 14s linear infinite; }
-.cot__top { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
-.cot__t { font-family: var(--font-title); font-weight: 400; font-size: 1.35rem; color: var(--blue); }
-.cot__add, .cot__save { padding: .4rem .8rem; border-radius: .4rem; background: var(--orange); color: #1a1a1a; font-weight: 600; white-space: nowrap; }
-.cot__add { animation: cotPulse 14s linear infinite; }
-.cot__save { animation: cotSave 14s linear infinite; }
-.cot__filter { justify-self: start; padding: .3rem .8rem; border: 1px solid var(--ink); border-radius: .4rem; }
-.cot__tbl { display: grid; }
-.cot__r { display: grid; grid-template-columns: 1.15fr 1.1fr 1.15fr 1fr 1.25fr; gap: .25rem; align-items: center; padding: .6rem .5rem; border-bottom: 1px solid var(--tint-15); white-space: nowrap; overflow: hidden; }
-.cot__h { background: var(--tint-6); color: var(--text-soft); font-weight: 500; }
-.cot .num { text-align: right; }
-.cot__new { animation: cotNew 14s linear infinite; }
-.cot__st { display: grid; }
-.cot__st i { grid-area: 1 / 1; font-style: normal; }
-.cot__st--v { animation: cotVig 14s linear infinite; }
-.cot__st--f { animation: cotFac 14s linear infinite; }
-.cot__field { display: grid; gap: .3rem; }
-.cot__field small { font-size: 1rem; color: var(--text-soft); }
-.cot__input { padding: .6rem .75rem; border: 1px solid var(--tint-30); border-radius: .4rem; min-height: 2.75rem; }
-.cot__typed { display: inline-block; width: 0; overflow: hidden; white-space: nowrap; vertical-align: bottom; border-right: 2px solid var(--blue); animation: cotType 14s linear infinite; }
-.cot__line { display: grid; grid-template-columns: 2fr .5fr 1fr; gap: .25rem; padding: .6rem .5rem; border-bottom: 1px solid var(--tint-15); animation: cotLine 14s linear infinite; }
-.cot__line--tot { grid-template-columns: 1fr 1fr; font-weight: 600; animation-name: cotTot; }
-.cot__note { margin: 0; color: var(--text-soft); }
-@keyframes cotStage { 0% { opacity: 0; } 3%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
-@keyframes cotList { 0%, 30% { opacity: 1; } 32%, 70% { opacity: 0; } 72%, 100% { opacity: 1; } }
-@keyframes cotForm { 0%, 30% { opacity: 0; } 32%, 70% { opacity: 1; } 72%, 100% { opacity: 0; } }
-@keyframes cotPulse { 0%, 20% { box-shadow: 0 0 0 0 rgb(255 120 0 / 0); scale: 1; } 24% { box-shadow: 0 0 0 .5rem rgb(255 120 0 / .35); scale: 1; } 28% { scale: .94; } 31%, 100% { box-shadow: 0 0 0 0 rgb(255 120 0 / 0); scale: 1; } }
-@keyframes cotType { 0%, 36% { width: 0; animation-timing-function: steps(9, end); } 47%, 100% { width: 9.5ch; } }
-@keyframes cotLine { 0%, 49% { opacity: 0; translate: 0 .5rem; } 53%, 100% { opacity: 1; translate: 0 0; } }
-@keyframes cotTot { 0%, 55% { opacity: 0; translate: 0 .5rem; } 59%, 100% { opacity: 1; translate: 0 0; } }
-@keyframes cotSave { 0%, 63% { scale: 1; } 65% { scale: .93; } 67%, 100% { scale: 1; } }
-@keyframes cotNew { 0%, 72% { max-height: 0; padding-block: 0; border-width: 0; opacity: 0; } 79%, 100% { max-height: 3.5rem; padding-block: .6rem; border-width: 1px; opacity: 1; } }
-@keyframes cotVig { 0%, 86% { opacity: 1; } 90%, 100% { opacity: 0; } }
-@keyframes cotFac { 0%, 86% { opacity: 0; } 90%, 100% { opacity: 1; } }
-.phero__vis--list { width: min(36rem, 100%); min-width: 0; }
-@media (max-width: 39.99rem) {
-  .cot { padding: 1rem; }
-  .cot__r { grid-template-columns: 1.3fr 1.2fr 1.3fr; }
-  .cot__r > :is(:nth-child(3), :nth-child(4)) { display: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cot__stage, .cot__view--list, .cot__add, .cot__new, .cot__st--v, .cot__st--f { animation: none; }
-  .cot__view--form { display: none; }
-  .cot__st--v { opacity: 0; }
-}
+.phero__vis--gif { width: min(36rem, 100%); min-width: 0; }
+.phero__gif { display: block; width: 100%; height: auto; border-radius: var(--r-piece); }
 @media (min-width: 64rem) { .phero__grid { grid-template-columns: 1.1fr 1fr; gap: 4rem; } .phero__vis { justify-self: end; } }
 
 /* De la cotización al despacho: tres tarjetas en fila que se reproducen una tras otra (js/flujo.js); la línea une los números */
