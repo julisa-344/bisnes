@@ -922,3 +922,14 @@ em { color: var(--blue-ui); }
   .hero__trust .trk .proof__logos { animation: none; min-width: 0; }
   .hero__trust .trk .proof__logos[aria-hidden="true"], .hero__trust .trk .proof__logos li[aria-hidden="true"] { display: none; }
 }
+
+/* Footer: mismo lenguaje de paneles de la página (margen .75 rem, radio 2 rem), en celeste muy claro para no competir con el cierre */
+.ft { margin: var(--section-y) .75rem .75rem; padding: clamp(2rem, 5vw, 3.5rem) 0 1.25rem; border: 0; border-radius: 2rem; background: #eef6fb; color: #17395c; }
+.ft__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.ft__grid > div:first-child { grid-column: 1 / -1; }
+.ft__grid > div:first-child p { max-width: 20rem; margin: .75rem 0 0 !important; }
+.ft h3 { margin: 0 0 .5rem; font-family: "Figtree", system-ui, sans-serif; font-weight: 600; color: #003049; }
+.ft a { min-height: 2.5rem; color: #17395c; }
+.ft a:hover { color: var(--color-blue); }
+.ft__bar { margin-top: 2rem; border-top-color: rgb(0 48 73 / .12); }
+@media (min-width: 52rem) { .ft__grid { grid-template-columns: 1.6fr repeat(auto-fit, minmax(10rem, 1fr)); } .ft__grid > div:first-child { grid-column: auto; } }
