@@ -923,3 +923,11 @@ em { color: var(--blue-ui); }
 /* Inicio: el hero (contenedor) sin esquinas redondeadas, también en su animación de apertura */
 .home .hero--home { border-radius: 0; animation-name: hOpenSq; }
 @keyframes hOpenSq { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* Tarjetas de plan: los usuarios van como primer ítem de la lista (con check), el precio abre la tarjeta */
+.plan li.is-key { font-weight: 600; }
+.plan__price { margin-top: 0; }
+
+/* Cabecera: más aire a los lados (una sola medida para todas las páginas) */
+:root { --hd-x: clamp(1rem, 4vw, 3rem); }
+.hd, .home .hd { padding-inline: var(--hd-x); }

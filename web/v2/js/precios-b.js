@@ -54,11 +54,10 @@
     base.forEach(function (p, i) {
       var mes = p.mes + conta.precio[Math.min(i, conta.precio.length - 1)]; /* plan base + Contabilidad */
       var li = el("li", "plan" + (i === 1 ? " plan--feat" : ""));
-      var head = el("div", "plan__head"), ic = el("span", "plan__ic"); ic.innerHTML = USER_ICO;
-      head.appendChild(ic); head.appendChild(el("h3", null, pl(p.usuarios, "usuario", "usuarios"))); li.appendChild(head);
       var price = el("p", "plan__price", money(disc(mes))); price.appendChild(el("small", null, " /mes")); li.appendChild(price);
       if (state.annual) li.appendChild(el("p", "plan__sub", "Pagas " + money(Math.round(mes * 12 * (1 - data.descuentoAnual))) + " al año"));
       var ul = el("ul");
+      ul.appendChild(el("li", "is-key", pl(p.usuarios, "usuario", "usuarios")));
       ul.appendChild(el("li", null, pl(p.almacenes, "almacén", "almacenes")));
       if (p.comprobantes != null) ul.appendChild(el("li", null, "Hasta " + nf.format(p.comprobantes) + " comprobantes al mes"));
       incl.forEach(function (t) { ul.appendChild(el("li", null, t)); });
