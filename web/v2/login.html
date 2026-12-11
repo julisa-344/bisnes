@@ -21,8 +21,6 @@
   <div class="sky lg__sky"></div>
   <div class="lg">
     <aside class="lg__show" id="lg-show" aria-label="Módulos de Bisnes">
-      <!-- [IMAGOTIPO OFICIAL PENDIENTE] -->
-      <a class="lg__brand" href="index.html" aria-label="Bisnes, inicio"><img src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
       <canvas class="lg__dots" id="lg-dots" aria-hidden="true"></canvas>
 
       <!-- Escena decorativa: los módulos del sistema orbitan alrededor del isotipo -->
@@ -30,6 +28,7 @@
         <div class="orb" id="orb">
           <div class="orb__base"></div>
           <div class="orb__ring orb__ring--1"><span class="orb__arc"></span></div>
+          <div class="orb__ring orb__ring--2"></div>
 
           <div class="orb__core"><div class="orb__core-in"><img src="../assets/bisnes-b.svg" alt="" width="42" height="60"></div></div>
 
@@ -37,16 +36,28 @@
             <div class="orb__slot" style="--a: 0deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: 0s">
               <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><b>Ventas</b>
             </div></div></div>
-            <div class="orb__slot" style="--a: 90deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -1.2s">
+            <div class="orb__slot" style="--a: 60deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -1s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M3 4h2.5l2 11h10l2-8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></span><b>Compras</b>
+            </div></div></div>
+            <div class="orb__slot" style="--a: 120deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -2s">
               <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 7.5v9L12 21l9-4.5v-9"/><path d="M12 12v9"/></svg></span><b>Inventario</b>
             </div></div></div>
-            <div class="orb__slot" style="--a: 180deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -2.4s">
+            <div class="orb__slot" style="--a: 180deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -3s">
               <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M15.5 15h2"/></svg></span><b>Caja y bancos</b>
             </div></div></div>
-            <div class="orb__slot" style="--a: 270deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -3.1s">
+            <div class="orb__slot" style="--a: 240deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -4s">
               <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></span><b>Contabilidad</b>
             </div></div></div>
+            <div class="orb__slot" style="--a: 300deg; --y: 0px"><div class="orb__face"><div class="orb__bob" style="--d: -5s">
+              <span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span><b>Reportes</b>
+            </div></div></div>
           </div>
+          <div class="orb__lane orb__lane--2">
+            <div class="orb__slot orb__slot--s" style="--a: 0deg; --r: var(--r2); --y: 0px"><div class="orb__face"><span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14.5c1.8.7 3 2.5 3 5.5"/></svg></span></div></div>
+            <div class="orb__slot orb__slot--s" style="--a: 120deg; --r: var(--r2); --y: 0px"><div class="orb__face"><span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span></div></div>
+            <div class="orb__slot orb__slot--s" style="--a: 240deg; --r: var(--r2); --y: 0px"><div class="orb__face"><span class="orb__card"><svg class="ico" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-8-8"/><path d="M12 12V7M12 12l3.5 2"/></svg></span></div></div>
+          </div>
+
 
         </div>
       </div>
@@ -60,7 +71,8 @@
 
     <main class="lg__main">
       <div class="lg__card">
-        <a class="lg__back" href="index.html" aria-label="Volver al inicio" title="Volver al inicio"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <!-- [IMAGOTIPO OFICIAL PENDIENTE] -->
+        <a class="lg__brand" href="index.html" aria-label="Bisnes, inicio"><img src="../assets/logo.svg" alt="Bisnes" width="131" height="48"></a>
         <h1 class="lg__title">Inicia sesión</h1>
         <p class="lg__sub">Ingresa a tu sistema Bisnes.</p>
 
@@ -100,6 +112,7 @@
 
         <p class="lg__alt">¿Aún no tienes cuenta? <a class="lg__link" href="registro.html" data-event="probar_gratis" data-location="login">Prueba gratis 30 días</a></p>
       </div>
+      <a class="lg__back" href="index.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Volver al inicio</a>
     </main>
   </div>
 

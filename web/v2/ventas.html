@@ -57,18 +57,29 @@
             <a class="btn btn--paper" href="precios.html" data-event="ver_precios" data-location="hero_ventas">Ver precios</a>
           </div>
         </div>
-        <!-- Ilustración del comprobante; se puede cambiar por una captura real del módulo de ventas cuando esté -->
-        <div class="phero__vis" aria-hidden="true">
-          <div class="phero__win"><div class="m inv">
-            <div class="inv__top"><b class="m__t">Factura electrónica</b><span class="inv__tag">Venta</span></div>
-            <span class="m__f"><em>Cliente</em></span>
-            <span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span>
-            <div class="inv__tot"><span>Total</span><i></i></div>
-            <span class="m__btn">Emitir comprobante</span>
-          </div></div>
+        <!-- Maqueta animada del módulo de Cotizaciones (mismas columnas del sistema): se crea una cotización y aparece en la lista. Datos de ejemplo -->
+        <div class="phero__vis phero__vis--list" aria-hidden="true">
+          <div class="phero__win">
+            <div class="cot">
+              <div class="cot__stage">
+                <div class="cot__view cot__view--list">
+                  <div class="cot__top"><b class="cot__t">Cotizaciones</b><span class="cot__add">Agregar nueva</span></div>
+                  <span class="cot__filter">Filtros</span>
+                  <div class="cot__tbl"><div class="cot__r cot__h"><span>Número</span><span>Estado</span><span>Fecha</span><span>Cliente</span><span class="num">Importe</span></div><div class="cot__r cot__new"><span>COT-0004</span><span class="cot__st"><i class="cot__st--v">Vigente</i><i class="cot__st--f">Facturada</i></span><span>13/05/2026</span><span>Cliente D</span><span class="num">S/ 118.00</span></div><div class="cot__r"><span>COT-0003</span><span>Vigente</span><span>12/05/2026</span><span>Cliente A</span><span class="num">S/ 1,180.00</span></div><div class="cot__r"><span>COT-0002</span><span>Facturada</span><span>10/05/2026</span><span>Cliente B</span><span class="num">S/ 590.00</span></div><div class="cot__r"><span>COT-0001</span><span>Vencida</span><span>02/05/2026</span><span>Cliente C</span><span class="num">S/ 2,360.00</span></div></div>
+                </div>
+                <div class="cot__view cot__view--form">
+                  <div class="cot__top"><b class="cot__t">Nueva cotización</b><span class="cot__save">Guardar</span></div>
+                  <div class="cot__field"><small>Cliente</small><span class="cot__input"><span class="cot__typed">Cliente D</span></span></div>
+                  <div class="cot__line"><span>Producto de ejemplo</span><span>1</span><span class="num">S/ 118.00</span></div>
+                  <div class="cot__line cot__line--tot"><span>Total</span><span class="num">S/ 118.00</span></div>
+                </div>
+              </div>
+              <p class="cot__note">Datos de ejemplo</p>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="ticker" role="group" aria-label="Comprobantes y proveedores de emisión"><ul class="ticker__list"><li>Facturas electrónicas</li><li>Boletas</li><li>Notas de crédito</li><li>Guías de remisión</li><li>Cotizaciones</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul><ul class="ticker__list" aria-hidden="true"><li>Facturas electrónicas</li><li>Boletas</li><li>Notas de crédito</li><li>Guías de remisión</li><li>Cotizaciones</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul></div>
+      <div class="ticker" role="group" aria-label="Documentos de venta y proveedores de emisión"><ul class="ticker__list"><li>Cotizaciones</li><li>Órdenes de requisición</li><li>Guías de salida y remitente</li><li>Facturas de venta</li><li>Notas de crédito</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul><ul class="ticker__list" aria-hidden="true"><li>Cotizaciones</li><li>Órdenes de requisición</li><li>Guías de salida y remitente</li><li>Facturas de venta</li><li>Notas de crédito</li><li>SUNAT</li><li>Bizlinks</li><li>Nubefact</li></ul></div>
     </section>
 
     <section class="sec wrap" aria-labelledby="h-flujo">
