@@ -931,3 +931,16 @@ em { color: var(--blue-ui); }
 /* Cabecera: más aire a los lados (una sola medida para todas las páginas) */
 :root { --hd-x: clamp(1rem, 4vw, 3rem); }
 .hd, .home .hd { padding-inline: var(--hd-x); }
+
+/* Plan destacado: tarjeta azul sólida con texto blanco, más alta y con sombra propia. El botón se invierte (blanco). */
+.plan--feat { padding-block: 2.25rem; transform: translateY(-1rem); border-color: transparent; color: #fff;
+  background: linear-gradient(180deg, var(--blue-light) 0%, var(--blue) 100%);
+  box-shadow: 0 44px 70px -30px color-mix(in srgb, var(--blue) 75%, transparent); }
+.plan--feat:hover { transform: translateY(-1.2rem); }
+.plan--feat .plan__price { color: #fff; }
+.plan--feat .plan__price small, .plan--feat .plan__sub { color: rgb(255 255 255 / .85); }
+.plan--feat ul { border-top-color: rgb(255 255 255 / .28); }
+.plan--feat li { color: #fff; }
+.plan--feat li::before { background-color: rgb(255 255 255 / .28); }
+.plan--feat .btn--grad { --b: #fff; --t: var(--blue); --f: var(--orange); --ft: #003049; box-shadow: 0 14px 26px -12px rgb(0 0 0 / .35); }
+@media (max-width: 63.99rem) { .plan--feat, .plan--feat:hover { transform: none; } }
