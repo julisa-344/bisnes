@@ -959,3 +959,9 @@ em { color: var(--blue-ui); }
 .home:not(.hd-solid) .hd__in { background: rgb(255 255 255 / .62); border-color: transparent; box-shadow: none;
   -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
 .home.hd-solid .hd__in { background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px -22px rgb(0 48 73 / .5); }
+
+/* Inicio: la cabecera vuelve a ser una barra con margen y esquinas redondeadas, dentro del hero a sangre */
+.home .hd { padding: .75rem .75rem 0; }
+.home .hd__in { padding-inline: 1rem; border: 1px solid rgb(255 255 255 / .85); border-radius: 1.25rem; box-shadow: 0 12px 30px -18px rgb(0 48 73 / .35); }
+.home.hd-solid .hd__in { box-shadow: 0 12px 30px -18px rgb(0 48 73 / .45); }
+.home .hero__scene { padding-top: calc(clamp(2.5rem, 6vw, 4.5rem) + 4rem); }
