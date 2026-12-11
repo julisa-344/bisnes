@@ -203,3 +203,13 @@
     });
   });
 })();
+
+
+/* Inicio: la cabecera se funde con el hero. Al terminar el hero recupera su fondo de vidrio para seguir legible. */
+(function () {
+  var story = document.getElementById("story"); if (!story || !document.body.classList.contains("home")) return;
+  var tick = 0;
+  function upd() { tick = 0; document.body.classList.toggle("hd-solid", story.getBoundingClientRect().bottom < 96); }
+  function wake() { if (!tick) tick = requestAnimationFrame(upd); }
+  window.addEventListener("scroll", wake, { passive: true }); window.addEventListener("resize", wake); upd();
+})();

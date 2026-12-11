@@ -941,3 +941,11 @@ em { color: var(--blue-ui); }
 .ft a { min-height: 2.25rem; }
 .ft__bar { justify-content: center; text-align: center; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgb(0 48 73 / .08); }
 .ft__bar small { font-weight: 500; color: #003049; }
+
+/* Inicio: la cabecera vive dentro del hero (un solo contenedor). El hero arranca en el borde superior y la cabecera se superpone sin caja propia. */
+.home .hd { position: fixed; left: 0; right: 0; top: 0; }
+.home .story { --hdr: 0rem; --stage: max(38rem, 100svh); }
+.home .hero__scene { padding-top: calc(clamp(2.5rem, 6vw, 4.5rem) + 3.5rem); }
+.home .hd__in { transition: background .3s, border-color .3s, box-shadow .3s, backdrop-filter .3s; }
+.home:not(.hd-solid) .hd__in { background: transparent; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+@media (prefers-reduced-motion: reduce) { .home .hd__in { transition: none; } }
