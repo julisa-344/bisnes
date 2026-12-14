@@ -14,10 +14,6 @@ scripts:
     defer: true
   - src: "/assets/js/animaciones.js"
     defer: true
-  - src: "/assets/js/pasos.js"
-    defer: true
-  - src: "/assets/js/comercio.js"
-    defer: true
   - src: "/assets/js/escritorio.js"
     defer: true
   - src: "/assets/js/contador.js"
@@ -97,52 +93,19 @@ scripts:
       </div>
     </section>
 
-    <section class="sec wrap com2" id="comercio" aria-labelledby="h-com">
-      <!-- Fotos de Pexels (licencia libre); fuentes y autores en web/assets/fotos/CREDITOS.md -->
+    <section class="sec wrap" id="rubros" aria-labelledby="h-rubros">
       <div class="com2__head">
-        <div><span class="tag rv">Bodegas · Boticas · Ferreterías</span>
-          <h2 id="h-com" class="h-big rv" style="--i:1"><span>Lo que tu comercio</span> <span>necesita</span></h2></div>
-        <p class="com2__lead rv" style="--i:2">Un solo sistema para el <b>mostrador</b>, el <b>almacén</b> y la <b>contabilidad</b>, con tus comprobantes electrónicos a SUNAT.</p>
+        <div><span class="tag rv">Soluciones por rubro</span>
+          <h2 id="h-rubros" class="h-big rv" style="--i:1"><span>Hecho para</span> <span>tu rubro</span></h2></div>
+        <p class="com2__lead rv" style="--i:2">Un solo sistema con facturación a <b>SUNAT</b> y contabilidad peruana, adaptado a cómo trabaja tu negocio.</p>
       </div>
-      <div class="com2__body">
-        <div class="com2__side rv" style="--i:1">
-          <p class="com2__count"><b id="com-n">01</b> <span>/03</span></p>
-          <p class="com2__desc" id="com-desc" aria-live="polite">Vende en mostrador y emite boletas y facturas a SUNAT.</p>
-          <span class="com2__bar" aria-hidden="true"><i id="com-bar"></i></span>
-          <div class="com2__nav">
-            <button class="com2__btn" type="button" id="com-prev" aria-label="Rubro anterior" aria-controls="com-track"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
-            <button class="com2__btn" type="button" id="com-next" aria-label="Rubro siguiente" aria-controls="com-track"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
-          </div>
-          <a class="link com2__all" href="/comercio/">Ver Bisnes para comercios <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-        </div>
-        <ul class="com2__track rv" style="--i:2" id="com-track" aria-label="Rubros de comercio">
-        <li class="com2__card is-on" data-desc="Vende en mostrador y emite boletas y facturas a SUNAT."><a href="/comercio/">
-          <img src="/assets/img/fotos/comercio-bodega-pexels-1200.jpg" srcset="/assets/img/fotos/comercio-bodega-pexels-600.jpg 600w, /assets/img/fotos/comercio-bodega-pexels-1200.jpg 1200w" sizes="(min-width: 52rem) 30rem, 84vw" width="900" height="600" loading="lazy" alt="Bodeguero detrás del mostrador de su tienda">
-          <span class="com2__go"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          <div class="com2__t"><h3>Bodegas y minimarkets</h3><p>Vende en mostrador y emite boletas y facturas a SUNAT.</p></div></a></li>
-        <li class="com2__card" data-desc="Inventario con lotes y series, y comprobantes electrónicos."><a href="/comercio/">
-          <img src="/assets/img/fotos/comercio-botica-pexels-1200.jpg" srcset="/assets/img/fotos/comercio-botica-pexels-600.jpg 600w, /assets/img/fotos/comercio-botica-pexels-1200.jpg 1200w" sizes="(min-width: 52rem) 30rem, 84vw" width="900" height="600" loading="lazy" alt="Farmacéutica tomando notas en el mostrador de una botica">
-          <span class="com2__go"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          <div class="com2__t"><h3>Boticas y farmacias</h3><p>Inventario con lotes y series, y comprobantes electrónicos.</p></div></a></li>
-        <li class="com2__card" data-desc="Stock por almacén, Kardex y listas de precios por sucursal."><a href="/comercio/">
-          <img src="/assets/img/fotos/comercio-almacen-pexels-1200.jpg" srcset="/assets/img/fotos/comercio-almacen-pexels-600.jpg 600w, /assets/img/fotos/comercio-almacen-pexels-1200.jpg 1200w" sizes="(min-width: 52rem) 30rem, 84vw" width="900" height="600" loading="lazy" alt="Encargado de almacén revisando el stock en una tablet">
-          <span class="com2__go"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-          <div class="com2__t"><h3>Distribuidoras y almacenes</h3><p>Stock por almacén, Kardex y listas de precios por sucursal.</p></div></a></li>
-        </ul>
-      </div>
-    </section>
-
-        <section class="band-ah" id="agencias-hoteles" aria-labelledby="h-ah"><div class="wrap">
-      <div class="head"><span class="tag rv">Agencias de viaje y hoteles</span><h2 id="h-ah" class="rv" style="--i:1">Tu hotel o agencia, con <em>PMS más ERP</em></h2><p class="rv" style="--i:2">Reservas y contabilidad peruana en un solo sistema.</p></div>
-      <ul class="bento">
-        <li class="card card--accent c2 rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.5"/></svg></span><h3>Hoteles</h3><p>Reservas, check-in y check-out, calendario y tarifas.</p></li>
-        <li class="card card--accent c2 rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l18-9-6 17-3-7z"/><path d="M12 14l9-10"/></svg></span><h3>Agencias de viaje</h3><p>Cotizaciones, paquetes y reservas.</p></li>
-        <li class="card card--accent c2 rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h3>Facturación y contabilidad</h3><p>Conectadas con SUNAT, en el mismo sistema.</p></li>
+      <ul class="bento bento--4">
+        <li class="card card--accent rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9l1-5h14l1 5M5 9v11h14V9M9 20v-6h6v6"/></svg></span><h3>Comercio y distribución</h3><p>Mostrador, almacén y comprobantes a SUNAT, con sucursales y listas de precios.</p><a class="link rubro__go" href="/comercio/">Ver más <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+        <li class="card card--accent rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.5"/></svg></span><h3>Hoteles</h3><p>Reservas, check-in y check-out, calendario y tarifas.</p><a class="link rubro__go" href="/viajes-hoteles/">Ver más <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+        <li class="card card--accent rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l18-9-6 17-3-7z"/><path d="M12 14l9-10"/></svg></span><h3>Agencias de viaje</h3><p>Cotizaciones, paquetes y reservas.</p><a class="link rubro__go" href="/viajes-hoteles/">Ver más <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
+        <li class="card card--accent rv" style="--i:3"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span><h3>Transporte de carga</h3><p>Guías transportista y liquidaciones.</p><a class="link rubro__go" href="/cotizar/">Solicitar cotización <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></li>
       </ul>
-      <div class="band-ah__cta rv" style="--i:3"><a class="btn btn--primary btn--lg" href="/cotizar/" data-event="solicitud_cotizacion" data-location="agencias_hoteles">Solicitar cotización</a><a class="link" href="/viajes-hoteles/">Ver más <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
-    </div></section>
-
-
+    </section>
 
     <section class="tray" aria-labelledby="h-trayectoria">
       <div class="wrap tray__grid">
@@ -160,29 +123,6 @@ scripts:
           </ul>
         </div>
       </div>
-    </section>
-
-    <section class="sec wrap" aria-labelledby="h-steps">
-      <div class="head"><span class="tag rv">Cómo empezar</span><h2 id="h-steps" class="rv" style="--i:1">Empieza en <em>tres pasos</em></h2></div>
-      <div class="s3x" id="path">
-        <div class="s3x__stage" aria-hidden="true">
-          <span class="s3x__badge">Paso <b>1</b> de 3</span>
-          <div class="s3x__scene is-on" data-scene="0"><div class="m m--reg"><b class="m__t">Registro</b>
-              <span class="m__f"><em>Nombre de tu negocio</em><i class="m__ty"></i></span><span class="m__f"><em>Correo</em><i class="m__ty m__ty--s"></i></span>
-              <span class="m__btn">Probar gratis 30 días<span class="m__ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></span></div></div>
-          <div class="s3x__scene" data-scene="1"><div class="m m--fe"><b class="m__t">Activar facturación</b>
-              <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Contribuyente</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Alta PSE / OSE</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Numeración</span></div></div>
-          <div class="s3x__scene" data-scene="2"><div class="m m--sale"><b class="m__t">Nueva venta</b>
-              <span class="m__f"><em>Cliente</em></span><span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span></div></div>
-        </div>
-        <ol class="s3x__steps">
-          <li class="s3x__rail" aria-hidden="true"><i></i></li>
-          <li class="s3x__step is-on" data-step="0"><span class="s3x__n">1</span><h3>Crea tu cuenta</h3><p>Tu prueba de 30 días empieza al registrarte.</p></li>
-          <li class="s3x__step" data-step="1"><span class="s3x__n">2</span><h3>Configura tu empresa</h3><p>Un asistente te guía para activar la facturación con SUNAT.</p></li>
-          <li class="s3x__step" data-step="2"><span class="s3x__n">3</span><h3>Emite y controla</h3><p>Factura y vende con tu inventario y tu caja al día.</p></li>
-        </ol>
-      </div>
-      <div class="path__cta rv" style="--i:1"><a class="btn btn--ink btn--lg" href="/registro/" data-event="probar_gratis" data-location="pasos">Probar gratis 30 días</a></div>
     </section>
 
     <section class="pricing" id="precios" aria-labelledby="h-pre">
@@ -214,14 +154,48 @@ scripts:
       <div class="faq"><details class="rv"><summary>¿Cuánto dura la prueba gratis?</summary><div class="ans">Son 30 días para probar Bisnes con tu propio negocio.</div></details><details class="rv"><summary>¿Sirve para facturar a SUNAT?</summary><div class="ans">Sí. Emites comprobantes electrónicos directo con SUNAT, y también con Bizlinks o Nubefact.</div></details><details class="rv"><summary>¿Puedo manejar más de una empresa?</summary><div class="ans">Sí. Un mismo usuario puede manejar varias empresas.</div></details><details class="rv"><summary>¿Puedo pagar al año?</summary><div class="ans">Sí, con descuento. Verás el monto exacto en cada plan.</div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Y si soy agencia de viajes u hotel?</summary><div class="ans">Te armamos una cotización a tu medida. <a href="/cotizar/">Solicítala aquí</a>.</div></details><details class="rv"><summary>¿Puedo migrar mis datos desde otro facturador?</summary><div class="ans">Cuéntanos qué sistema usas y te orientamos. <span class="pending">[CONFIRMAR CON EL EQUIPO: cómo se migran clientes, productos y series]</span></div></details><details class="rv"><summary>¿Qué pasa cuando termina la prueba de 30 días?</summary><div class="ans">Eliges el plan que te convenga para seguir. <span class="pending">[CONFIRMAR CON EL EQUIPO: qué pasa con los datos cargados durante la prueba]</span></div></details><details class="rv"><summary>¿Mi contador puede usar Bisnes?</summary><div class="ans">Bisnes incluye contabilidad, genera el PLE y exporta a Siscont, para que tu contador reciba la información. <span class="pending">[CONFIRMAR CON EL EQUIPO: si el contador tendrá acceso propio]</span></div></details></div>
     </section>
 
-    <section class="cta on-blue cta--shot" aria-labelledby="h-cta">
-    <div class="wrap">
-      <h2 id="h-cta" class="rv">Deja de saltar entre herramientas. <em>Maneja todo desde Bisnes</em></h2>
-      <div class="hero__cta rv" style="--i:1"><a class="btn btn--primary btn--lg" href="/registro/" data-event="probar_gratis" data-location="cta_final">Probar gratis 30 días</a></div>
-    </div>
-    <!-- El tablero asoma desde el borde inferior y se corta con el panel -->
-    <div class="cta__shot rv" style="--i:3" aria-hidden="true"><img src="/assets/img/ui/tablero-1600.webp" srcset="/assets/img/ui/tablero-1600.webp 1600w, /assets/img/ui/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 960px, 94vw" width="1600" height="778" loading="lazy" alt=""></div>
-  </section>
+    <section class="cta cta--form" aria-labelledby="h-cta">
+      <div class="wrap cta__grid">
+        <div class="cta__copy">
+          <h2 id="h-cta" class="rv">Deja de saltar entre herramientas. <em>Maneja todo desde Bisnes</em></h2>
+          <ul class="cta__points rv" style="--i:1">
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>30 días para probar con tu propio negocio.</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sin compromiso.</li>
+          </ul>
+        </div>
+        <div class="leadcard rv" style="--i:1">
+          <!-- Campos de ejemplo para segmentar: rubro y tamaño. El formulario real lo genera el CMS -->
+          <form class="lead" data-event="lead_cta_final" data-location="cta_final">
+            <fieldset class="lead__grp"><legend>Mi negocio es</legend>
+              <div class="lead__opts">
+              <label class="lead__opt"><input type="radio" name="rubro" value="comercio" required><span>Comercio y distribución</span></label>
+              <label class="lead__opt"><input type="radio" name="rubro" value="agencia"><span>Agencia de viajes</span></label>
+              <label class="lead__opt"><input type="radio" name="rubro" value="hotel"><span>Hotel</span></label>
+              <label class="lead__opt"><input type="radio" name="rubro" value="transporte"><span>Transporte de carga</span></label>
+              <label class="lead__opt"><input type="radio" name="rubro" value="servicios"><span>Servicios</span></label>
+              <label class="lead__opt"><input type="radio" name="rubro" value="otro"><span>Otro</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="lead__grp"><legend>Personas que usarían Bisnes</legend>
+              <div class="lead__opts">
+              <label class="lead__opt"><input type="radio" name="usuarios" value="1" required><span>1 persona</span></label>
+              <label class="lead__opt"><input type="radio" name="usuarios" value="2-3"><span>2 a 3</span></label>
+              <label class="lead__opt"><input type="radio" name="usuarios" value="4-5"><span>4 a 5</span></label>
+              <label class="lead__opt"><input type="radio" name="usuarios" value="6+"><span>Más de 5</span></label>
+              </div>
+            </fieldset>
+            <div class="lead__fields">
+              <div class="field"><label for="lead-nombre">Tu nombre</label><input id="lead-nombre" name="nombre" autocomplete="name" required></div>
+              <div class="field"><label for="lead-celular">Celular</label><input id="lead-celular" name="celular" type="tel" autocomplete="tel" required></div>
+              <div class="field lead__wide"><label for="lead-correo">Correo</label><input id="lead-correo" name="correo" type="email" autocomplete="email" required></div>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">Quiero probar Bisnes</button>
+            <p class="sent" role="status">Prototipo: aquí se enviarían las respuestas y se registraría el evento «lead_cta_final».</p>
+            <p class="fine">Al continuar aceptas la <a href="#" data-pending="enlace por definir">política de privacidad</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 
   </main>
   

@@ -5,7 +5,5 @@
   .ticker__list { flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; min-width: 0; padding: 0 1rem; animation: none; }
   .ticker__list[aria-hidden="true"] { display: none; }
   .tray__lead .tw { opacity: 1 !important; transition: none; }
-  .s3x__scene, .s3x__step, .s3x__n, .com2__card img, .com2__t p, .com2__bar i { transition: none; }
   .is-play, .is-play * { animation-duration: 1ms !important; animation-delay: 0s !important; }
-  .com2__card a:hover img { transform: none; }
 }

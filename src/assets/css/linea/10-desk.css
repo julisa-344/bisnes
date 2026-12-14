@@ -1,7 +1,7 @@
 /* ═══ 10. Sin Bisnes / Con Bisnes: del escritorio a la pantalla, con el scroll ═══ */
 /* La escena queda fija mientras se baja; js/escritorio.js escribe --p (0 a 1) y cada papel vuela al tablero a su turno */
-.desk__track { --p: 0; height: 250svh; }
-.desk__stage { position: sticky; top: 6rem; display: grid; grid-template-rows: auto 1fr; gap: 1rem; height: calc(100svh - 7rem); min-height: 30rem;
+.desk__track { --p: 0; height: 170svh; }
+.desk__stage { position: sticky; top: 6rem; display: grid; grid-template-rows: auto 1fr; gap: 1rem; height: min(calc(100svh - 7rem), 40rem); min-height: 30rem;
   --reveal: clamp(0, calc((var(--p) - .1) / .7), 1); }
 .desk__top { display: grid; justify-items: center; gap: .75rem; }
 .desk__top .seg { display: inline-flex; }
@@ -40,7 +40,7 @@
 @media (max-width: 47.99rem) {
   .paper { --x: var(--mx); --y: var(--my); width: 8.75rem; padding: .6rem .75rem; }
   .paper--more { display: none; }
-  .desk__track { height: 230svh; }
+  .desk__track { height: 160svh; }
   .desk__chips { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -51,3 +51,5 @@
   .desk__chips span { opacity: 1; translate: none; }
   .desk__pill { background: none !important; color: inherit !important; }
 }
+
+.desk { padding-bottom: 0; }

@@ -87,8 +87,5 @@
 }
 @media (prefers-reduced-motion: reduce) { .hnode, .hub__core::after, .hline.is-on { animation: none !important; } .hnode:hover, .hnode[data-on] { scale: 1; } }
 
-/* Cómo empezar: botón al pie de la sección */
-
-.path__cta { display: flex; justify-content: center; margin-top: 2.25rem; }
 
  

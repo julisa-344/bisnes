@@ -11,6 +11,7 @@ export default {
     "site/09-adjust-pricing.css",
     "site/10-adjust-footer-hero.css",
     "site/11-adjust-header-cta.css",
+    "site/12-lead-form.css",
   ],
   linea: [
     "linea/01-tokens.css",
