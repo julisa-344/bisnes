@@ -822,9 +822,6 @@ em { color: var(--blue-ui); }
 
 /* Cierre del Inicio (estructura tipo "icono, titular, botones y producto asomando"): mismo panel de siempre, el tablero corta con el borde inferior */
 .cta--shot { padding-bottom: 0; }
-.cta__mark { display: inline-grid; place-items: center; width: 4.5rem; height: 4.5rem; margin-bottom: 1.5rem; border-radius: 1.25rem; background: #fff;
-  box-shadow: 0 18px 36px -16px color-mix(in srgb, var(--blue) 55%, transparent); }
-.cta__mark img { height: 2.25rem; width: auto; }
 .cta--shot h2 { margin: 0 auto 1.75rem; max-width: 22ch; font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.75rem); line-height: 1.08; }
 .cta__shot { width: min(100% - 2 * var(--gutter), 60rem); margin: clamp(2.5rem, 5vw, 3.5rem) auto 0; border-radius: 1.5rem 1.5rem 0 0; overflow: hidden;
   border: 1px solid rgb(255 255 255 / .7); border-bottom: 0; background: #fff; box-shadow: 0 -10px 60px -20px color-mix(in srgb, var(--blue) 45%, transparent); }
@@ -832,8 +829,7 @@ em { color: var(--blue-ui); }
 
 /* Cierre del Inicio: un solo CTA y sección más compacta */
 .cta--shot { padding-top: clamp(2.25rem, 4vw, 3.25rem); }
-.cta__mark { width: 3.5rem; height: 3.5rem; margin-bottom: 1rem; border-radius: 1rem; }
-.cta__mark img { height: 1.75rem; }
 .cta--shot h2 { margin-bottom: 1.25rem; font-size: clamp(1.9rem, 1.3rem + 2.4vw, 2.75rem); }
 .cta__shot { margin-top: clamp(1.75rem, 3.5vw, 2.5rem); width: min(100% - 2 * var(--gutter), 52rem); }
 .cta__shot img { max-height: clamp(9rem, 20vw, 14rem); }
+.cta--shot h2 { max-width: 20ch; }
