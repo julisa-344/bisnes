@@ -65,27 +65,6 @@
     if (openBtn) openBtn.focus();
   });
 
-  /* Sin Bisnes / Con Bisnes */
-  var stage = document.getElementById("vs");
-  if (stage) {
-    var btns = document.querySelectorAll("[data-vs]"), cap = document.getElementById("vs-cap"), touched = false;
-    var text = { sin: "Seis herramientas sueltas y ningún lugar donde ver todo.", con: "Un solo sistema: lo ves todo en un tablero." };
-    function setState(s) {
-      stage.setAttribute("data-state", s);
-      btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-vs") === s)); });
-      if (cap) cap.textContent = text[s];
-    }
-    btns.forEach(function (b) { b.addEventListener("click", function () { touched = true; setState(b.getAttribute("data-vs")); }); });
-    setState("sin");
-    /* Al llegar a la sección, el desorden se ordena solo (si la persona no eligió antes) */
-    if ("IntersectionObserver" in window && !reduce) {
-      var once = new IntersectionObserver(function (es) {
-        if (es[0].isIntersecting) { once.disconnect(); setTimeout(function () { if (!touched) setState("con"); }, 2200); }
-      }, { threshold: 0.6 });
-      once.observe(stage);
-    }
-  }
-
   /* Eventos de conversión (dataLayer y Clarity si existen) */
   function track(name, where) {
     (window.dataLayer = window.dataLayer || []).push({ event: name, location: where || "" });

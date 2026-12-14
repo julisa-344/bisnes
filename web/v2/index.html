@@ -76,17 +76,31 @@
 
 
 
-    <section class="sec wrap" aria-labelledby="h-vs">
+    <section class="sec wrap desk" aria-labelledby="h-vs">
       <div class="head"><span class="tag rv">Antes y después</span><h2 id="h-vs" class="rv" style="--i:1">Tu negocio <em>sin Bisnes</em> y con Bisnes</h2><p class="rv" style="--i:2">Mira cómo se ordena todo cuando vive en un solo sistema.</p></div>
-      <div class="vs__switch rv"><div class="seg" role="group" aria-label="Comparar"><button type="button" data-vs="sin" data-state="sin" aria-pressed="true">Sin Bisnes</button><button type="button" data-vs="con" data-state="con" aria-pressed="false">Con Bisnes</button></div></div>
-      <div class="vs__stage rv" id="vs" data-state="sin" style="--i:1">
-        <ul aria-label="Problemas de trabajar con herramientas sueltas"><li class="bub" style="--x:8%;--y:10%;--r:-4deg;--k:0">El inventario vive en un Excel</li><li class="bub" style="--x:58%;--y:6%;--r:3deg;--k:1">La caja, en un cuaderno</li><li class="bub" style="--x:4%;--y:40%;--r:2deg;--k:2">Facturo en un programa y vendo en otro</li><li class="bub" style="--x:52%;--y:38%;--r:-3deg;--k:3">El contador pide todo a fin de mes</li><li class="bub" style="--x:10%;--y:70%;--r:-2deg;--k:4">Las reservas, en WhatsApp</li><li class="bub" style="--x:50%;--y:68%;--r:4deg;--k:5">Nadie sabe cuánto ganó hoy el negocio</li></ul>
-        <div class="vs__after">
-          <div class="vs__chips" aria-hidden="true"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Facturas a SUNAT</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventario al instante</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3M16 14h3"/></svg>Caja y bancos</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Contabilidad incluida</span></div>
-          <div class="shot"><img src="../assets/tablero-1600.webp" srcset="../assets/tablero-1600.webp 1600w, ../assets/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 640px, 100vw" width="1600" height="778" loading="lazy" alt="Tablero de Bisnes: ingresos, gastos, facturas por cobrar y por pagar, y flujo de efectivo"></div>
+      <div class="desk__track" id="desk">
+        <div class="desk__stage" data-state="sin">
+          <div class="desk__top">
+            <div class="seg" aria-hidden="true"><span class="desk__pill desk__pill--sin">Sin Bisnes</span><span class="desk__pill desk__pill--con">Con Bisnes</span></div>
+          </div>
+          <div class="desk__scene">
+            <div class="desk__screen">
+              <div class="phero__win"><img src="../assets/tablero-1600.webp" srcset="../assets/tablero-1600.webp 1600w, ../assets/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 640px, 100vw" width="1600" height="778" loading="lazy" alt="Tablero de Bisnes: ingresos, gastos, facturas por cobrar y por pagar, y flujo de efectivo"></div>
+              <div class="desk__chips" aria-hidden="true"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Facturas a SUNAT</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Inventario al instante</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3M16 14h3"/></svg>Caja y bancos</span><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Contabilidad incluida</span></div>
+            </div>
+            <ul class="desk__papers" aria-label="Problemas de trabajar con herramientas sueltas">
+            <li class="paper paper--sheet" style="--dx:-37;--dy:-30;--mx:-24;--my:-40;--r:-6;--d:0.04"><b>Stock.xlsx</b><span>El inventario vive en un Excel</span></li>
+            <li class="paper paper--book" style="--dx:37;--dy:-27;--mx:24;--my:-34;--r:5;--d:0.1"><b>Caja</b><span>La caja, en un cuaderno</span></li>
+            <li class="paper paper--chat" style="--dx:-41;--dy:8;--mx:-24;--my:24;--r:4;--d:0.16"><span>Las reservas, en WhatsApp</span></li>
+            <li class="paper paper--receipt" style="--dx:40;--dy:12;--mx:24;--my:28;--r:-5;--d:0.22"><b>Boleta</b><span>Facturo en un programa y vendo en otro</span></li>
+            <li class="paper paper--note" style="--dx:-31;--dy:38;--mx:-22;--my:40;--r:-3;--d:0.28"><span>El contador pide todo a fin de mes</span></li>
+            <li class="paper paper--sheet paper--more" style="--dx:31;--dy:38;--mx:22;--my:42;--r:6;--d:0.34"><b>Gastos.xlsx</b><span>Los gastos, en otra hoja</span></li>
+            <li class="paper paper--note" style="--dx:-12;--dy:-42;--mx:-22;--my:-21;--r:-2;--d:0.4"><span>Nadie sabe cuánto ganó hoy el negocio</span></li>
+            <li class="paper paper--chat paper--more" style="--dx:17;--dy:-43;--mx:22;--my:-22;--r:3;--d:0.46"><span>Los pedidos, por mensaje</span></li>
+            </ul>
+          </div>
         </div>
       </div>
-      <p class="vs__cap" id="vs-cap" aria-live="polite">Seis herramientas sueltas y ningún lugar donde ver todo.</p>
     </section>
 
     <section class="sec wrap mods" id="modulos" aria-labelledby="h-mod">
@@ -219,9 +233,14 @@
       <div class="faq"><details class="rv"><summary>¿Cuánto dura la prueba gratis?</summary><div class="ans">Son 30 días para probar Bisnes con tu propio negocio.</div></details><details class="rv"><summary>¿Sirve para facturar a SUNAT?</summary><div class="ans">Sí. Emites comprobantes electrónicos directo con SUNAT, y también con Bizlinks o Nubefact.</div></details><details class="rv"><summary>¿Puedo manejar más de una empresa?</summary><div class="ans">Sí. Un mismo usuario puede manejar varias empresas.</div></details><details class="rv"><summary>¿Puedo pagar al año?</summary><div class="ans">Sí, con descuento. Verás el monto exacto en cada plan.</div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Y si soy agencia de viajes u hotel?</summary><div class="ans">Te armamos una cotización a tu medida. <a href="cotizar.html">Solicítala aquí</a>.</div></details><details class="rv"><summary>¿Puedo migrar mis datos desde otro facturador?</summary><div class="ans">Cuéntanos qué sistema usas y te orientamos. <span class="pending">[CONFIRMAR CON EL EQUIPO: cómo se migran clientes, productos y series]</span></div></details><details class="rv"><summary>¿Qué pasa cuando termina la prueba de 30 días?</summary><div class="ans">Eliges el plan que te convenga para seguir. <span class="pending">[CONFIRMAR CON EL EQUIPO: qué pasa con los datos cargados durante la prueba]</span></div></details><details class="rv"><summary>¿Mi contador puede usar Bisnes?</summary><div class="ans">Bisnes incluye contabilidad, genera el PLE y exporta a Siscont, para que tu contador reciba la información. <span class="pending">[CONFIRMAR CON EL EQUIPO: si el contador tendrá acceso propio]</span></div></details></div>
     </section>
 
-    <section class="cta on-blue" aria-labelledby="h-cta">
-    <div class="wrap"><h2 id="h-cta" class="rv">Ordena tu negocio <em>hoy</em></h2><p class="rv" style="--i:1">Empieza gratis 30 días, o pide una cotización si eres agencia u hotel.</p>
-      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="cta_final">Probar gratis 30 días</a><a class="btn btn--glass" href="cotizar.html" data-event="solicitud_cotizacion" data-location="cta_final">Solicitar cotización</a></div></div>
+    <section class="cta on-blue cta--shot" aria-labelledby="h-cta">
+    <div class="wrap">
+      <span class="cta__mark rv" aria-hidden="true"><img src="../assets/bisnes-b.svg" alt="" width="42" height="60"></span>
+      <h2 id="h-cta" class="rv" style="--i:1">Ordena tu negocio <em>hoy</em></h2>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="registro.html" data-event="probar_gratis" data-location="cta_final">Probar gratis 30 días</a><a class="btn btn--paper btn--lg" href="cotizar.html" data-event="solicitud_cotizacion" data-location="cta_final">Solicitar cotización</a></div>
+    </div>
+    <!-- El tablero asoma desde el borde inferior y se corta con el panel -->
+    <div class="cta__shot rv" style="--i:3" aria-hidden="true"><img src="../assets/tablero-1600.webp" srcset="../assets/tablero-1600.webp 1600w, ../assets/tablero-2400.webp 2400w" sizes="(min-width: 64rem) 960px, 94vw" width="1600" height="778" loading="lazy" alt=""></div>
   </section>
 
   </main>
@@ -253,6 +272,7 @@
   <script src="js/animaciones.js" defer></script>
   <script src="js/pasos.js" defer></script>
   <script src="js/comercio.js" defer></script>
+  <script src="js/escritorio.js" defer></script>
   <script src="js/contador.js"></script>
   <script src="js/modular.js"></script>
   <script src="js/precios-b.js"></script>
