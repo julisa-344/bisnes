@@ -69,15 +69,17 @@ El sitio público es **PHP/Symfony + Twig, SSR, sin bundler ni framework JS**; B
 - **Decidido (3 dic):** será un **tema nuevo** dentro del CMS (Twig). Primero se diseña y se muestra el prototipo en React; después se recrea en Twig con Bootstrap u otra base que convenga. Por ahora la prioridad es el diseño, no la portabilidad.
 
 ## Cómo trabajar aquí
-- Esta carpeta es un proyecto Vite + React (src/App.jsx, index.css, main.jsx): úsalo como **prototipo de presentación**. Hay libertad creativa (composición, ritmo, ilustración, interacciones) dentro de la marca. El entregable final será un tema Twig, así que conviene no complicar lo que luego haya que rehacer:
-  - CSS plano en archivos propios con variables CSS (colores, fuentes, espaciado) y clases con prefijo `yk-`; evita CSS-in-JS y librerías de UI pesadas.
-  - Cada sección como componente independiente con props planas (forma de `entry`); contenido en un archivo de datos, no escrito dentro del JSX.
-  - Animaciones con CSS o JS ligero; nada que dependa del estado de React para pintar contenido.
+- Esta carpeta es un sitio estático generado con **Eleventy** (`npm run dev` para trabajar en http://localhost:8765, `npm run build` para generar `dist/`). Es el **prototipo de presentación**; el entregable final será un tema Twig, así que conviene no complicar lo que luego haya que rehacer:
+  - Estructura: `src/pages/*.njk` (una por página, con su front matter: `permalink`, `title`, `description`, `css`, `scripts`, `noindex`), `src/_includes/layouts` y `partials` (head, header, footer, sprite), `src/_data` (`site.js`, `navigation.js`) y `src/assets/{css,js,data,img}`. Los textos del menú y el pie se editan en `src/_data/navigation.js`, una sola vez.
+  - Las rutas internas son absolutas y con URL limpia (`/ventas/`, `/assets/img/...`).
+  - CSS plano con variables CSS (`tokens.css`, `site/` y `linea/` (partes numeradas que se cargan en orden; el orden importa porque las últimas ajustan a las primeras)); sin CSS-in-JS ni librerías de UI pesadas.
+  - Animaciones con CSS o JS ligero (`util.js`, `animaciones.js`); nada que dependa de un framework para pintar contenido.
   - Imágenes con proporción fija y respaldo; probar con contenido largo, corto y vacío.
   - Mobile first (1 de cada 5 visitas es móvil).
+  - El historial de decisiones de diseño está en `docs/notas-de-diseno.md`; los créditos de fotos, en `docs/creditos-fotos.md`.
 - Orden de trabajo: 1) tokens y estilos base, 2) Inicio, 3) Precios, 4) landing de viajes y hoteles, 5) registro y contacto. Mostrar cada paso antes de seguir.
 - Define primero tokens (colores, tipografía, espaciado) en CSS variables según la sección Marca.
-- Empieza por Inicio y Precios; componentes reutilizables (hero, tarjeta de plan, bloque de módulo, testimonios, formulario, FAQ) pensados como bloques del CMS.
+- Componentes reutilizables (hero, tarjeta de plan, bloque de módulo, testimonios, formulario, FAQ) pensados como bloques del CMS.
 - No inventes datos de clientes, cifras ni logos: usa marcadores claramente identificados hasta tener los reales.
 - Figma (archivo 8moLIrGCGsFSXih6zIIeI6) tiene páginas INVESTIGACION (50 preguntas), ACTUAL y Beanchmark.
 - Tarjetas Q03, Q12, Q21, Q22, Q23, Q24, Q31 y Q39 de Figma siguen con el planteamiento antiguo de "dos modelos" de precios; lo vigente es lo descrito en la sección Precios.

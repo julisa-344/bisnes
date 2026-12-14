@@ -1,0 +1,17 @@
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft__grid">
+        <div><a class="brand" href="/" style="min-height:0"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"></a>
+          <p style="margin-top:.75rem">Sistema peruano de gestión de {{ site.legalName }}, desde 2004.</p></div>
+        {%- for group in navigation.footer %}
+        <div><h3>{{ group.title }}</h3>{% for link in group.links %}<a href="{{ link.href }}">{{ link.label }}</a>{% endfor %}</div>
+        {%- endfor %}
+        <div class="dev-only"><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      </div>
+      <div class="ft__bar">
+        <small>© {{ site.name }} · {{ site.legalName }}</small>
+        <div class="dev-only" style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
+          <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
+      </div>
+    </div>
+  </footer>

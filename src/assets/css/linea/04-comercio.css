@@ -1,0 +1,53 @@
+/* ═══ 4. Lo que tu comercio necesita: contador, barra y flechas a la izquierda; carril de fotos que sale por el borde derecho (js/comercio.js) ═══ */
+.com2__head { display: grid; gap: 1.25rem 3rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+.com2__lead { max-width: 34rem; margin: 0; font-size: 1.15rem; line-height: 1.6; color: var(--text-soft); }
+.com2__lead b { font-weight: 600; color: var(--blue); }
+.com2__body { display: grid; gap: 1.5rem; margin-right: calc(50% - 50vw); }
+.com2__side { display: grid; align-content: start; gap: 1rem; }
+.com2__count { margin: 0; font-family: var(--font-title); font-weight: 300; color: var(--ink); }
+.com2__count b { font-weight: 400; font-size: clamp(2.5rem, 2rem + 1.5vw, 3.25rem); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.com2__count span { font-size: 1.1rem; color: var(--text-muted); }
+.com2__desc { max-width: 20rem; min-height: 3.2em; margin: 0; color: var(--text-soft); line-height: 1.6; }
+.com2__bar { display: block; width: min(100%, 12rem); height: 3px; border-radius: 99px; background: var(--tint-15); overflow: hidden; }
+.com2__bar i { display: block; height: 100%; background: var(--blue); transform-origin: left; transform: scaleX(.3333); transition: transform .5s var(--ease); }
+.com2__nav { display: flex; gap: .75rem; margin-top: 1rem; }
+.com2__btn { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border: 0; border-radius: 50%; background: var(--blue); color: #fff; cursor: pointer;
+  box-shadow: 0 14px 28px -16px rgb(0 80 184 / .7); transition: background .25s, opacity .25s, transform .25s; }
+.com2__btn .i { width: 1.3rem; height: 1.3rem; }
+.com2__btn:hover:not(:disabled) { background: var(--blue-light); transform: translateY(-2px); }
+.com2__btn:disabled { opacity: .35; cursor: default; box-shadow: none; }
+.com2__btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.com2__all { justify-self: start; color: var(--blue); }
+.com2__track { --card: min(84%, 27rem); display: flex; gap: 1.25rem; min-width: 0; margin: 0; padding: 0 calc(100% - var(--card)) 1.5rem 0; list-style: none;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.com2__track::-webkit-scrollbar { display: none; }
+.com2__card { flex: 0 0 var(--card); scroll-snap-align: start; }
+.com2__card a { position: relative; display: block; overflow: hidden; border-radius: var(--r-card); color: #fff; text-decoration: none; box-shadow: 0 24px 48px -30px rgb(0 48 73 / .55); }
+.com2__card a::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(180deg, rgb(0 22 51 / 0), rgb(0 22 51 / .78)); pointer-events: none; }
+.com2__card img { display: block; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; transition: transform .9s var(--ease); }
+.com2__card:nth-child(2) img { object-position: 40% center; }
+.com2__t { position: absolute; z-index: 1; left: 1.5rem; right: 1.5rem; bottom: 1.4rem; }
+.com2__t h3 { margin: 0; font-size: 1.4rem; font-weight: 600; color: #fff; }
+.com2__t p { max-height: 0; margin: 0; overflow: hidden; opacity: 0; color: rgb(255 255 255 / .9); line-height: 1.5; transition: max-height .5s ease, opacity .4s ease, margin .4s ease; }
+.com2__go { position: absolute; z-index: 1; top: 1rem; right: 1rem; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; color: #fff;
+  background: rgb(255 255 255 / .18); border: 1px solid rgb(255 255 255 / .35); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); opacity: 0; transition: opacity .3s; }
+.com2__go .i { width: 1.2rem; height: 1.2rem; }
+.com2__card.is-on .com2__t p, .com2__card a:hover .com2__t p { max-height: 5em; margin-top: .35rem; opacity: 1; }
+.com2__card.is-on .com2__go, .com2__card a:hover .com2__go { opacity: 1; }
+.com2__card a:hover img { transform: scale(1.04); }
+.com2__card a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+@media (min-width: 52rem) {
+  .com2__head { grid-template-columns: 1.2fr 1fr; }
+  .com2__body { grid-template-columns: 17rem 1fr; gap: 3rem; align-items: start; }
+  .com2__side { align-self: end; padding-bottom: 1.5rem; }
+}
+/* Móvil: contador y flechas en una fila sobre el carril; solo el carril llega al borde */
+@media (max-width: 51.99rem) {
+  .com2__body { margin-right: 0; }
+  .com2__track { margin-right: calc(50% - 50vw); }
+  .com2__side { grid-template-columns: auto 1fr; align-items: center; }
+  .com2__desc { display: none; }
+  .com2__nav { grid-row: 1; grid-column: 2; justify-self: end; margin-top: 0; }
+  .com2__bar, .com2__all { grid-column: 1 / -1; }
+  .com2__card img { aspect-ratio: 4 / 4.4; }
+}

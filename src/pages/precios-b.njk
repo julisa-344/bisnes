@@ -1,0 +1,38 @@
+---
+permalink: "/precios-b/"
+title: "Precios (versión B) · Bisnes"
+description: "Versión B de Precios. Prueba gratis 30 días."
+noindex: true
+css:
+  - site
+scripts:
+  - src: "/assets/data/precios.js"
+  - src: "/assets/js/site.js"
+  - src: "/assets/js/precios-b.js"
+---
+  <main id="contenido">
+
+    <section class="hero hero--center hero--plans on-blue" aria-labelledby="h1" style="padding-bottom:clamp(11rem,16vw,13rem)">
+      
+      <div class="wrap hero__in"><div class="hero__copy">
+        <h1 id="h1" data-split>Elige cómo quieres <em>usar Bisnes</em></h1>
+        <p class="rv" style="--i:4">Empieza con lo que necesitas y crece cuando lo necesites. 30 días de prueba con capacitación.</p>
+      </div></div>
+    </section>
+    <section class="wrap" style="padding-bottom:var(--section-y)" aria-label="Planes">
+      <div class="plans-bar" style="position:relative;z-index:3;margin-top:-12rem;margin-bottom:0;flex-direction:column;align-items:center">
+        <p id="seg-q" style="font-weight:500;margin:0">¿Qué tipo de negocio tienes?</p>
+        <div class="seg" id="seg-negocio" role="group" aria-labelledby="seg-q"></div>
+        <div id="bill-b"></div>
+      </div>
+      <div id="panel-b" tabindex="-1" style="position:relative;z-index:3;margin-top:1.75rem"><p class="ph">Activa JavaScript para ver los precios.</p></div>
+    </section>
+
+  </main>
+  
+  <!-- Solo para comparar las dos versiones de Precios en el diseño; no va en el sitio publicado -->
+  <div class="seg dev-only" role="navigation" aria-label="Comparar versiones de Precios" style="position:fixed;right:1rem;bottom:1rem;z-index:50;padding:.2rem;box-shadow:var(--shadow-float)">
+    <a href="/precios/"  style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#2c4f6b;background:transparent">Versión A</a>
+    <a href="/precios-b/" aria-current="page" style="display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem;color:#fff;background:linear-gradient(180deg,var(--blue-light),var(--blue))">Versión B</a>
+  </div>
+  

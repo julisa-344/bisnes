@@ -1,0 +1,75 @@
+{%- set producto = navigation.producto -%}
+{%- set rubros = navigation.rubros -%}
+{%- set recursos = navigation.recursos -%}
+{%- set precios = navigation.precios -%}
+{%- set rubroActivo = rubros.items | navActive(page.url) -%}
+{%- set preciosActivo = page.url in precios.currentOn -%}
+  <header class="hd">
+    <div class="wrap hd__in">
+      <a class="brand" href="/" aria-label="Bisnes, inicio"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"></a>
+      <nav class="nav" aria-label="Principal">
+        <div class="dd"><button class="dd__btn" type="button" aria-expanded="false" aria-controls="{{ producto.id }}">{{ producto.label }}<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="dd__panel" id="{{ producto.id }}" hidden>
+            <div class="dd__grid dd__grid--4">
+              {%- for column in producto.columns %}
+              <div class="dd__col">
+                <p class="dd__t">{{ column.title }}</p>
+                {%- for item in column.items %}
+                <a class="dd__it" href="{{ item.href }}"{% if item.href == page.url %} aria-current="page"{% endif %}><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
+                {%- endfor %}
+              </div>
+              {%- endfor %}
+            </div>
+            <a class="dd__foot" href="{{ producto.all.href }}">{{ producto.all.label }}</a>
+          </div>
+        </div>
+        <div class="dd"><button class="dd__btn{% if rubroActivo %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="{{ rubros.id }}">{{ rubros.label }}<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="dd__panel" id="{{ rubros.id }}" hidden>
+            <div class="dd__grid dd__grid--4">
+              {%- for item in rubros.items %}
+              <a class="dd__it{% if item.rubro %} dd__it--rubro{% endif %}" href="{{ item.href }}"><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
+              {%- endfor %}
+            </div>
+          </div>
+        </div>
+        <a href="{{ precios.href }}"{% if preciosActivo %} aria-current="page"{% endif %}>{{ precios.label }}</a>
+        <div class="dd"><button class="dd__btn" type="button" aria-expanded="false" aria-controls="{{ recursos.id }}">{{ recursos.label }}<svg class="ico dd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="dd__panel" id="{{ recursos.id }}" hidden>
+            <div class="dd__grid dd__grid--4">
+              {%- for item in recursos.items %}
+              <a class="dd__it" href="#" data-pending="{{ item.pending }}"><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
+              {%- endfor %}
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="hd__act">
+        <a class="login" href="{{ navigation.acceso.login }}" data-event="iniciar_sesion" data-location="header"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Iniciar sesión</span></a>
+        <a class="btn btn--primary btn--sm" href="{{ navigation.acceso.registro }}" data-event="probar_gratis" data-location="header">Probar gratis</a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menú móvil">
+      <details class="menu__grp"><summary>{{ producto.label }}</summary>
+        {%- for column in producto.columns %}
+        <p class="menu__t">{{ column.title }}</p>
+        {%- for item in column.items %}
+        <a href="{{ item.href }}"{% if item.href == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- endfor %}
+        {%- endfor %}
+        <a class="menu__all" href="{{ producto.all.href }}">{{ producto.all.label }}</a>
+      </details>
+      <details class="menu__grp"{% if rubroActivo %} open{% endif %}><summary>{{ rubros.label }}</summary>
+        {%- for item in rubros.items %}
+        <a href="{{ item.href }}">{{ item.label }}</a>
+        {%- endfor %}
+      </details>
+      <a class="menu__top" href="{{ precios.href }}">{{ precios.label }}</a>
+      <details class="menu__grp"><summary>{{ recursos.label }}</summary>
+        {%- for item in recursos.items %}
+        <a href="#" data-pending="{{ item.pending }}">{{ item.label }}</a>
+        {%- endfor %}
+      </details>
+      <a class="btn btn--primary btn--block menu__cta" href="{{ navigation.acceso.registro }}" data-event="probar_gratis" data-location="menu">Probar gratis</a>
+    </nav>
+  </header>
