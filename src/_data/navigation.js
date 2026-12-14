@@ -30,8 +30,8 @@ export default {
     id: "dd-soluciones",
     items: [
       { label: "Comercio y distribución", hint: "Sucursales, almacenes y listas de precios", href: "/comercio/" },
-      { label: "Hoteles", hint: "Reservas, housekeeping y motor de reservas", href: "/viajes-hoteles/", rubro: true },
-      { label: "Agencias de viajes", hint: "Contratos, paquetes y reservas", href: "/viajes-hoteles/", rubro: true },
+      { label: "Hoteles", hint: "Reservas, housekeeping y motor de reservas", href: "/hoteles/", rubro: true },
+      { label: "Agencias de viajes", hint: "Contratos, paquetes y reservas", href: "/agencias-de-viaje/", rubro: true },
       { label: "Transporte de carga", hint: "Guías transportista y liquidaciones", href: "/cotizar/", rubro: true, noCurrent: true },
     ],
   },
@@ -40,23 +40,25 @@ export default {
     label: "Recursos",
     id: "dd-recursos",
     items: [
-      { label: "Blog", hint: "Novedades y guías", pending },
+      { label: "Blog", hint: "Novedades y guías", href: "/blog/" },
       { label: "Guía de facturación electrónica", hint: "Paso a paso con SUNAT y OSE", pending },
       { label: "Consulta de comprobantes", hint: "Para los clientes de tu negocio", pending },
-      { label: "Contacto", hint: "Habla con el equipo", pending },
+      { label: "Contacto", hint: "Habla con el equipo", href: "/contacto/" },
     ],
   },
   acceso: { login: "/login/", registro: "/registro/", cotizar: "/cotizar/" },
   footer: [
     { title: "Para tu negocio", links: [
       { label: "Comercio y servicios", href: "/comercio/" },
-      { label: "Agencias y hoteles", href: "/viajes-hoteles/" },
+      { label: "Hoteles", href: "/hoteles/" },
+      { label: "Agencias de viaje", href: "/agencias-de-viaje/" },
       { label: "Precios", href: "/precios/" },
     ] },
     { title: "Empezar", links: [
       { label: "Probar gratis 30 días", href: "/registro/" },
       { label: "Solicitar cotización", href: "/cotizar/" },
       { label: "Iniciar sesión", href: "/login/" },
+      { label: "Contacto", href: "/contacto/" },
     ] },
   ],
 };

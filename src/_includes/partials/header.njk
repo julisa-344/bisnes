@@ -37,7 +37,7 @@
           <div class="dd__panel" id="{{ recursos.id }}" hidden>
             <div class="dd__grid dd__grid--4">
               {%- for item in recursos.items %}
-              <a class="dd__it" href="#" data-pending="{{ item.pending }}"><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
+              <a class="dd__it" href="{{ item.href or '#' }}"{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
               {%- endfor %}
             </div>
           </div>
@@ -67,7 +67,7 @@
       <a class="menu__top" href="{{ precios.href }}">{{ precios.label }}</a>
       <details class="menu__grp"><summary>{{ recursos.label }}</summary>
         {%- for item in recursos.items %}
-        <a href="#" data-pending="{{ item.pending }}">{{ item.label }}</a>
+        <a href="{{ item.href or '#' }}"{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}>{{ item.label }}</a>
         {%- endfor %}
       </details>
       <a class="btn btn--primary btn--block menu__cta" href="{{ navigation.acceso.registro }}" data-event="probar_gratis" data-location="menu">Probar gratis</a>

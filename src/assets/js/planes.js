@@ -39,11 +39,13 @@
       ul.appendChild(el("li", null, pl(p.almacenes, "almacén", "almacenes")));
       /* Dato pendiente (null): no se muestra al público; solo en modo desarrollo (?dev) como marcador */
       if (p.comprobantes != null) ul.appendChild(el("li", null, "Hasta " + nf.format(p.comprobantes) + " comprobantes al mes"));
+
       else if (document.documentElement.hasAttribute("data-dev")) ul.appendChild(el("li", null, "Comprobantes: [por confirmar]"));
       g.incluye.forEach(function (t) { ul.appendChild(el("li", null, t)); });
       li.appendChild(ul);
       var a = el("a", "btn btn--block " + (idx === 1 ? "btn--grad" : "btn--line"), "Probar gratis " + data.pruebaDias + " días");
       a.href = "/registro/"; a.setAttribute("data-event", "probar_gratis"); a.setAttribute("data-location", "planes_" + group);
+      if (window.ykBtn) window.ykBtn(a);
       li.appendChild(a); list.appendChild(li);
     });
     if (window.ykReveal) window.ykReveal(list.children);

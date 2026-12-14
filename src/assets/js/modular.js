@@ -16,6 +16,7 @@
   };
   function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
   function ico(k) { var s = el("span", "mx__ic"); s.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + ICON[k] + "</svg>"; return s; }
+  function check(text) { var li = el("span", "ck"); li.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-check"/></svg>'; li.appendChild(el("span", null, text)); return li; }
   function pl(n, a, b) { return n + " " + (n === 1 ? a : b); }
   function money(n) { return data.moneda + " " + nf.format(n); }
   function disc(n) { return state.annual ? Math.round(n * (1 - data.descuentoAnual)) : n; }
@@ -37,7 +38,8 @@
     var top = el("span", "opt__top"); top.appendChild(ico("user")); top.appendChild(el("b", null, pl(p.usuarios, "usuario", "usuarios")));
     b.appendChild(top);
     var pr = el("span", "opt__price"); pr.appendChild(el("span", "opt__amt")); pr.appendChild(el("small", null, " /mes")); b.appendChild(pr);
-    var det = el("span", "opt__det", pl(p.almacenes, "almacén", "almacenes") + (p.comprobantes != null ? " · hasta " + nf.format(p.comprobantes) + " comprobantes" : ""));
+    var det = el("span", "opt__det");
+    [pl(p.almacenes, "almacén", "almacenes")].concat(p.comprobantes != null ? ["Hasta " + nf.format(p.comprobantes) + " comprobantes al mes"] : []).forEach(function (line) { det.appendChild(check(line)); });
     b.appendChild(det);
     b.addEventListener("click", function () { state.tier = i; update(); });
     b.addEventListener("keydown", function (e) {
@@ -46,7 +48,13 @@
     });
     opts.appendChild(b); return b;
   });
-  s1.appendChild(opts); main.appendChild(s1);
+  s1.appendChild(opts);
+  if (tx.incluyeTodos) {
+    var inc = el("div", "incl"); inc.appendChild(el("p", "incl__t", tx.incluyeTitulo));
+    var incList = el("div", "incl__list"); tx.incluyeTodos.forEach(function (line) { incList.appendChild(check(line)); });
+    inc.appendChild(incList); s1.appendChild(inc);
+  }
+  main.appendChild(s1);
   /* paso 2 */
   var s2 = el("section", "cfg__card");
   var h2 = el("h3", "cfg__h"); h2.appendChild(el("span", "cfg__n", "2")); h2.appendChild(document.createTextNode("Agrega módulos si los necesitas"));

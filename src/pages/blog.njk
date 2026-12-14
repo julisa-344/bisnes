@@ -1,0 +1,81 @@
+---
+permalink: "/blog/"
+title: "Blog · Bisnes"
+description: "Guías, novedades y casos para gestionar tu negocio: facturación electrónica, inventario, contabilidad, hoteles y agencias de viaje."
+bodyClass: "home"
+css:
+  - site
+  - linea
+scripts:
+  - src: "/assets/js/site.js"
+  - src: "/assets/js/blog.js"
+    defer: true
+---
+  <main id="contenido">
+
+    <section class="blog__head wrap" aria-labelledby="h1">
+      <h1 id="h1" class="rv">Blog</h1>
+      <p class="rv" style="--i:1"><strong>Lo que aprendemos, se documenta.</strong><br>Guías, novedades y casos para gestionar tu negocio.</p>
+    </section>
+
+    <section class="wrap blog" aria-label="Artículos">
+      <div class="blog__tools rv">
+        <div class="blog__chips" id="blog-chips" role="group" aria-label="Categorías">
+          <button class="chip" type="button" data-cat="" aria-pressed="true">Ver todo</button>
+          {%- for cat in blog.categories %}
+          <button class="chip" type="button" data-cat="{{ cat }}" aria-pressed="false">{{ cat }}</button>
+          {%- endfor %}
+        </div>
+        <label class="blog__search"><span class="sr-only">Buscar artículos</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="blog-q" type="search" placeholder="Buscar artículos" autocomplete="off"></label>
+      </div>
+
+      <div class="blog__layout">
+        <div class="blog__main">
+          <ul class="blog__grid" id="blog-grid">
+            {%- for post in blog.posts %}
+            <li class="post{% if post.featured %} post--feat{% endif %} rv" data-cat="{{ post.cat }}">
+              <a class="post__link" href="#" data-pending="artículo por publicar">
+                <span class="post__media"><img src="/assets/img/fotos/{{ post.img }}-600.jpg"{% if post.featured %} srcset="/assets/img/fotos/{{ post.img }}-600.jpg 600w, /assets/img/fotos/{{ post.img }}-1200.jpg 1200w" sizes="(min-width: 64rem) 30vw, 100vw"{% endif %} alt="{{ post.alt }}" width="600" height="400" loading="lazy"></span>
+                <span class="post__body">
+                  <span class="post__meta"><span class="pill">{{ post.cat }}</span><time class="pill">{{ post.date }}</time></span>
+                  <strong class="post__title">{{ post.title }}</strong>
+                  {%- if post.featured %}<span class="post__excerpt">{{ post.excerpt }}</span><span class="post__more">Leer artículo <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>{% endif %}
+                </span>
+              </a>
+            </li>
+            {%- endfor %}
+          </ul>
+          <nav class="pager" id="blog-pager" aria-label="Paginado" hidden></nav>
+          <p class="blog__empty" id="blog-empty" role="status" hidden>No hay artículos que coincidan con la búsqueda.</p>
+          <p class="dev-only pending blog__note">[ARTÍCULOS DE EJEMPLO: títulos, fechas y fotos por reemplazar con las publicaciones reales]</p>
+        </div>
+
+        <aside class="blog__side" aria-label="Más leídos">
+          <div class="side-card rv">
+            <h2>Más leídos</h2>
+            <ol class="top">
+              {%- for post in blog.popular %}
+              <li><a href="#" data-pending="artículo por publicar"><span class="top__n" aria-hidden="true">0{{ loop.index }}</span><span class="top__t"><strong>{{ post.title }}</strong><span>Hace {{ post.age }}</span></span></a></li>
+              {%- endfor %}
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap news" aria-labelledby="h-news">
+      <div class="news__in">
+        <div class="news__copy rv"><h2 id="h-news">Las mejores decisiones empiezan por estar <em>bien informado</em></h2><p>Recibe guías y novedades de Bisnes directamente en tu correo.</p></div>
+        <div class="formcard rv" style="--i:1">
+          <form data-event="suscripcion_blog" data-location="blog" novalidate>
+            <div class="field"><label for="nn">Tu nombre</label><input id="nn" name="nombre" autocomplete="name"></div>
+            <div class="field"><label for="ne">Tu correo</label><input id="ne" name="correo" type="email" autocomplete="email"></div>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Suscribirme</button>
+            <p class="sent" role="status">Prototipo: aquí se registraría la suscripción y el evento «suscripcion_blog».</p>
+            <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a> [ENLACE PENDIENTE].</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>

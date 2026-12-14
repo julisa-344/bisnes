@@ -2,34 +2,38 @@
 permalink: "/precios/"
 title: "Precios · Bisnes"
 description: "Planes de Bisnes por mes o por año. Prueba gratis 30 días."
+bodyClass: "home"
 css:
   - site
+  - linea
 scripts:
   - src: "/assets/data/precios.js"
   - src: "/assets/js/site.js"
-  - src: "/assets/js/modular.js"
+  - src: "/assets/js/planes-tres.js"
 ---
   <main id="contenido">
 
-    <section class="hero hero--center hero--plans on-blue" aria-labelledby="h1">
-      
-      <div class="wrap hero__in"><div class="hero__copy">
-        <h1 id="h1" data-split>Arma tu plan <em>a tu medida</em></h1>
-        <p class="rv" style="--i:4">Empieza con un plan base y suma solo los módulos que necesitas. Todo se prueba 30 días.</p>
-      </div></div>
+    <section class="pricing pricing--page" aria-labelledby="h1">
+      <div class="pricing__band">
+        <div class="head"><h1 id="h1" class="rv">Un plan para <em>cada etapa</em> de tu negocio</h1><p class="rv" style="--i:1">Empieza simple y crece a tu ritmo. Todos los planes se prueban 30 días.</p></div>
+        <div class="plans-bar plans-bar--sel rv" style="--i:2"><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
+      </div>
+      <div class="wrap pricing__cards">
+        <ul class="plans plans--tres" id="planes" aria-live="polite"><li class="ph">Activa JavaScript para ver los precios.</li></ul>
+        <div class="incl incl--page" id="incluye"></div>
+      </div>
     </section>
-    <section class="wrap" style="padding-bottom:var(--section-y)" aria-label="Planes">
-      <div class="plans-bar rv" style="position:relative;z-index:3;margin-top:-8rem;margin-bottom:1.5rem"><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
-        <div class="cfg" id="cfg"><p class="ph">Activa JavaScript para ver los precios.</p></div>
-      <p class="note rv">Si necesitas más usuarios, <a href="/cotizar/">escríbenos</a>.</p>
-    </section>
-    <section class="wrap sec" aria-labelledby="h-rub2" style="padding-top:0">
-      <div class="head"><h2 id="h-rub2" class="rv">¿Agencia de viajes u <em>hotel</em>?</h2><p class="rv" style="--i:1">Tu precio depende de tu operación. Te armamos una cotización.</p></div>
-      <div class="rv" style="display:flex;justify-content:center"><a class="btn btn--blue btn--lg" href="/cotizar/" data-event="solicitud_cotizacion" data-location="precios_agencias">Solicitar cotización</a></div>
+
+    <section class="sec wrap" aria-labelledby="h-rub2" style="padding-top:0">
+      <div class="custom rv">
+        <span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h10v17M15 9h4v12M3 21h18M8 8h2M8 12h2M8 16h2"/></svg></span>
+        <div class="custom__t"><h2 id="h-rub2">¿Necesitas algo más a medida?</h2><p>Hoteles, agencias de viaje y operaciones grandes se cotizan según cómo trabajan. Cuéntanos y te preparamos una propuesta.</p></div>
+        <a class="btn btn--paper" href="/cotizar/" data-event="solicitud_cotizacion" data-location="precios_a_medida">Solicitar cotización</a>
+      </div>
     </section>
     <section class="sec wrap" aria-labelledby="h-faq">
       <div class="head"><h2 id="h-faq" class="rv">Preguntas sobre <em>precios</em></h2></div>
-      <div class="faq"><details class="rv"><summary>¿Qué incluye cada plan?</summary><div class="ans">Cada plan define cuántos usuarios y almacenes tienes. El de solo Gestión Comercial tiene un tope de comprobantes al mes y ventas ilimitadas.</div></details><details class="rv"><summary>¿Cuál es la diferencia entre los dos tipos de plan?</summary><div class="ans">El plan de Gestión Comercial y Contable suma la contabilidad al sistema.</div></details><details class="rv"><summary>¿Puedo cambiar de plan después?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Cómo funciona el pago anual?</summary><div class="ans">Pagas el año completo y recibes un descuento. Lo ves al elegir «Anual» arriba.</div></details></div>
+      <div class="faq"><details class="rv"><summary>¿Qué incluye cada plan?</summary><div class="ans">Cada plan define cuántos usuarios, almacenes y comprobantes al mes puedes tener. Básico y Crecimiento tienen topes fijos; Empresa se arma a medida contigo.</div></details><details class="rv"><summary>¿Qué son los módulos?</summary><div class="ans">Son funciones que se suman al plan Crecimiento según lo que necesites: Contabilidad, Transporte, Hotel Manager, E-commerce o Agencias de viaje. Cada una tiene su precio o se cotiza.</div></details><details class="rv"><summary>¿Puedo cambiar de plan después?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Hay que dar tarjeta para probar?</summary><div class="ans"><strong>[RESPUESTA POR CONFIRMAR]</strong></div></details><details class="rv"><summary>¿Cómo funciona el pago anual?</summary><div class="ans">Pagas los 12 meses de una vez y tienes 10 % de descuento. Al elegir «Anual» arriba, el precio de cada plan ya lo muestra.</div></details></div>
     </section>
     <section class="cta on-blue" aria-labelledby="h-cta">
     

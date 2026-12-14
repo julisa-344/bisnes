@@ -53,6 +53,10 @@ window.BISNES_PRECIOS.modular = {
     /* [CONFIRMAR CON EL EQUIPO: ¿qué es ilimitado, ventas o comprobantes?] Se quitó "con ventas ilimitadas":
        contradice los límites de comprobantes de cada plan. */
     paso1: "Facturación electrónica, inventario y tesorería. Elige según tus usuarios.",
+    /* [CONFIRMAR CON EL EQUIPO: contenido exacto de cada plan.] Lo listado sale del producto verificado en el código
+       (facturación SUNAT/Nubefact/Bizlinks, inventario con lotes y series, tesorería) y de la prueba de 30 días. */
+    incluyeTitulo: "Todos los planes incluyen",
+    incluyeTodos: ["Facturación electrónica (SUNAT, Nubefact o Bizlinks)", "Inventario con lotes y series", "Tesorería: caja y bancos", "30 días de prueba gratis"],
     masCotizados: "Más los módulos por cotización.",
     ctaCotizar: "Solicitar cotización",
     soloBase: "Probar gratis 30 días solo con el plan base",
@@ -78,5 +82,33 @@ window.BISNES_PRECIOS.b = {
       puntos: ["Reservas y disponibilidad", "Limpieza y restaurante", "Motor de reservas para vender en línea", "Todo lo de Bisnes: facturación, inventario y contabilidad"] },
     agencias: { titulo: "Bisnes para agencias de viaje", frase: "De la cotización a la factura en un solo sistema, para agencias mayoristas y minoristas.",
       puntos: ["Cotizaciones y contratos", "Cuentas por cobrar y por pagar", "Facturación electrónica", "Todo lo de Bisnes: inventario y contabilidad"] }
+  }
+};
+
+/* Planes de la página Precios: tres niveles. [PLACEHOLDER: cifras inventadas para la maqueta; confirmar con el equipo antes de publicar]
+   - Básico y Crecimiento: topes fijos, sin cobro sorpresa; al llegar al tope se avisa para subir de plan.
+   - Empresa: sin precio público; el excedente se conversa en la reunión.
+   - Los módulos se añaden desde Crecimiento, con los precios del plan de S/ 120 de la página vigente. precio: null = por cotización. */
+window.BISNES_PRECIOS.tres = {
+  planes: [
+    { id: "basico", nombre: "Básico", para: "Para ordenar tu negocio desde el primer día", mes: 35, usuarios: 1, almacenes: 1, comprobantes: 100,
+      incluye: ["Ventas y compras", "Soporte por correo"] },
+    { id: "crecimiento", nombre: "Crecimiento", para: "Para negocios que facturan a diario", mes: 120, usuarios: 5, almacenes: 3, comprobantes: 1000, destacado: true, conModulos: true,
+      incluye: ["Todo lo del plan Básico", "Soporte por WhatsApp"] },
+    { id: "empresa", nombre: "Empresa", para: "Para operaciones grandes o a medida", mes: null, usuarios: "A medida", almacenes: "A medida", comprobantes: null,
+      incluye: ["Todo lo del plan Crecimiento", "Puedes superar el tope: se cobra solo el excedente", "Cotización armada contigo en una reunión"] }
+  ],
+  /* Precios de módulos del plan de S/ 120 de la página vigente (Pro). Agencias de viaje no figura allí: se cotiza. */
+  modulos: [
+    { id: "contabilidad", nombre: "Contabilidad", desc: "Plan de cuentas, asientos y PLE.", precio: 40 },
+    { id: "transporte", nombre: "Transporte (TMS)", desc: "Guías de remisión y liquidación de conductores.", precio: 35 },
+    { id: "hotel", nombre: "Hotel Manager", desc: "Reservas, check-in, calendario y tarifas.", precio: 35 },
+    { id: "ecommerce", nombre: "E-commerce", desc: "Vende en línea desde el mismo sistema.", precio: 50 },
+    { id: "agencias", nombre: "Agencias de viaje", desc: "Cotizaciones, contratos y cuentas por cobrar y pagar.", precio: null }
+  ],
+  textos: {
+    modulosTitulo: "Suma módulos a tu plan",
+    cotizacion: "Por cotización",
+    topes: "Si llegas al tope de comprobantes, te avisamos para que cambies de plan. Sin cargos sorpresa."
   }
 };

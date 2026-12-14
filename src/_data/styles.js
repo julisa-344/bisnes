@@ -12,6 +12,8 @@ export default {
     "site/10-adjust-footer-hero.css",
     "site/11-adjust-header-cta.css",
     "site/12-lead-form.css",
+    "site/13-pricing-model.css",
+    "site/14-blog.css",
   ],
   linea: [
     "linea/01-tokens.css",
@@ -24,5 +26,6 @@ export default {
     "linea/08-producto.css",
     "linea/09-reduced-motion.css",
     "linea/10-desk.css",
+    "linea/11-hoteles.css",
   ],
 };
