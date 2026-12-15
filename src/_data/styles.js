@@ -15,6 +15,7 @@ export default {
     "site/13-pricing-model.css",
     "site/14-blog.css",
     "site/15-footer.css",
+    "site/16-header-island.css",
   ],
   linea: [
     "linea/01-tokens.css",
