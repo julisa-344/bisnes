@@ -27,7 +27,7 @@
           <div class="dd__panel" id="{{ rubros.id }}" hidden>
             <div class="dd__grid dd__grid--4">
               {%- for item in rubros.items %}
-              <a class="dd__it{% if item.rubro %} dd__it--rubro{% endif %}" href="{{ item.href }}"><b>{{ item.label }}</b><span>{{ item.hint }}</span></a>
+              <a class="dd__it{% if item.rubro %} dd__it--rubro{% endif %}" href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}><b>{{ item.label }}{% if item.external %}<svg class="ico dd__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="sr-only"> (sitio aparte, se abre en otra pestaña)</span>{% endif %}</b><span>{{ item.hint }}</span></a>
               {%- endfor %}
             </div>
           </div>
@@ -61,7 +61,7 @@
       </details>
       <details class="menu__grp"{% if rubroActivo %} open{% endif %}><summary>{{ rubros.label }}</summary>
         {%- for item in rubros.items %}
-        <a href="{{ item.href }}">{{ item.label }}</a>
+        <a href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}>{{ item.label }}{% if item.external %}<svg class="ico menu__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="sr-only"> (sitio aparte, se abre en otra pestaña)</span>{% endif %}</a>
         {%- endfor %}
       </details>
       <a class="menu__top" href="{{ precios.href }}">{{ precios.label }}</a>
@@ -70,6 +70,6 @@
         <a href="{{ item.href or '#' }}"{% if item.pending %} data-pending="{{ item.pending }}"{% endif %}>{{ item.label }}</a>
         {%- endfor %}
       </details>
-      <a class="btn btn--primary btn--block menu__cta" href="{{ navigation.acceso.registro }}" data-event="probar_gratis" data-location="menu">Probar gratis</a>
+      <div class="menu__foot"><a class="btn btn--primary btn--block menu__cta" href="{{ navigation.acceso.registro }}" data-event="probar_gratis" data-location="menu">Probar gratis</a></div>
     </nav>
   </header>

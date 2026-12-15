@@ -14,6 +14,7 @@ export default {
     "site/12-lead-form.css",
     "site/13-pricing-model.css",
     "site/14-blog.css",
+    "site/15-footer.css",
   ],
   linea: [
     "linea/01-tokens.css",

@@ -1,15 +1,32 @@
-  <footer class="ft">
+  <footer class="fx">
     <div class="wrap">
-      <div class="ft__grid">
-        <div><a class="brand" href="/" style="min-height:0"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"></a>
-          <p style="margin-top:.75rem">Sistema peruano de gestión de {{ site.legalName }}, desde 2004.</p></div>
-        {%- for group in navigation.footer %}
-        <div><h3>{{ group.title }}</h3>{% for link in group.links %}<a href="{{ link.href }}">{{ link.label }}</a>{% endfor %}</div>
-        {%- endfor %}
-        <div class="dev-only"><h3>Contacto</h3><p>[DATOS DE CONTACTO Y LEGALES PENDIENTES]</p></div>
+      <div class="fx__top">
+        <div class="fx__brand">
+          <a class="brand" href="/" style="min-height:0"><img class="brand__logo" src="{{ site.logo }}" alt="Bisnes" width="131" height="48"></a>
+          <p>Sistema peruano de gestión de {{ site.legalName }}, desde 2004. Factura, controla inventario, caja y contabilidad en un solo lugar.</p>
+          <ul class="fx__social" aria-label="Redes sociales">
+            {%- for network in site.social %}
+            <li><a href="{{ network.href or '#' }}" aria-label="{{ network.label }}"{% if not network.href %} aria-disabled="true" tabindex="-1" data-pending="enlace por definir" class="is-pending"{% else %} target="_blank" rel="noopener"{% endif %}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ network.icon }}"/></svg></a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <nav class="fx__cols" aria-label="Pie de página">
+          {%- for group in navigation.footer %}
+          <div class="fx__col">
+            <h3>{{ group.title }}</h3>
+            <ul>
+              {%- for link in group.links %}
+              <li><a href="{{ link.href or '#' }}"{% if link.external %} target="_blank" rel="noopener"{% endif %}{% if link.pending %} data-pending="{{ link.pending }}"{% endif %}>{{ link.label }}{% if link.external %}<svg class="ico fx__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="sr-only"> (sitio aparte, se abre en otra pestaña)</span>{% endif %}</a></li>
+              {%- endfor %}
+            </ul>
+          </div>
+          {%- endfor %}
+        </nav>
       </div>
-      <div class="ft__bar">
-        <small>© {{ site.name }} · {{ site.legalName }}</small>
+
+      <div class="fx__bar">
+        <small>© {{ site.year }} {{ site.name }} · {{ site.legalName }}. Todos los derechos reservados.</small>
+        <a href="#top" class="fx__up" data-up>Volver arriba<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
         <div class="dev-only" style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap"><span>Vista de diseño · tipografía:</span>
           <div class="seg"><button type="button" data-set-type="manual" aria-pressed="true">Manual 2021</button><button type="button" data-set-type="producto" aria-pressed="false">Producto</button></div></div>
       </div>

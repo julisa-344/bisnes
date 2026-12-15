@@ -25,9 +25,9 @@
 /* De la cotización al despacho: tres tarjetas en fila que se reproducen una tras otra (js/flujo.js); la línea une los números */
 .flow3 { --p: 0; --card-h: 17rem; position: relative; display: grid; gap: 2.5rem; margin: 0; padding: 0; list-style: none; }
 .flow3__item { display: grid; gap: 1.25rem; align-content: start; }
-.flow3__card { position: relative; display: grid; place-items: center; height: var(--card-h); padding: 1.5rem 1.5rem 2rem; border: 1px solid var(--tint-15);
+.flow3__card { position: relative; display: grid; place-items: start center; grid-template-rows: 100%; height: var(--card-h); padding: 1.5rem; border: 1px solid var(--tint-15);
   border-radius: var(--r-card); background: linear-gradient(180deg, var(--tint-30), #fff 85%); box-shadow: var(--shadow-blue); transition: opacity .6s var(--ease); }
-.flow3__card .m { width: 100%; max-width: 18rem; }
+.flow3__card .m { width: 100%; max-width: 18rem; align-self: stretch; }
 .is-anim .flow3__item:not(.is-on) .flow3__card { opacity: .45; }
 .flow3__meta { display: grid; justify-items: start; gap: .35rem; }
 .flow3__n { position: relative; z-index: 1; display: grid; margin-bottom: .6rem; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid var(--tint-30);

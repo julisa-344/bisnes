@@ -229,3 +229,12 @@
   function wake() { if (!tick) tick = requestAnimationFrame(upd); }
   window.addEventListener("scroll", wake, { passive: true }); window.addEventListener("resize", wake); upd();
 })();
+(function () {
+  var up = document.querySelector("[data-up]");
+  if (!up) return;
+  up.addEventListener("click", function (event) {
+    event.preventDefault();
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+})();

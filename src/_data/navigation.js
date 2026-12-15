@@ -26,13 +26,13 @@ export default {
     all: { label: "Ver todas las funcionalidades →", href: "/#modulos" },
   },
   rubros: {
-    label: "Soluciones por rubro",
+    label: "Soluciones",
     id: "dd-soluciones",
     items: [
-      { label: "Comercio y distribución", hint: "Sucursales, almacenes y listas de precios", href: "/comercio/" },
-      { label: "Hoteles", hint: "Reservas, housekeeping y motor de reservas", href: "/hoteles/", rubro: true },
-      { label: "Agencias de viajes", hint: "Contratos, paquetes y reservas", href: "/agencias-de-viaje/", rubro: true },
-      { label: "Transporte de carga", hint: "Guías transportista y liquidaciones", href: "/cotizar/", rubro: true, noCurrent: true },
+      { label: "Bisnes ERP", hint: "Comercio, distribución y servicios", href: "/comercio/" },
+      { label: "Bisnes Hotel", hint: "ERP y PMS: reservas, housekeeping y motor de reservas", href: "/hoteles/", rubro: true, external: true, pending: "dominio por definir" },
+      { label: "Bisnes Travel", hint: "ERP con motor de reservas: contratos, paquetes y reservas", href: "/agencias-de-viaje/", rubro: true, external: true, pending: "dominio por definir" },
+      { label: "Bisnes Transportistas", hint: "Guías de transportista y liquidaciones", href: "/cotizar/", rubro: true, external: true, noCurrent: true, pending: "dominio por definir" },
     ],
   },
   precios: { label: "Precios", href: "/precios/", currentOn: ["/precios/", "/precios-b/"] },
@@ -48,17 +48,38 @@ export default {
   },
   acceso: { login: "/login/", registro: "/registro/", cotizar: "/cotizar/" },
   footer: [
-    { title: "Para tu negocio", links: [
-      { label: "Comercio y servicios", href: "/comercio/" },
-      { label: "Hoteles", href: "/hoteles/" },
-      { label: "Agencias de viaje", href: "/agencias-de-viaje/" },
+    { title: "Productos", links: [
+      { label: "Bisnes ERP", href: "/comercio/" },
+      { label: "Bisnes Hotel", href: "/hoteles/", external: true },
+      { label: "Bisnes Travel", href: "/agencias-de-viaje/", external: true },
+      { label: "Bisnes Transportistas", href: "/cotizar/", external: true },
       { label: "Precios", href: "/precios/" },
+    ] },
+    { title: "Funcionalidades", links: [
+      { label: "Ventas y facturación electrónica", href: "/ventas/" },
+      { label: "Punto de venta", href: "/#modulos" },
+      { label: "Compras e importaciones", href: "/#modulos" },
+      { label: "Inventario y almacenes", href: "/#modulos" },
+      { label: "Caja y bancos", href: "/#modulos" },
+      { label: "Contabilidad y SUNAT", href: "/#modulos" },
+      { label: "Reportes del negocio", href: "/#modulos" },
+    ] },
+    { title: "Recursos", links: [
+      { label: "Blog", href: "/blog/" },
+      { label: "Guía de facturación electrónica", pending },
+      { label: "Consulta de comprobantes", pending },
+      { label: "Contacto", href: "/contacto/" },
     ] },
     { title: "Empezar", links: [
       { label: "Probar gratis 30 días", href: "/registro/" },
       { label: "Solicitar cotización", href: "/cotizar/" },
       { label: "Iniciar sesión", href: "/login/" },
-      { label: "Contacto", href: "/contacto/" },
+    ] },
+    { title: "Legal", links: [
+      { label: "Política de privacidad", pending },
+      { label: "Términos y condiciones", pending },
+      { label: "Política de cookies", pending },
+      { label: "Libro de reclamaciones", pending },
     ] },
   ],
 };
