@@ -18,9 +18,7 @@ scripts:
     defer: true
   - src: "/assets/js/contador.js"
   - src: "/assets/js/modular.js"
-  - src: "/assets/js/precios-b.js"
-  - src: "/assets/js/precios-ab.js"
-    defer: true
+  - src: "/assets/js/planes-tres.js"
 ---
   <main id="contenido">
 
@@ -128,21 +126,13 @@ scripts:
 
     <section class="pricing" id="precios" aria-labelledby="h-pre">
       <div class="pricing__band">
-        <div class="head"><h2 id="h-pre" class="rv">Arma tu plan <em>a tu medida</em></h2><p class="rv" style="--i:1">Empieza con un plan base y suma solo los módulos que necesitas. Todo se prueba 30 días.</p></div>
-        <div class="plans-bar rv"><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
-        <div class="plans-bar" id="bar-b" hidden style="flex-direction:column;align-items:center">
-          <p id="seg-q" style="font-weight:500;margin:0">¿Qué tipo de negocio tienes?</p>
-          <div class="seg" id="seg-negocio" role="group" aria-labelledby="seg-q"></div>
-          <div id="bill-b"></div>
-        </div>
+        <div class="head"><h2 id="h-pre" class="rv">Un plan para <em>cada etapa</em> de tu negocio</h2><p class="rv" style="--i:1">Empieza simple y crece a tu ritmo. Todos los planes se prueban 30 días.</p></div>
+        <div class="plans-bar plans-bar--sel rv" style="--i:2"><div class="seg" id="billing-seg" role="group" aria-label="Forma de pago"></div></div>
       </div>
       <div class="wrap pricing__cards">
-        <div class="cfg" id="cfg" aria-live="polite"><p class="ph">Activa JavaScript para ver los precios.</p></div>
-        <p class="note rv" id="pricing-a-note"><a class="link" href="/precios/">Ver todos los detalles de precios <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a> · Agencias y hoteles: <a href="/cotizar/">precio por cotización</a></p>
-      </div>
-      <!-- Versión B (planes): la que se muestra por defecto; la A (configurador) queda solo para comparar con ?dev -->
-      <div class="wrap pricing__cards" id="pricing-b" hidden>
-        <div id="panel-b" tabindex="-1"></div>
+        <ul class="plans plans--tres" id="planes" aria-live="polite"><li class="ph">Activa JavaScript para ver los precios.</li></ul>
+        <div class="incl incl--page" id="incluye"></div>
+        <p class="note rv"><a class="link" href="/precios/">Ver todos los detalles de precios <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a> · Agencias y hoteles: <a href="/cotizar/">precio por cotización</a></p>
       </div>
     </section>
 

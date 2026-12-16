@@ -1,0 +1,109 @@
+---
+permalink: "/compras/"
+title: "Compras e importaciones · Bisnes"
+description: "Ordena, recibe y registra tus compras y importaciones en un solo sistema: órdenes de compra, guías de ingreso, facturas de compra y pagos a proveedores. Prueba gratis 30 días."
+bodyClass: "home"
+css:
+  - site
+  - linea
+scripts:
+  - src: "/assets/js/site.js"
+  - src: "/assets/js/util.js"
+    defer: true
+  - src: "/assets/js/animaciones.js"
+    defer: true
+  - src: "/assets/js/flujo.js"
+    defer: true
+---
+  <main id="contenido">
+
+    <section class="phero" aria-labelledby="h1">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap phero__grid">
+        <div class="phero__copy">
+          <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/#modulos">Producto</a><span aria-hidden="true">/</span><a href="/compras/" aria-current="page">Compras e importaciones</a></nav>
+          <h1 id="h1" class="h-big"><span>Compra y recibe</span> <span>con control</span></h1>
+          <p class="phero__lead">Ordena a tus proveedores, registra lo que llega y controla tus facturas de compra desde el mismo sistema.</p>
+          <div class="phero__cta">
+            <a class="btn btn--ink" href="/registro/" data-event="probar_gratis" data-location="hero_compras">Probar gratis 30 días</a>
+            <a class="btn btn--paper" href="/precios/" data-event="ver_precios" data-location="hero_compras">Ver precios</a>
+          </div>
+        </div>
+        <div class="phero__vis is-play" aria-hidden="true">
+          <div class="phero__win"><div class="m m--fe"><b class="m__t">Compras</b>
+            <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Orden de compra</span>
+            <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Guía de ingreso</span>
+            <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Factura de compra</span></div></div>
+        </div>
+      </div>
+      <div class="ticker" role="group" aria-label="Documentos de compra"><ul class="ticker__list"><li>Órdenes de compra</li><li>Guías de ingreso</li><li>Facturas de compra</li><li>Importaciones</li><li>Gastos de importación</li><li>Pagos a proveedores</li></ul></div>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-flujo">
+      <div class="head"><span class="tag rv">Cómo compras con Bisnes</span><h2 id="h-flujo" class="rv" style="--i:1">De la orden <em>a la factura</em></h2></div>
+      <ol class="flow3" id="flujo">
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--reg"><b class="m__t">Orden de compra</b>
+            <span class="m__f"><em>Proveedor</em><i class="m__ty"></i></span><span class="m__f"><em>Productos</em><i class="m__ty m__ty--s"></i></span>
+            <span class="m__btn">Guardar orden<span class="m__ok"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">1</span><h3>Ordena</h3><p>Pide a tu proveedor y elige la moneda de la compra.</p></div>
+        </li>
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--fe"><b class="m__t">Guía de ingreso</b>
+            <span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Productos recibidos</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Almacén</span><span class="m__st"><i><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></i>Ingreso registrado</span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">2</span><h3>Recibe</h3><p>Registra la guía de ingreso cuando llega la mercadería.</p></div>
+        </li>
+        <li class="flow3__item">
+          <div class="flow3__card" aria-hidden="true"><div class="m m--sale"><b class="m__t">Factura de compra</b>
+            <span class="m__f"><em>Proveedor</em></span><span class="m__row"><i></i><i></i></span><span class="m__row"><i></i><i></i></span></div></div>
+          <div class="flow3__meta"><span class="flow3__n">3</span><h3>Registra</h3><p>Ingresa la factura de compra y luego sus pagos.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec wrap" aria-labelledby="h-docs">
+      <div class="com2__head">
+        <div><span class="tag rv">Documentos de compra</span>
+          <h2 id="h-docs" class="h-big rv" style="--i:1"><span>Tus compras,</span> <span>en un lugar</span></h2></div>
+        <p class="com2__lead rv" style="--i:2">Desde la orden hasta el pago al <b>proveedor</b>.</p>
+      </div>
+      <ul class="bento bento--4">
+        <li class="card card--accent rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>Órdenes de compra</h3><p>Pedidos a proveedores, en soles o en otra moneda.</p></li>
+        <li class="card card--accent rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span><h3>Guías de ingreso</h3><p>El registro de lo que llega a tu almacén.</p></li>
+        <li class="card card--accent rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h3>Facturas de compra</h3><p>Las facturas de tus proveedores, con sus pagos.</p></li>
+        <li class="card card--accent rv" style="--i:3"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg></span><h3>Importaciones</h3><p>Asocia los gastos de importación a la factura de compra.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec wrap split2" aria-labelledby="h-conn">
+      <div class="faq2__side">
+        <span class="tag rv">Todo conectado</span>
+        <h2 id="h-conn" class="h-big rv" style="--i:1"><span>Cada compra,</span> <span>conectada</span></h2>
+        <figure class="split2__media rv" style="--i:2">
+          <img src="/assets/img/fotos/comercio-almacen-pexels-1200.jpg" srcset="/assets/img/fotos/comercio-almacen-pexels-600.jpg 600w, /assets/img/fotos/comercio-almacen-pexels-1200.jpg 1200w" sizes="(min-width: 64rem) 26rem, 92vw" width="1200" height="800" loading="lazy" alt="Persona revisando el inventario de un almacén con una tableta">
+        </figure>
+      </div>
+      <ol class="conn">
+        <li class="rv"><h3>Inventario</h3><p>El stock se actualiza con cada ingreso.</p></li>
+        <li class="rv" style="--i:1"><h3>Caja y bancos</h3><p>Registra los pagos a tus proveedores.</p></li>
+        <li class="rv" style="--i:2"><h3>Contabilidad</h3><p>Asientos automáticos y libros para tu contador.</p></li>
+        <li class="rv" style="--i:3"><h3>Reportes</h3><p>Kardex y stock valorizado de tu negocio.</p></li>
+      </ol>
+    </section>
+
+    <section class="sec wrap faq2" aria-labelledby="h-faq">
+      <div class="faq2__side">
+        <span class="tag rv">Dudas comunes</span>
+        <h2 id="h-faq" class="h-big rv" style="--i:1"><span>Preguntas</span> <span>frecuentes</span></h2>
+      </div>
+      <div class="faq"><details class="rv"><summary>¿Puedo comprar en otra moneda?</summary><div class="ans">Sí, la orden de compra permite elegir la moneda.</div></details><details class="rv"><summary>¿Cómo registro una importación?</summary><div class="ans">Con una factura de compra de importación, a la que se asocian los gastos de importación.</div></details><details class="rv"><summary>¿Cómo registro lo que recibo?</summary><div class="ans">Con una guía de ingreso, que deja constancia de la mercadería que llega al almacén.</div></details><details class="rv"><summary>¿Cómo pago a mis proveedores?</summary><div class="ans">Registrando un pago a la factura de compra.</div></details></div>
+    </section>
+
+    <section class="cta on-blue" aria-labelledby="h-cta">
+    <div class="wrap"><h2 id="h-cta" class="rv">Controla tus compras <em>hoy</em></h2><p class="rv" style="--i:1">Prueba Bisnes gratis 30 días con tu propio negocio.</p>
+      <div class="hero__cta rv" style="--i:2"><a class="btn btn--primary btn--lg" href="/registro/" data-event="probar_gratis" data-location="cta_final_compras">Probar gratis 30 días</a><a class="btn btn--glass" href="/precios/" data-event="ver_precios" data-location="cta_final_compras">Ver precios</a></div></div>
+  </section>
+
+  </main>
+  
+  

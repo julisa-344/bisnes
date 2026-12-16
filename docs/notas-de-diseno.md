@@ -125,3 +125,11 @@ Producto ▾ · Soluciones por rubro ▾ · Precios · Recursos ▾, más «Inic
 ## Agencias de viaje (14 dic 2026)
 
 La antigua `/viajes-hoteles/` salía rota (usaba el estilo anterior sin la hoja `linea`). Se reemplazó por `/agencias-de-viaje/`, con la estructura de Ventas y Hoteles: cotización → reserva → cobro, contratos y paquetes, importación de Bookingmotor, mayoristas y minoristas. El menú, el pie y las tarjetas del Inicio apuntan ahora a `/hoteles/` y `/agencias-de-viaje/`. Pendiente por confirmar: captura de Travel, testimonios y si se conecta con otros sistemas de reservas.
+
+## Fotos del desplegable Soluciones
+
+- ERP: foto aportada por el equipo (originales en `docs/fotos-originales/`).
+- Travel: Pexels, foto 7368300 (manos planificando un viaje sobre un mapa).
+- Transportistas: Pexels, foto 6720527 (conductor revisando documentos).
+- Recorte 640×400 y velo azul del 8 % por CSS para unificarlas.
+- Hotel (actualizado): Pexels, foto 3771087 (recepcionista en un hotel boutique). La foto aportada por el equipo queda en `docs/fotos-originales/recepcion-hote.png`.

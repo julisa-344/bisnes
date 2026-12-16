@@ -69,8 +69,13 @@
 
 /* Lista numerada de lo que se conecta con cada venta: mismo ritmo que las preguntas frecuentes */
 .conn { counter-reset: c; display: grid; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--tint-15); }
-.conn li { counter-increment: c; display: grid; grid-template-columns: 2.75rem 1fr; gap: .25rem 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--tint-15); }
-.conn li::before { content: counter(c, decimal-leading-zero); grid-row: span 2; font-family: var(--font-title); font-weight: 300; font-size: 1.1rem; line-height: 1.6; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.conn > li { counter-increment: c; display: grid; grid-template-columns: 2.75rem 1fr; gap: .25rem 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--tint-15); }
+.conn > li::before { content: counter(c, decimal-leading-zero); grid-row: span 2; font-family: var(--font-title); font-weight: 300; font-size: 1.1rem; line-height: 1.6; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .conn h3 { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: 1.35rem; color: var(--ink); }
 .conn p { margin: 0; color: var(--text-soft); }
-@media (max-width: 40rem) { .conn li { grid-template-columns: 2rem 1fr; } }
+.conn > li > div { display: grid; gap: .75rem; color: var(--text-soft); }
+.conn > li > div ol, .conn > li > div ul { list-style: revert; display: grid; gap: .5rem; margin: 0; padding-left: 1.25rem; }
+.conn > li > div p + p { margin-top: 0; }
+.conn a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+.conn em { font-style: normal; font-weight: var(--weight-strong); color: var(--blue); }
+@media (max-width: 40rem) { .conn > li { grid-template-columns: 2rem 1fr; } }

@@ -10,7 +10,7 @@ export default {
         { label: "Punto de venta", hint: "Venta rápida en mostrador", href: "/#modulos" },
       ] },
       { title: "Comprar y almacenar", items: [
-        { label: "Compras e importaciones", hint: "Ordena, recibe y registra", href: "/#modulos" },
+        { label: "Compras e importaciones", hint: "Ordena, recibe y registra", href: "/compras/" },
         { label: "Inventario y almacenes", hint: "Stock, kardex y valorización", href: "/#modulos" },
       ] },
       { title: "Finanzas", items: [
@@ -29,10 +29,10 @@ export default {
     label: "Soluciones",
     id: "dd-soluciones",
     items: [
-      { label: "Bisnes ERP", hint: "Comercio, distribución y servicios", href: "/comercio/", image: "/assets/img/ui/menu-erp.jpg" },
-      { label: "Bisnes Hotel", hint: "ERP y PMS: reservas, housekeeping y motor de reservas", href: "/hoteles/", image: "/assets/img/ui/menu-hotel.jpg", rubro: true, external: true, pending: "dominio por definir" },
-      { label: "Bisnes Travel", hint: "ERP con motor de reservas: contratos, paquetes y reservas", href: "/agencias-de-viaje/", image: "/assets/img/fotos/venta-mostrador-pexels-600.jpg", rubro: true, external: true, pending: "dominio por definir" },
-      { label: "Bisnes Transportistas", hint: "Guías de transportista y liquidaciones", href: "/cotizar/", image: "/assets/img/fotos/venta-despacho-pexels-600.jpg", rubro: true, external: true, noCurrent: true, pending: "dominio por definir" },
+      { label: "Bisnes ERP", hint: "Comercio, distribución y servicios", href: "/comercio/", image: "/assets/img/fotos/menu-erp-foto.jpg" },
+      { label: "Bisnes Hotel", hint: "ERP y PMS: reservas, housekeeping y motor de reservas", href: "/hoteles/", image: "/assets/img/fotos/menu-hotel-foto.jpg", rubro: true, external: true, pending: "dominio por definir" },
+      { label: "Bisnes Travel", hint: "ERP con motor de reservas: contratos, paquetes y reservas", href: "/agencias-de-viaje/", image: "/assets/img/fotos/menu-travel-foto.jpg", rubro: true, external: true, pending: "dominio por definir" },
+      { label: "Bisnes Transportistas", hint: "Guías de transportista y liquidaciones", href: "/cotizar/", image: "/assets/img/fotos/menu-transportistas-foto.jpg", rubro: true, external: true, noCurrent: true, pending: "dominio por definir" },
     ],
   },
   precios: { label: "Precios", href: "/precios/", currentOn: ["/precios/", "/precios-b/"] },
@@ -41,8 +41,8 @@ export default {
     id: "dd-recursos",
     items: [
       { label: "Blog", hint: "Novedades y guías", href: "/blog/" },
-      { label: "Guía de facturación electrónica", hint: "Paso a paso con SUNAT y OSE", pending },
-      { label: "Consulta de comprobantes", hint: "Para los clientes de tu negocio", pending },
+      { label: "Guía de facturación electrónica", hint: "Paso a paso con SUNAT y OSE", href: "/guia-facturacion-electronica/" },
+      { label: "Consulta de comprobantes", hint: "Para los clientes de tu negocio", href: "/consulta-comprobantes/" },
       { label: "Contacto", hint: "Habla con el equipo", href: "/contacto/" },
     ],
   },
@@ -58,7 +58,7 @@ export default {
     { title: "Funcionalidades", links: [
       { label: "Ventas y facturación electrónica", href: "/ventas/" },
       { label: "Punto de venta", href: "/#modulos" },
-      { label: "Compras e importaciones", href: "/#modulos" },
+      { label: "Compras e importaciones", href: "/compras/" },
       { label: "Inventario y almacenes", href: "/#modulos" },
       { label: "Caja y bancos", href: "/#modulos" },
       { label: "Contabilidad y SUNAT", href: "/#modulos" },
@@ -66,8 +66,8 @@ export default {
     ] },
     { title: "Recursos", links: [
       { label: "Blog", href: "/blog/" },
-      { label: "Guía de facturación electrónica", pending },
-      { label: "Consulta de comprobantes", pending },
+      { label: "Guía de facturación electrónica", href: "/guia-facturacion-electronica/" },
+      { label: "Consulta de comprobantes", href: "/consulta-comprobantes/" },
       { label: "Contacto", href: "/contacto/" },
     ] },
     { title: "Empezar", links: [

@@ -43,6 +43,7 @@
   .hd .dd__row b { font-weight: 600; font-size: 1rem; }
   .hd .dd__row span:not(.sr-only) { color: var(--text-soft); }
   .hd .dd__row:hover, .hd .dd__row:focus-visible, .hd .dd__split:not(:has(.dd__row:is(:hover, :focus-visible))) .dd__row:first-child { background: var(--tint-6); }
+  .hd .dd__pv::after { content: ""; position: absolute; inset: 0; background: rgb(0 80 184 / .08); }
   .hd .dd__stage { position: relative; min-height: 0; border-radius: .875rem; overflow: hidden; background: var(--tint-6); }
   .hd .dd__pv { position: absolute; inset: 0; opacity: 0; translate: 1.5rem 0; transition: opacity .35s ease, translate .6s var(--ease-out); }
   .hd .dd__pv img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
