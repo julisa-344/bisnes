@@ -22,11 +22,11 @@
 /* Precios: «Todos los planes incluyen» bajo las tarjetas y bloque a medida */
 .incl--page { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--r-card); background: #fff; }
 .incl--page .incl__t { margin: 0 0 .75rem; }
-.custom { display: grid; gap: 1.25rem; justify-items: start; align-items: center; padding: clamp(1.5rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: var(--r-card); background: #fff; box-shadow: var(--shadow-sm); }
-.custom .card__ico { margin: 0; }
-.custom__t h2 { margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 300; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); letter-spacing: -.02em; line-height: 1.2; color: #003049; }
-.custom__t p { margin: .5rem 0 0; color: var(--text-soft); }
-@media (min-width: 52rem) { .custom { grid-template-columns: auto 1fr auto; gap: 1.75rem; } }
+.custom { position: relative; isolation: isolate; display: grid; gap: 1.5rem; justify-items: start; align-items: center; min-height: 15rem; padding: clamp(2rem, 5vw, 3.5rem); border-radius: var(--r-card); overflow: hidden; color: #fff; background: linear-gradient(90deg, rgb(0 36 92 / .94) 0%, rgb(0 60 140 / .82) 48%, rgb(0 80 184 / .28) 100%), url("/assets/img/fotos/comercio-almacen-pexels-1200.jpg") 78% 22% / cover no-repeat; box-shadow: 0 24px 60px -28px rgb(0 48 73 / .55); }
+.custom__t h2 { margin: 0; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-weight: 400; color: #fff; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); letter-spacing: -.02em; line-height: 1.2; color: #003049; }
+.custom__t p { margin: .75rem 0 0; max-width: 34rem; color: rgb(255 255 255 / .9); }
+.custom__t h2 em { color: #ffb35c; }
+@media (min-width: 52rem) { .custom { grid-template-columns: 1fr auto; gap: 2.5rem; } }
 
 /* Precios: tres planes y módulos */
 .pricing--page .plans-bar--sel { margin-top: 1.5rem; }
@@ -72,3 +72,26 @@
 .plan .btn__over { clip-path: inset(0); justify-content: center; padding: 0 var(--px); opacity: 0; transition: opacity var(--dur) var(--ease-afb); }
 .plan .btn:hover .btn__fill, .plan .btn:focus-visible .btn__fill { opacity: 1; }
 .plan .btn:hover .btn__over, .plan .btn:focus-visible .btn__over { opacity: 1; }
+
+.cmp { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.cmp__wrap { overflow-x: auto; border: 1px solid var(--tint-10); border-radius: 1.25rem; background: #fff; }
+.cmp__table { width: 100%; min-width: 44rem; border-collapse: separate; border-spacing: 0; font-size: 1rem; }
+.cmp__table th, .cmp__table td { padding: .875rem 1.25rem; text-align: center; vertical-align: middle; border-bottom: 1px solid var(--tint-6); }
+.cmp__table thead th, .cmp__table thead td { background: #fff; font-family: "Outfit", "Figtree", system-ui, sans-serif; font-size: 1.125rem; font-weight: 600; color: var(--text); border-bottom: 1px solid var(--tint-10); }
+.cmp__table tbody th[scope="row"] { position: sticky; left: 0; z-index: 1; background: #fff; text-align: left; font-weight: 500; color: var(--text); min-width: 14rem; }
+.cmp__table td { color: var(--text-soft); }
+.cmp__table .is-feat { background: var(--tint-6); }
+.cmp__table thead th.is-feat { color: var(--blue); }
+.cmp__group th { padding-top: 1.5rem; padding-bottom: .625rem; text-align: left; font-size: 1rem; font-weight: 600; letter-spacing: .02em; color: var(--blue); background: var(--bg-tint); border-bottom: 1px solid var(--tint-10); }
+.cmp__table tbody:last-child tr:last-child th, .cmp__table tbody:last-child tr:last-child td { border-bottom: 0; }
+.cmp__hint { color: var(--text-soft); font-weight: 400; }
+.cmp__table .i { width: 1.25rem; height: 1.25rem; color: var(--blue); }
+.cmp .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 47.99rem) {
+  .cmp__table { min-width: 38rem; }
+  .cmp__table th, .cmp__table td { padding: .75rem .875rem; }
+  .cmp__table tbody th[scope="row"] { min-width: 9.5rem; max-width: 9.5rem; box-shadow: 1px 0 0 var(--tint-10); }
+}
+
+.custom .custom__t h2 { color: #fff; font-size: clamp(1.75rem, 1.2rem + 2vw, 2.6rem); line-height: 1.1; }
+.custom .custom__t h2 em { color: #ffb35c; }
