@@ -1,0 +1,12 @@
+{% macro campo(data) -%}
+{%- set kind = data.type or "text" -%}
+<div class="field{% if data.class %} {{ data.class }}{% endif %}"><label for="{{ data.id }}">{{ data.label }}</label>
+{%- if kind == "select" -%}
+<select id="{{ data.id }}" name="{{ data.name }}">{% for option in data.options %}<option>{{ option }}</option>{% endfor %}</select>
+{%- elif kind == "textarea" -%}
+<textarea id="{{ data.id }}" name="{{ data.name }}"></textarea>
+{%- else -%}
+<input id="{{ data.id }}" name="{{ data.name }}"{% if kind != "text" %} type="{{ kind }}"{% endif %}{% if data.autocomplete %} autocomplete="{{ data.autocomplete }}"{% endif %}{% if data.inputmode %} inputmode="{{ data.inputmode }}"{% endif %}{% if data.required %} required{% endif %}>
+{%- endif -%}
+</div>
+{%- endmacro %}

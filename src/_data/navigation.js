@@ -41,8 +41,6 @@ export default {
     id: "dd-recursos",
     items: [
       { label: "Blog", hint: "Novedades y guías", href: "/blog/" },
-      { label: "Guía de facturación electrónica", hint: "Paso a paso con SUNAT y OSE", href: "/guia-facturacion-electronica/" },
-      { label: "Consulta de comprobantes", hint: "Para los clientes de tu negocio", href: "/consulta-comprobantes/" },
       { label: "Contacto", hint: "Habla con el equipo", href: "/contacto/" },
     ],
   },
@@ -66,8 +64,6 @@ export default {
     ] },
     { title: "Recursos", links: [
       { label: "Blog", href: "/blog/" },
-      { label: "Guía de facturación electrónica", href: "/guia-facturacion-electronica/" },
-      { label: "Consulta de comprobantes", href: "/consulta-comprobantes/" },
       { label: "Contacto", href: "/contacto/" },
     ] },
     { title: "Empezar", links: [

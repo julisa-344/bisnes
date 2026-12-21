@@ -7,6 +7,7 @@ css:
 scripts:
   - src: "/assets/js/site.js"
 ---
+{% from "components/campo.njk" import campo %}
   <main id="contenido">
 
     <section class="sec wrap" aria-labelledby="h1" style="padding-top:clamp(2rem,5vw,4rem)">
@@ -16,10 +17,10 @@ scripts:
           <h1 id="h1" style="font-size:var(--text-h2)">Crea tu cuenta y <em>prueba 30 días</em></h1>
           <!-- Campos de ejemplo: el formulario real lo genera el CMS; aquí solo se diseña su apariencia -->
           <form data-event="cuenta_creada" data-location="registro" novalidate>
-            <div class="field"><label for="n">Tu nombre</label><input id="n" name="nombre" autocomplete="name"></div>
-            <div class="field"><label for="c">Correo</label><input id="c" name="correo" type="email" autocomplete="email"></div>
-            <div class="field"><label for="t">Celular</label><input id="t" name="celular" type="tel" autocomplete="tel"></div>
-            <div class="field"><label for="r">RUC de tu empresa</label><input id="r" name="ruc" inputmode="numeric"></div>
+            {{ campo({ id: 'n', name: 'nombre', label: 'Tu nombre', autocomplete: 'name' }) }}
+            {{ campo({ id: 'c', type: 'email', name: 'correo', label: 'Correo', autocomplete: 'email' }) }}
+            {{ campo({ id: 't', type: 'tel', name: 'celular', label: 'Celular', autocomplete: 'tel' }) }}
+            {{ campo({ id: 'r', name: 'ruc', label: 'RUC de tu empresa', inputmode: 'numeric' }) }}
             <button class="btn btn--primary btn--lg btn--block" type="submit">Probar gratis 30 días</button>
             <p class="sent" role="status">Prototipo: aquí se crearía la cuenta y se registraría el evento «cuenta_creada».</p>
             <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>. Campos por definir con el CMS.</p>

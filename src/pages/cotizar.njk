@@ -7,6 +7,7 @@ css:
 scripts:
   - src: "/assets/js/site.js"
 ---
+{% from "components/campo.njk" import campo %}
   <main id="contenido">
 
     <section class="sec wrap" aria-labelledby="h1" style="padding-top:clamp(2rem,5vw,4rem)">
@@ -16,12 +17,12 @@ scripts:
           <h1 id="h1" style="font-size:var(--text-h2)">Solicita tu <em>cotización</em></h1>
           <!-- Campos de ejemplo: el formulario real lo genera el CMS -->
           <form data-event="solicitud_cotizacion" data-location="cotizar" novalidate>
-            <div class="field"><label for="n">Tu nombre</label><input id="n" name="nombre" autocomplete="name"></div>
-            <div class="field"><label for="e">Empresa</label><input id="e" name="empresa" autocomplete="organization"></div>
-            <div class="field"><label for="k">Somos</label><select id="k" name="tipo"><option>Un hotel</option><option>Una agencia de viajes</option><option>Otro</option></select></div>
-            <div class="field"><label for="c">Correo</label><input id="c" name="correo" type="email" autocomplete="email"></div>
-            <div class="field"><label for="t">Celular</label><input id="t" name="celular" type="tel" autocomplete="tel"></div>
-            <div class="field"><label for="m">Cuéntanos de tu operación</label><textarea id="m" name="mensaje"></textarea></div>
+            {{ campo({ id: 'n', name: 'nombre', label: 'Tu nombre', autocomplete: 'name' }) }}
+            {{ campo({ id: 'e', name: 'empresa', label: 'Empresa', autocomplete: 'organization' }) }}
+            {{ campo({ id: 'k', type: 'select', name: 'tipo', label: 'Somos', options: ['Un hotel', 'Una agencia de viajes', 'Otro'] }) }}
+            {{ campo({ id: 'c', type: 'email', name: 'correo', label: 'Correo', autocomplete: 'email' }) }}
+            {{ campo({ id: 't', type: 'tel', name: 'celular', label: 'Celular', autocomplete: 'tel' }) }}
+            {{ campo({ id: 'm', type: 'textarea', name: 'mensaje', label: 'Cuéntanos de tu operación' }) }}
             <button class="btn btn--primary btn--lg btn--block" type="submit">Solicitar cotización</button>
             <p class="sent" role="status">Prototipo: aquí se enviaría la solicitud y se registraría el evento «solicitud_cotizacion».</p>
             <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>.</p>

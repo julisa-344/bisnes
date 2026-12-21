@@ -25,7 +25,7 @@ No se menciona CRM, planilla, proyectos ni channel manager.
 Producto ▾ · Soluciones por rubro ▾ · Precios · Recursos ▾, más «Iniciar sesión» y «Probar gratis». Mapa en Figma: página Beanchmark, «Arquitectura del header · 5 alternativas».
 - Producto: 9 módulos en 4 grupos (Vender, Comprar y almacenar, Finanzas, Gestión y web). Por ahora todos llevan a la sección de módulos del Inicio (`index.html#modulos`).
 - Soluciones por rubro: Comercio y distribución → comercio.html; Hoteles y Agencias de viajes → viajes-hoteles.html; Transporte de carga → cotizar.html (no hay landing propia).
-- Recursos: Blog, Guía de facturación electrónica, Consulta de comprobantes y Contacto sin página todavía (`data-pending`, visible con ?dev).
+- Recursos: Blog y Contacto sin página todavía (`data-pending`, visible con ?dev).
 - Menú móvil en acordeones; «Iniciar sesión» sigue visible fuera del menú.
 
 ## Línea gráfica aplicada al Inicio (11 dic 2026)
@@ -133,3 +133,7 @@ La antigua `/viajes-hoteles/` salía rota (usaba el estilo anterior sin la hoja 
 - Transportistas: Pexels, foto 6720527 (conductor revisando documentos).
 - Recorte 640×400 y velo azul del 8 % por CSS para unificarlas.
 - Hotel (actualizado): Pexels, foto 3771087 (recepcionista en un hotel boutique). La foto aportada por el equipo queda en `docs/fotos-originales/recepcion-hote.png`.
+
+- Guía de facturación electrónica (21 dic 2026): se retiró de las páginas y del menú. El contenido queda en `docs/borradores/guia-facturacion-electronica.njk.txt` para convertirlo en artículo del blog cuando exista la plantilla de artículo (hoy todos los artículos del blog son «por publicar»).
+
+- Campos de formulario (22 dic 2026): todos los campos salen de la macro `campo` (`src/_includes/components/campo.njk`, `{% from "components/campo.njk" import campo %}`), con tipos texto, correo, teléfono, select y textarea. Se usa en contacto, cotizar, registro, el formulario del Inicio y el boletín del blog. En el tema Twig la macro se traduce igual: recibe un solo objeto de opciones.

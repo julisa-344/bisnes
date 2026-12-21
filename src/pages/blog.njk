@@ -11,6 +11,7 @@ scripts:
   - src: "/assets/js/blog.js"
     defer: true
 ---
+{% from "components/campo.njk" import campo %}
   <main id="contenido">
 
     <section class="blog__head wrap" aria-labelledby="h1">
@@ -68,8 +69,8 @@ scripts:
         <div class="news__copy rv"><h2 id="h-news">Las mejores decisiones empiezan por estar <em>bien informado</em></h2><p>Recibe guías y novedades de Bisnes directamente en tu correo.</p></div>
         <div class="formcard rv" style="--i:1">
           <form data-event="suscripcion_blog" data-location="blog" novalidate>
-            <div class="field"><label for="nn">Tu nombre</label><input id="nn" name="nombre" autocomplete="name"></div>
-            <div class="field"><label for="ne">Tu correo</label><input id="ne" name="correo" type="email" autocomplete="email"></div>
+            {{ campo({ id: 'nn', name: 'nombre', label: 'Tu nombre', autocomplete: 'name' }) }}
+            {{ campo({ id: 'ne', type: 'email', name: 'correo', label: 'Tu correo', autocomplete: 'email' }) }}
             <button class="btn btn--primary btn--lg btn--block" type="submit">Suscribirme</button>
             <p class="sent" role="status">Prototipo: aquí se registraría la suscripción y el evento «suscripcion_blog».</p>
             <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>.</p>

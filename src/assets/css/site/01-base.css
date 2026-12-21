@@ -48,3 +48,5 @@ em { font-style: normal; color: var(--color-blue); }
 /* Marcador visible (contenido pendiente) */
 .ph { display: grid; place-items: center; text-align: center; padding: 1.25rem; color: var(--text-soft); font-weight: var(--weight-strong);
   background: repeating-linear-gradient(135deg, #fff 0 12px, #f1f6fa 12px 24px); border: 2px dashed #9fb3c1; border-radius: 1.25rem; }
+
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }

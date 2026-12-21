@@ -4,7 +4,7 @@
 .hub__ring--2 { border-color: var(--tint-10) !important; }
 .hub__lines stop { stop-color: var(--tint-30); }
 ul.hub__nodes { margin: 0; padding: 0; list-style: none; }
-.hnode { cursor: default; box-shadow: 0 14px 30px -20px rgb(0 80 184 / .35); }
+.hnode { cursor: pointer; box-shadow: 0 14px 30px -20px rgb(0 80 184 / .35); }
 .hnode, .hnode[data-on] { border-color: var(--tint-15); }
 /* Íconos de vidrio (también en las tarjetas de Agencias y hoteles) */
 .hub .mx__ic:not(.mx__ic--alt), .card .card__ico { color: #fff; background: linear-gradient(160deg, var(--tint-50) 0%, var(--blue) 70%);

@@ -111,12 +111,15 @@
     hcopy.style.transform = "translateY(" + (-110 * eio(p(s, 0, 0.4))).toFixed(1) + "px)";
     var climb = eio(p(s, 0.04, 0.8));
     if (htrust) { var tr = eio(p(s, 0.5, 0.9)); htrust.style.opacity = tr.toFixed(3); htrust.style.transform = "translateY(" + (16 * (1 - tr)).toFixed(1) + "px)"; }
-    var grow = window.innerWidth < 700 ? 0.04 : 0.22, lift = 0.3 * sh;
+    var grow = window.innerWidth < 700 ? 0.04 : 0.34, lift = 0.3 * sh;
     if (htrust) {
-      /* El ERP sube lo necesario y crece solo hasta donde no tape el título de los logos (deja 1,5 rem de aire) */
-      var trustTop = top(htrust.querySelector("h2")) - 24, cardH = hcard.offsetHeight, cardBottom = top(hcard) + cardH;
-      lift = Math.max(lift, cardBottom - trustTop);
-      grow = Math.max(0, Math.min(grow, (2 * (trustTop - (cardBottom - lift))) / cardH));
+      /* El ERP termina centrado entre la cabecera y el título de los logos, y crece hasta llenar ese espacio */
+      var header = document.querySelector(".hd");
+      var roofTop = (header ? header.getBoundingClientRect().height : 0) + 24;
+      var trustTop = top(htrust.querySelector("h2")) - 24, cardH = hcard.offsetHeight;
+      var fit = Math.min((trustTop - roofTop) / cardH, (window.innerWidth * 0.94) / hcard.offsetWidth);
+      grow = Math.min(grow, fit - 1);
+      lift = top(hcard) + cardH / 2 - (roofTop + trustTop) / 2;
     }
     hcard.style.transform = "translateY(" + (-lift * climb).toFixed(1) + "px) scale(" + (1 + climb * grow).toFixed(4) + ")";
   }
@@ -302,4 +305,36 @@
       }, 180);
     });
   });
+})();
+
+(function () {
+  var back = document.querySelector("[data-back]");
+  if (!back) return;
+  back.addEventListener("click", function (event) {
+    if (window.history.length > 1 && document.referrer.indexOf(window.location.origin) === 0) {
+      event.preventDefault();
+      window.history.back();
+    }
+  });
+})();
+
+(function () {
+  var video = document.querySelector("[data-hero-video]");
+  var toggle = document.querySelector("[data-hero-toggle]");
+  if (!video || !toggle) return;
+  function sync() {
+    toggle.classList.toggle("is-paused", video.paused);
+    toggle.setAttribute("aria-label", video.paused ? "Reproducir video" : "Pausar video");
+  }
+  video.addEventListener("play", sync);
+  video.addEventListener("pause", sync);
+  toggle.addEventListener("click", function () {
+    if (video.paused) video.play();
+    else video.pause();
+  });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.removeAttribute("autoplay");
+    video.pause();
+  }
+  sync();
 })();

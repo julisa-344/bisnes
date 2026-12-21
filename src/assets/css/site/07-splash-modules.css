@@ -89,3 +89,6 @@
 
 
  
+.hnode__a { color: inherit; text-decoration: none; }
+.hnode__a::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
+.hnode:has(.hnode__a:focus-visible) { outline: 2px solid var(--blue); outline-offset: 3px; }

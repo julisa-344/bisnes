@@ -16,6 +16,8 @@ export default {
     "site/14-blog.css",
     "site/15-footer.css",
     "site/16-header-island.css",
+    "site/17-404.css",
+    "site/18-contacto.css",
   ],
   linea: [
     "linea/01-tokens.css",

@@ -9,36 +9,57 @@ css:
 scripts:
   - src: "/assets/js/site.js"
 ---
+{% from "components/campo.njk" import campo %}
   <main id="contenido">
 
-    <section class="pricing pricing--page" aria-labelledby="h1">
-      <div class="pricing__band">
-        <div class="head"><h1 id="h1" class="rv">Hablemos de tu <em>negocio</em></h1><p class="rv" style="--i:1">Consultas sobre el sistema, soporte para clientes y cotizaciones para hoteles y agencias de viaje.</p></div>
-      </div>
-      <div class="wrap pricing__cards">
-      <div class="formgrid">
-        <div class="formcard rv">
+    <section class="ct wrap" aria-labelledby="h1">
+      <header class="ct__head">
+        <h1 id="h1" class="rv">Hablemos de tu <em>negocio</em></h1>
+        <p class="rv" style="--i:1">Consultas sobre el sistema, soporte para clientes y cotizaciones para hoteles y agencias de viaje.</p>
+      </header>
+
+      <div class="ct__grid">
+        <div class="ct__form rv">
+          <h2 class="ct__t">Envíanos un mensaje</h2>
+          <p class="ct__hint">Cuéntanos qué necesitas y el equipo te responderá.</p>
           <!-- Campos de ejemplo: el formulario real lo genera el CMS -->
-          <form data-event="contacto_enviado" data-location="contacto" novalidate>
-            <div class="field"><label for="n">Tu nombre</label><input id="n" name="nombre" autocomplete="name"></div>
-            <div class="field"><label for="e">Empresa</label><input id="e" name="empresa" autocomplete="organization"></div>
-            <div class="field"><label for="c">Correo</label><input id="c" name="correo" type="email" autocomplete="email"></div>
-            <div class="field"><label for="t">Celular</label><input id="t" name="celular" type="tel" autocomplete="tel"></div>
-            <div class="field"><label for="k">Motivo</label><select id="k" name="motivo"><option>Quiero conocer Bisnes</option><option>Ya soy cliente y necesito soporte</option><option>Cotización para hotel o agencia de viajes</option><option>Otro</option></select></div>
-            <div class="field"><label for="m">Mensaje</label><textarea id="m" name="mensaje"></textarea></div>
-            <button class="btn btn--primary btn--lg btn--block" type="submit">Enviar mensaje</button>
-            <p class="sent" role="status">Prototipo: aquí se enviaría el mensaje y se registraría el evento «contacto_enviado».</p>
-            <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>.</p>
+          <form class="ct__fields" data-event="contacto_enviado" data-location="contacto" novalidate>
+            {{ campo({ id: 'n', name: 'nombre', label: 'Tu nombre', autocomplete: 'name' }) }}
+            {{ campo({ id: 'e', name: 'empresa', label: 'Empresa', autocomplete: 'organization' }) }}
+            {{ campo({ id: 'c', type: 'email', name: 'correo', label: 'Correo', autocomplete: 'email' }) }}
+            {{ campo({ id: 't', type: 'tel', name: 'celular', label: 'Celular', autocomplete: 'tel' }) }}
+            {{ campo({ id: 'k', type: 'select', name: 'motivo', label: 'Motivo', options: ['Quiero conocer Bisnes', 'Ya soy cliente y necesito soporte', 'Cotización para hotel o agencia de viajes', 'Otro'], class: 'ct__full' }) }}
+            {{ campo({ id: 'm', type: 'textarea', name: 'mensaje', label: 'Mensaje', class: 'ct__full' }) }}
+            <div class="ct__send ct__full">
+              <p class="fine">Al continuar aceptas la <a href="#">política de privacidad</a>.</p>
+              <button class="btn btn--primary btn--lg" type="submit">Enviar mensaje</button>
+            </div>
+            <p class="sent ct__full" role="status">Prototipo: aquí se enviaría el mensaje y se registraría el evento «contacto_enviado».</p>
           </form>
         </div>
-        <ul class="side">
-          <li class="rv"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><h3>Correo</h3><p><strong>correo@ejemplo.com</strong></p></div></li>
-          <li class="rv" style="--i:1"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><h3>Teléfono y WhatsApp</h3><p><strong>+51 000 000 000</strong></p></div></li>
-          <li class="rv" style="--i:2"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Horario de atención</h3><p><strong>Lunes a viernes, 00:00 a 00:00</strong></p></div></li>
-          <li class="rv" style="--i:3"><span class="card__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3>Dirección</h3><p><strong>Av. Ejemplo 000, Lima</strong></p></div></li>
-        </ul>
+
+        <aside class="ct__info rv" style="--i:1" aria-labelledby="h-canales">
+          <h2 id="h-canales" class="ct__it">Escríbenos o llámanos</h2>
+          <ul class="ct__list">
+            <li><span class="ct__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><span>Correo</span><strong>correo@ejemplo.com</strong></div></li>
+            <li><span class="ct__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><span>Teléfono y WhatsApp</span><strong>+51 000 000 000</strong></div></li>
+            <li><span class="ct__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span>Horario de atención</span><strong>Lunes a viernes, 00:00 a 00:00</strong></div></li>
+            <li><span class="ct__ico"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><span>Dirección</span><strong>Av. Ejemplo 000, Lima</strong></div></li>
+          </ul>
+          <div class="ct__soc">
+            <p>Síguenos</p>
+            <ul class="ct__nets" aria-label="Redes sociales">
+              {%- for network in site.social %}
+              <li><a href="{{ network.href or '#' }}" aria-label="{{ network.label }}"{% if not network.href %} aria-disabled="true" tabindex="-1" data-pending="enlace por definir"{% else %} target="_blank" rel="noopener"{% endif %}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ network.icon }}"/></svg></a></li>
+              {%- endfor %}
+            </ul>
+          </div>
+        </aside>
       </div>
-      <p class="note rv">¿Prefieres empezar de una vez? <a href="/registro/">Prueba gratis 30 días</a> o <a href="/cotizar/">solicita una cotización</a> si tienes un hotel o una agencia de viajes.</p>
+
+      <div class="custom ct__custom rv">
+        <div class="custom__t"><h2>¿Prefieres <em>empezar de una vez</em>?</h2><p>Prueba Bisnes gratis por 30 días con tu propio negocio.</p></div>
+        <a class="btn btn--paper btn--lg" href="/registro/" data-event="registro_inicio" data-location="contacto_cta">Probar gratis 30 días</a>
       </div>
     </section>
 
